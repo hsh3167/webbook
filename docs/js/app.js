@@ -69,10 +69,20 @@ class WebBookApp {
     this.btnResetFilter = document.getElementById('btn-reset-filter');
 
     this.countAll = document.getElementById('count-all');
+    this.countModern = document.getElementById('count-modern');
     this.countL1 = document.getElementById('count-l1');
     this.countL2 = document.getElementById('count-l2');
     this.countL3 = document.getElementById('count-l3');
     this.countDone = document.getElementById('count-done');
+
+    this.btnOpenJamsune = document.getElementById('btn-open-jamsune-guide');
+    this.jamsuneBackdrop = document.getElementById('jamsune-modal-backdrop');
+    this.btnCloseJamsune = document.getElementById('btn-close-jamsune');
+    this.btnCloseJamsuneBottom = document.getElementById('btn-close-jamsune-bottom');
+    this.jCount12 = document.getElementById('j-count-12');
+    this.jCount2 = document.getElementById('j-count-2');
+    this.jCount3 = document.getElementById('j-count-3');
+    this.jCount34 = document.getElementById('j-count-34');
 
     this.toastEl = document.getElementById('toast');
   }
@@ -89,6 +99,14 @@ class WebBookApp {
 
     this.btnOpenWbShelf.addEventListener('click', () => this.dictionary.openWordbook());
     this.btnToggleTvShelf.addEventListener('click', () => this.toggleTvMode());
+    if (this.btnOpenJamsune) this.btnOpenJamsune.addEventListener('click', () => this.openJamsuneModal());
+    if (this.btnCloseJamsune) this.btnCloseJamsune.addEventListener('click', () => this.closeJamsuneModal());
+    if (this.btnCloseJamsuneBottom) this.btnCloseJamsuneBottom.addEventListener('click', () => this.closeJamsuneModal());
+    if (this.jamsuneBackdrop) {
+      this.jamsuneBackdrop.addEventListener('click', (e) => {
+        if (e.target === this.jamsuneBackdrop) this.closeJamsuneModal();
+      });
+    }
 
     this.filterTabs.forEach((tab) => {
       tab.addEventListener('click', () => {
@@ -170,10 +188,31 @@ class WebBookApp {
     this.totalCount.textContent = String(total);
     this.completedCount.textContent = String(done);
     this.countAll.textContent = String(total);
+    if (this.countModern) this.countModern.textContent = String(this.catalog.filter((b) => b.isModern).length);
     this.countL1.textContent = String(this.catalog.filter((b) => b.level === 1).length);
     this.countL2.textContent = String(this.catalog.filter((b) => b.level === 2).length);
     this.countL3.textContent = String(this.catalog.filter((b) => b.level === 3).length);
     this.countDone.textContent = String(done);
+
+    if (this.jCount12) this.jCount12.textContent = `${this.catalog.filter((b) => b.jamsuneStage === 'J1~J2').length}권`;
+    if (this.jCount2) this.jCount2.textContent = `${this.catalog.filter((b) => b.jamsuneStage === 'J2').length}권`;
+    if (this.jCount3) this.jCount3.textContent = `${this.catalog.filter((b) => b.jamsuneStage === 'J3').length}권`;
+    if (this.jCount34) this.jCount34.textContent = `${this.catalog.filter((b) => b.jamsuneStage === 'J3~J4').length}권`;
+  }
+
+  openJamsuneModal() {
+    if (!this.jamsuneBackdrop) return;
+    this.jamsuneBackdrop.hidden = false;
+    this.btnCloseJamsune?.focus();
+  }
+
+  closeJamsuneModal() {
+    if (!this.jamsuneBackdrop) return;
+    this.jamsuneBackdrop.hidden = true;
+  }
+
+  isJamsuneModalOpen() {
+    return Boolean(this.jamsuneBackdrop && !this.jamsuneBackdrop.hidden);
   }
 
   _syncFilterTabs() {
@@ -209,9 +248,10 @@ class WebBookApp {
     const q = this.searchQuery;
     const filtered = this.catalog.filter((book) => {
       if (this.activeFilter === 'completed' && !isBookCompleted(book.id)) return false;
+      if (this.activeFilter === 'modern' && !book.isModern) return false;
       if (['1', '2', '3'].includes(this.activeFilter) && String(book.level) !== this.activeFilter) return false;
       if (q) {
-        const hay = `${book.titleEn} ${book.titleKo} ${book.author} ${book.category}`.toLowerCase();
+        const hay = `${book.titleEn} ${book.titleKo} ${book.author} ${book.category} ${book.jamsuneStage || ''} ${book.isModern ? '최신 현대 modern new book dash' : ''}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -243,12 +283,15 @@ class WebBookApp {
         <div class="book-cover-wrap">
           <img src="${book.cover}" alt="${book.titleEn} 표지" class="book-cover-img" loading="lazy">
           <span class="book-num-tag">#${String(book.number).padStart(2, '0')}</span>
-          ${done ? '<span class="book-done-ribbon">★ 완독</span>' : ''}
+          ${done ? '<span class="book-done-ribbon">★ 완독</span>' : (book.isModern ? '<span class="book-new-ribbon">✨ 최신</span>' : '')}
         </div>
         <div class="book-card-body">
           <div class="book-meta-row">
-            <span class="level-badge level-${book.level}">${book.level}단계</span>
-            <span class="book-page-count">${book.pageCount}쪽</span>
+            <span class="book-badges-left">
+              <span class="level-badge level-${book.level}">${book.level}단계</span>
+              ${book.jamsuneStage ? `<span class="jamsune-badge" title="잠수네 난이도 참고 기준">${book.jamsuneStage}</span>` : ''}
+            </span>
+            <span class="book-page-count">${book.isModern && book.year ? `${book.year} · ` : ''}${book.pageCount}쪽</span>
           </div>
           <h3 class="book-title-en" lang="en">${book.titleEn}</h3>
           <p class="book-title-ko">${book.titleKo}</p>
@@ -306,6 +349,11 @@ class WebBookApp {
 
     // Escape closes top-most modal first, then returns to shelf
     if (e.key === 'Escape') {
+      if (this.isJamsuneModalOpen()) {
+        e.preventDefault();
+        this.closeJamsuneModal();
+        return;
+      }
       if (this.dictionary.isWordModalOpen()) {
         e.preventDefault();
         this.dictionary.closeWordModal();
@@ -329,7 +377,7 @@ class WebBookApp {
     }
 
     if (isTyping) return;
-    if (this.dictionary.isWordModalOpen() || this.dictionary.isWordbookOpen() || this.reader.isCompleteModalOpen()) {
+    if (this.isJamsuneModalOpen() || this.dictionary.isWordModalOpen() || this.dictionary.isWordbookOpen() || this.reader.isCompleteModalOpen()) {
       return;
     }
 

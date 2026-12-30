@@ -1,0 +1,666 @@
+{
+  "id": "31-a-house-for-mouse",
+  "number": 31,
+  "titleEn": "A House for Mouse",
+  "titleKo": "생쥐의 새 집 찾기",
+  "author": "Michele Fry",
+  "illustrator": "Amy Uzzell & Jennifer Jacobs",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 동물 그림책",
+  "year": 2014,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "새 집을 찾던 작은 생쥐가 강아지, 앵무새, 물고기 친구의 집에서 자 보다가, 자기에게 딱 맞는 따뜻하고 아늑한 집을 찾는 이야기예요.",
+  "talkPromptKo": "생쥐가 결국 찾은 따뜻하고 아늑한 집은 어디였나요? 여러분이 가장 좋아하는 나만의 아늑한 공간은 어디인가요?",
+  "accentColor": "#D48A45",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Michele Fry, Amy Uzzell, Jennifer Jacobs",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/31-a-house-for-mouse/p01.webp",
+      "imageAlt": "Mouse looks at a yellow house in the distance.",
+      "text": "Mouse was looking for a new house.",
+      "translationKo": "생쥐가 새 집을 찾고 있었어요.",
+      "keyWords": [
+        "mouse",
+        "looking",
+        "house"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p01.mp3",
+      "timings": [
+        [
+          105,
+          535,
+          "Mouse"
+        ],
+        [
+          550,
+          716,
+          "was"
+        ],
+        [
+          730,
+          1077,
+          "looking"
+        ],
+        [
+          1091,
+          1271,
+          "for"
+        ],
+        [
+          1286,
+          1341,
+          "a"
+        ],
+        [
+          1355,
+          1549,
+          "new"
+        ],
+        [
+          1563,
+          2160,
+          "house"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/31-a-house-for-mouse/p02.webp",
+      "imageAlt": "The front door is ajar. Mouse looks inside.",
+      "text": "This looks like a nice house.",
+      "translationKo": "이 집이 괜찮아 보이네요.",
+      "keyWords": [
+        "looks",
+        "nice",
+        "house"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p02.mp3",
+      "timings": [
+        [
+          105,
+          438,
+          "This"
+        ],
+        [
+          452,
+          729,
+          "looks"
+        ],
+        [
+          744,
+          924,
+          "like"
+        ],
+        [
+          938,
+          979,
+          "a"
+        ],
+        [
+          994,
+          1313,
+          "nice"
+        ],
+        [
+          1327,
+          1868,
+          "house"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/31-a-house-for-mouse/p03.webp",
+      "imageAlt": "A black puppy with a long tongue invites Mouse to join him.",
+      "text": "“You can come and sleep with me,” said Puppy. “Thank you,” said Mouse.",
+      "translationKo": "“나랑 같이 와서 자도 돼,” 강아지가 말했어요. “고마워,” 생쥐가 대답했어요.",
+      "keyWords": [
+        "come",
+        "sleep",
+        "puppy",
+        "thank"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p03.mp3",
+      "timings": [
+        [
+          105,
+          313,
+          "You"
+        ],
+        [
+          327,
+          521,
+          "can"
+        ],
+        [
+          536,
+          827,
+          "come"
+        ],
+        [
+          841,
+          979,
+          "and"
+        ],
+        [
+          994,
+          1327,
+          "sleep"
+        ],
+        [
+          1341,
+          1493,
+          "with"
+        ],
+        [
+          1508,
+          1813,
+          "me"
+        ],
+        [
+          1966,
+          2216,
+          "said"
+        ],
+        [
+          2230,
+          2702,
+          "Puppy"
+        ],
+        [
+          3666,
+          3971,
+          "Thank"
+        ],
+        [
+          3986,
+          4180,
+          "you"
+        ],
+        [
+          4375,
+          4652,
+          "said"
+        ],
+        [
+          4666,
+          5221,
+          "Mouse"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/31-a-house-for-mouse/p04.webp",
+      "imageAlt": "Mouse sleeps in a pool of mud.",
+      "text": "That night, Mouse’s dreams were bouncy and muddy.",
+      "translationKo": "그날 밤, 생쥐는 통통 튀고 진흙투성이인 꿈을 꾸었어요.",
+      "keyWords": [
+        "night",
+        "dreams",
+        "bouncy",
+        "muddy"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p04.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "That"
+        ],
+        [
+          438,
+          854,
+          "night"
+        ],
+        [
+          1133,
+          1633,
+          "Mouse’s"
+        ],
+        [
+          1647,
+          2091,
+          "dreams"
+        ],
+        [
+          2105,
+          2243,
+          "were"
+        ],
+        [
+          2258,
+          2758,
+          "bouncy"
+        ],
+        [
+          2772,
+          2897,
+          "and"
+        ],
+        [
+          2911,
+          3355,
+          "muddy"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/31-a-house-for-mouse/p05.webp",
+      "imageAlt": "A colourful parrot on a perch invites Mouse to join him.",
+      "text": "“You can come and sleep with me,” said Parrot. “Thank you,” said Mouse.",
+      "translationKo": "“나랑 같이 와서 자도 돼,” 앵무새가 말했어요. “고마워,” 생쥐가 대답했어요.",
+      "keyWords": [
+        "sleep",
+        "parrot",
+        "thank"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p05.mp3",
+      "timings": [
+        [
+          105,
+          313,
+          "You"
+        ],
+        [
+          327,
+          507,
+          "can"
+        ],
+        [
+          522,
+          813,
+          "come"
+        ],
+        [
+          827,
+          965,
+          "and"
+        ],
+        [
+          980,
+          1313,
+          "sleep"
+        ],
+        [
+          1327,
+          1493,
+          "with"
+        ],
+        [
+          1508,
+          1799,
+          "me"
+        ],
+        [
+          1952,
+          2202,
+          "said"
+        ],
+        [
+          2216,
+          2771,
+          "Parrot"
+        ],
+        [
+          3736,
+          4041,
+          "Thank"
+        ],
+        [
+          4055,
+          4249,
+          "you"
+        ],
+        [
+          4444,
+          4721,
+          "said"
+        ],
+        [
+          4736,
+          5291,
+          "Mouse"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/31-a-house-for-mouse/p06.webp",
+      "imageAlt": "Mouse sleeps in a wild forest.",
+      "text": "That night, Mouse’s dreams were noisy and wild.",
+      "translationKo": "그날 밤, 생쥐는 시끄럽고 거친 꿈을 꾸었어요.",
+      "keyWords": [
+        "night",
+        "dreams",
+        "noisy",
+        "wild"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p06.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "That"
+        ],
+        [
+          425,
+          841,
+          "night"
+        ],
+        [
+          1119,
+          1619,
+          "Mouse’s"
+        ],
+        [
+          1633,
+          2077,
+          "dreams"
+        ],
+        [
+          2091,
+          2202,
+          "were"
+        ],
+        [
+          2216,
+          2660,
+          "noisy"
+        ],
+        [
+          2675,
+          2786,
+          "and"
+        ],
+        [
+          2800,
+          3369,
+          "wild"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/31-a-house-for-mouse/p07.webp",
+      "imageAlt": "A goldfish swimming in a tank invites Mouse to join him.",
+      "text": "“You can come and sleep with me,” said Fish. “Thank you,” said Mouse.",
+      "translationKo": "“나랑 같이 와서 자도 돼,” 물고기가 말했어요. “고마워,” 생쥐가 대답했어요.",
+      "keyWords": [
+        "sleep",
+        "fish",
+        "thank"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p07.mp3",
+      "timings": [
+        [
+          105,
+          299,
+          "You"
+        ],
+        [
+          313,
+          493,
+          "can"
+        ],
+        [
+          508,
+          785,
+          "come"
+        ],
+        [
+          800,
+          925,
+          "and"
+        ],
+        [
+          938,
+          1285,
+          "sleep"
+        ],
+        [
+          1300,
+          1452,
+          "with"
+        ],
+        [
+          1466,
+          1757,
+          "me"
+        ],
+        [
+          1911,
+          2161,
+          "said"
+        ],
+        [
+          2175,
+          2702,
+          "Fish"
+        ],
+        [
+          3666,
+          3971,
+          "Thank"
+        ],
+        [
+          3986,
+          4180,
+          "you"
+        ],
+        [
+          4375,
+          4652,
+          "said"
+        ],
+        [
+          4666,
+          5221,
+          "Mouse"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/31-a-house-for-mouse/p08.webp",
+      "imageAlt": "Mouse sleeps underwater surrounded by fish and seaweed.",
+      "text": "That night, Mouse’s dreams were cold and wet.",
+      "translationKo": "그날 밤, 생쥐는 춥고 축축한 꿈을 꾸었어요.",
+      "keyWords": [
+        "night",
+        "dreams",
+        "cold",
+        "wet"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p08.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "That"
+        ],
+        [
+          425,
+          841,
+          "night"
+        ],
+        [
+          1105,
+          1605,
+          "Mouse’s"
+        ],
+        [
+          1619,
+          2049,
+          "dreams"
+        ],
+        [
+          2063,
+          2201,
+          "were"
+        ],
+        [
+          2216,
+          2577,
+          "cold"
+        ],
+        [
+          2591,
+          2702,
+          "and"
+        ],
+        [
+          2716,
+          3160,
+          "wet"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/31-a-house-for-mouse/p09.webp",
+      "imageAlt": "Mouse dashes past the skirting boards.",
+      "text": "Mouse needed somewhere warm and dry.",
+      "translationKo": "생쥐는 따뜻하고 보송보송한 곳이 필요했어요.",
+      "keyWords": [
+        "needed",
+        "somewhere",
+        "warm",
+        "dry"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p09.mp3",
+      "timings": [
+        [
+          105,
+          549,
+          "Mouse"
+        ],
+        [
+          563,
+          951,
+          "needed"
+        ],
+        [
+          966,
+          1424,
+          "somewhere"
+        ],
+        [
+          1438,
+          1743,
+          "warm"
+        ],
+        [
+          1758,
+          1855,
+          "and"
+        ],
+        [
+          1869,
+          2396,
+          "dry"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/31-a-house-for-mouse/p10.webp",
+      "imageAlt": "A beautiful bookshelf.",
+      "text": "Mouse found a bookshelf nearby.",
+      "translationKo": "생쥐는 가까이에서 책장을 발견했어요.",
+      "keyWords": [
+        "found",
+        "bookshelf",
+        "nearby"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p10.mp3",
+      "timings": [
+        [
+          105,
+          549,
+          "Mouse"
+        ],
+        [
+          563,
+          840,
+          "found"
+        ],
+        [
+          855,
+          910,
+          "a"
+        ],
+        [
+          925,
+          1522,
+          "bookshelf"
+        ],
+        [
+          1536,
+          2202,
+          "nearby"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/31-a-house-for-mouse/p11.webp",
+      "imageAlt": "Mouse sleeps peacefully.",
+      "text": "That night, Mouse had warm and cosy dreams.",
+      "translationKo": "그날 밤, 생쥐는 따뜻하고 아늑한 꿈을 꾸었답니다.",
+      "keyWords": [
+        "night",
+        "warm",
+        "cosy",
+        "dreams"
+      ],
+      "audio": "./audio/books/31-a-house-for-mouse/p11.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "That"
+        ],
+        [
+          425,
+          841,
+          "night"
+        ],
+        [
+          1077,
+          1410,
+          "Mouse"
+        ],
+        [
+          1425,
+          1633,
+          "had"
+        ],
+        [
+          1647,
+          1994,
+          "warm"
+        ],
+        [
+          2008,
+          2119,
+          "and"
+        ],
+        [
+          2133,
+          2535,
+          "cosy"
+        ],
+        [
+          2550,
+          3202,
+          "dreams"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "id": "32-bathtub-safari",
+  "number": 32,
+  "titleEn": "Bathtub Safari",
+  "titleKo": "욕조 속 사파리 모험",
+  "author": "Tracy Lynn Chemaly",
+  "illustrator": "Robert McEwan & Sarah-Jane Williams",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 상상 그림책",
+  "year": 2014,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "목욕을 좋아하는 잭의 욕조가 갑자기 신나는 사파리로 변신해요! 악어, 코끼리, 기린, 하마, 사자까지 만나는 상상의 모험이에요.",
+  "talkPromptKo": "목욕할 때 욕조 속에 어떤 동물이 나타나면 가장 신날까요? 나만의 상상 여행을 만들어 봐요!",
+  "accentColor": "#3E9BB8",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Tracy Lynn Chemaly, Robert McEwan, Sarah-Jane Williams",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/32-bathtub-safari/p01.webp",
+      "imageAlt": "Jack's mother pokes her head around the bathroom door. Jack relaxes in his bath.",
+      "text": "Bathtime is Jack’s favourite part of the day. ‘I’ll be back in a few moments,’ says his mom. ‘Make sure to clean behind your ears.’",
+      "translationKo": "목욕 시간은 하루 중 잭이 가장 좋아하는 시간이에요. “잠깐 다녀올게.” 엄마가 말했어요. “귀 뒤도 꼭 깨끗이 씻으렴.”",
+      "keyWords": [
+        "favourite",
+        "moments",
+        "clean",
+        "behind",
+        "ears"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p01.mp3",
+      "timings": [
+        [
+          105,
+          771,
+          "Bathtime"
+        ],
+        [
+          786,
+          938,
+          "is"
+        ],
+        [
+          952,
+          1382,
+          "Jack’s"
+        ],
+        [
+          1397,
+          1785,
+          "favourite"
+        ],
+        [
+          1800,
+          2050,
+          "part"
+        ],
+        [
+          2063,
+          2132,
+          "of"
+        ],
+        [
+          2147,
+          2244,
+          "the"
+        ],
+        [
+          2258,
+          2688,
+          "day"
+        ],
+        [
+          3666,
+          3874,
+          "I’ll"
+        ],
+        [
+          3888,
+          4013,
+          "be"
+        ],
+        [
+          4027,
+          4318,
+          "back"
+        ],
+        [
+          4333,
+          4416,
+          "in"
+        ],
+        [
+          4430,
+          4485,
+          "a"
+        ],
+        [
+          4500,
+          4694,
+          "few"
+        ],
+        [
+          4708,
+          5208,
+          "moments"
+        ],
+        [
+          5375,
+          5597,
+          "says"
+        ],
+        [
+          5611,
+          5763,
+          "his"
+        ],
+        [
+          5777,
+          6249,
+          "mom"
+        ],
+        [
+          7222,
+          7541,
+          "Make"
+        ],
+        [
+          7555,
+          7805,
+          "sure"
+        ],
+        [
+          7819,
+          7916,
+          "to"
+        ],
+        [
+          7930,
+          8249,
+          "clean"
+        ],
+        [
+          8263,
+          8665,
+          "behind"
+        ],
+        [
+          8680,
+          8777,
+          "your"
+        ],
+        [
+          8791,
+          9332,
+          "ears"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/32-bathtub-safari/p02.webp",
+      "imageAlt": "Jack sees something green and spiky move on the water.",
+      "text": "There’s a SWOOSH. And a swish of a tail. And then...",
+      "translationKo": "휙! 하고 물소리가 나고 꼬리가 찰랑거렸어요. 그리고 그다음엔...",
+      "keyWords": [
+        "swoosh",
+        "swish",
+        "tail"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p02.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "There’s"
+        ],
+        [
+          438,
+          521,
+          "a"
+        ],
+        [
+          536,
+          1202,
+          "SWOOSH"
+        ],
+        [
+          2166,
+          2402,
+          "And"
+        ],
+        [
+          2416,
+          2485,
+          "a"
+        ],
+        [
+          2500,
+          2847,
+          "swish"
+        ],
+        [
+          2861,
+          2930,
+          "of"
+        ],
+        [
+          2944,
+          3027,
+          "a"
+        ],
+        [
+          3041,
+          3582,
+          "tail"
+        ],
+        [
+          4541,
+          4791,
+          "And"
+        ],
+        [
+          4805,
+          5291,
+          "then"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/32-bathtub-safari/p03.webp",
+      "imageAlt": "Jack gleefully rides on the back of a crocodile.",
+      "text": "Jack’s bathtub safari begins!",
+      "translationKo": "잭의 욕조 속 사파리가 시작돼요!",
+      "keyWords": [
+        "bathtub",
+        "safari",
+        "begins"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p03.mp3",
+      "timings": [
+        [
+          105,
+          535,
+          "Jack’s"
+        ],
+        [
+          550,
+          1119,
+          "bathtub"
+        ],
+        [
+          1133,
+          1646,
+          "safari"
+        ],
+        [
+          1661,
+          2424,
+          "begins"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/32-bathtub-safari/p04.webp",
+      "imageAlt": "Jack notices something twisting on the grey taps.",
+      "text": "Look at what’s coming! There’s a twist and a turn... Something’s growing... It’s a...",
+      "translationKo": "무엇이 오는지 보세요! 빙글빙글 돌고 돌아... 무언가 커지고 있어요... 그것은 바로...",
+      "keyWords": [
+        "coming",
+        "twist",
+        "turn",
+        "growing"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p04.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "Look"
+        ],
+        [
+          425,
+          522,
+          "at"
+        ],
+        [
+          536,
+          772,
+          "what’s"
+        ],
+        [
+          786,
+          1299,
+          "coming"
+        ],
+        [
+          2263,
+          2554,
+          "There’s"
+        ],
+        [
+          2569,
+          2652,
+          "a"
+        ],
+        [
+          2666,
+          3096,
+          "twist"
+        ],
+        [
+          3111,
+          3194,
+          "and"
+        ],
+        [
+          3208,
+          3277,
+          "a"
+        ],
+        [
+          3291,
+          3791,
+          "turn"
+        ],
+        [
+          4763,
+          5374,
+          "Something’s"
+        ],
+        [
+          5388,
+          5957,
+          "growing"
+        ],
+        [
+          6930,
+          7207,
+          "It’s"
+        ],
+        [
+          7222,
+          7680,
+          "a"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/32-bathtub-safari/p05.webp",
+      "imageAlt": "Jack stands on an elephant's back while it showers him with water.",
+      "text": "TOOOT!",
+      "translationKo": "뿌우우!",
+      "keyWords": [
+        "tooot"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p05.mp3",
+      "timings": [
+        [
+          105,
+          646,
+          "TOOOT"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/32-bathtub-safari/p06.webp",
+      "imageAlt": "From the elephant's back, Jack notices something long and yellow.",
+      "text": "There’s a RUMBLE! UP UP It’s going up and...",
+      "translationKo": "우르릉 소리가 들려요! 위로, 위로, 자꾸만 올라가더니...",
+      "keyWords": [
+        "rumble",
+        "going"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p06.mp3",
+      "timings": [
+        [
+          105,
+          480,
+          "There’s"
+        ],
+        [
+          494,
+          577,
+          "a"
+        ],
+        [
+          591,
+          1118,
+          "RUMBLE"
+        ],
+        [
+          2083,
+          2333,
+          "UP"
+        ],
+        [
+          2347,
+          2527,
+          "UP"
+        ],
+        [
+          2541,
+          2707,
+          "It’s"
+        ],
+        [
+          2722,
+          3027,
+          "going"
+        ],
+        [
+          3041,
+          3291,
+          "up"
+        ],
+        [
+          3305,
+          3735,
+          "and"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/32-bathtub-safari/p07.webp",
+      "imageAlt": "Jack swings from the neck of a giraffe.",
+      "text": "SPLASH!",
+      "translationKo": "첨벙!",
+      "keyWords": [
+        "splash"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p07.mp3",
+      "timings": [
+        [
+          105,
+          1021,
+          "SPLASH"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/32-bathtub-safari/p08.webp",
+      "imageAlt": "A sponge in the water turns into a hippopotamus.",
+      "text": "There’s a SPLOSH. Something bubbles. It’s time to...",
+      "translationKo": "철퍼덕! 거품이 보글보글 올라와요. 이제는...",
+      "keyWords": [
+        "splosh",
+        "bubbles",
+        "time"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p08.mp3",
+      "timings": [
+        [
+          105,
+          452,
+          "There’s"
+        ],
+        [
+          466,
+          549,
+          "a"
+        ],
+        [
+          563,
+          1299,
+          "SPLOSH"
+        ],
+        [
+          2263,
+          2818,
+          "Something"
+        ],
+        [
+          2833,
+          3485,
+          "bubbles"
+        ],
+        [
+          4444,
+          4735,
+          "It’s"
+        ],
+        [
+          4750,
+          5069,
+          "time"
+        ],
+        [
+          5083,
+          5485,
+          "to"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/32-bathtub-safari/p09.webp",
+      "imageAlt": "Jack sunbathes on the hippo's back. From there he sees something orange.",
+      "text": "AAAAAAH But something’s lurking in the background...",
+      "translationKo": "으아아! 그런데 뒤에서 무언가가 살금살금 지켜보고 있어요...",
+      "keyWords": [
+        "lurking",
+        "background"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p09.mp3",
+      "timings": [
+        [
+          105,
+          1868,
+          "AAAAAAH"
+        ],
+        [
+          1883,
+          2077,
+          "But"
+        ],
+        [
+          2091,
+          2632,
+          "something’s"
+        ],
+        [
+          2647,
+          3008,
+          "lurking"
+        ],
+        [
+          3022,
+          3105,
+          "in"
+        ],
+        [
+          3119,
+          3216,
+          "the"
+        ],
+        [
+          3230,
+          4007,
+          "background"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/32-bathtub-safari/p10.webp",
+      "imageAlt": "A lion roars.",
+      "text": "ROAR",
+      "translationKo": "어흥!",
+      "keyWords": [
+        "roar"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p10.mp3",
+      "timings": [
+        [
+          105,
+          799,
+          "ROAR"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/32-bathtub-safari/p11.webp",
+      "imageAlt": "Jack's mother is at the bathroom door. Jack lies alone in the bath.",
+      "text": "‘Time to get out. I hope you’re clean and ready for bed.’",
+      "translationKo": "“이제 나올 시간이야. 깨끗하게 씻고 잘 준비가 됐으면 좋겠구나.”",
+      "keyWords": [
+        "clean",
+        "ready",
+        "bed"
+      ],
+      "audio": "./audio/books/32-bathtub-safari/p11.mp3",
+      "timings": [
+        [
+          105,
+          452,
+          "Time"
+        ],
+        [
+          466,
+          563,
+          "to"
+        ],
+        [
+          577,
+          757,
+          "get"
+        ],
+        [
+          772,
+          1230,
+          "out"
+        ],
+        [
+          2194,
+          2360,
+          "I"
+        ],
+        [
+          2375,
+          2611,
+          "hope"
+        ],
+        [
+          2625,
+          2777,
+          "you’re"
+        ],
+        [
+          2791,
+          3166,
+          "clean"
+        ],
+        [
+          3180,
+          3305,
+          "and"
+        ],
+        [
+          3319,
+          3582,
+          "ready"
+        ],
+        [
+          3597,
+          3777,
+          "for"
+        ],
+        [
+          3791,
+          4249,
+          "bed"
+        ]
+      ]
+    }
+  ]
+}

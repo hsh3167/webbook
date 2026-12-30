@@ -14,7 +14,8 @@
     "wordCount": 178,
     "cover": "./assets/books/01-peter-rabbit/cover.webp",
     "accentColor": "#5C8A63",
-    "sourceCredit": "Public Domain · Project Gutenberg #14838"
+    "sourceCredit": "Public Domain · Project Gutenberg #14838",
+    "jamsuneStage": "J2"
   },
   {
     "id": "02-three-little-pigs",
@@ -31,7 +32,8 @@
     "wordCount": 199,
     "cover": "./assets/books/02-three-little-pigs/cover.webp",
     "accentColor": "#C46B4C",
-    "sourceCredit": "Public Domain · Project Gutenberg #18155"
+    "sourceCredit": "Public Domain · Project Gutenberg #18155",
+    "jamsuneStage": "J2"
   },
   {
     "id": "03-goldilocks",
@@ -48,7 +50,8 @@
     "wordCount": 201,
     "cover": "./assets/books/03-goldilocks/cover.webp",
     "accentColor": "#D19736",
-    "sourceCredit": "Public Domain · Project Gutenberg #15661 & #19772"
+    "sourceCredit": "Public Domain · Project Gutenberg #15661 & #19772",
+    "jamsuneStage": "J2"
   },
   {
     "id": "04-little-red-hen",
@@ -65,7 +68,8 @@
     "wordCount": 209,
     "cover": "./assets/books/04-little-red-hen/cover.webp",
     "accentColor": "#B84B39",
-    "sourceCredit": "Public Domain · Project Gutenberg #18735"
+    "sourceCredit": "Public Domain · Project Gutenberg #18735",
+    "jamsuneStage": "J2"
   },
   {
     "id": "05-miss-moppet",
@@ -82,7 +86,8 @@
     "wordCount": 159,
     "cover": "./assets/books/05-miss-moppet/cover.webp",
     "accentColor": "#6A8EA8",
-    "sourceCredit": "Public Domain · Project Gutenberg #14848"
+    "sourceCredit": "Public Domain · Project Gutenberg #14848",
+    "jamsuneStage": "J2"
   },
   {
     "id": "06-tom-kitten",
@@ -99,7 +104,8 @@
     "wordCount": 184,
     "cover": "./assets/books/06-tom-kitten/cover.webp",
     "accentColor": "#4D829E",
-    "sourceCredit": "Public Domain · Project Gutenberg #14837"
+    "sourceCredit": "Public Domain · Project Gutenberg #14837",
+    "jamsuneStage": "J2"
   },
   {
     "id": "07-two-bad-mice",
@@ -116,7 +122,8 @@
     "wordCount": 188,
     "cover": "./assets/books/07-two-bad-mice/cover.webp",
     "accentColor": "#A46B5C",
-    "sourceCredit": "Public Domain · Project Gutenberg #45264"
+    "sourceCredit": "Public Domain · Project Gutenberg #45264",
+    "jamsuneStage": "J2"
   },
   {
     "id": "08-johnny-town-mouse",
@@ -133,7 +140,8 @@
     "wordCount": 197,
     "cover": "./assets/books/08-johnny-town-mouse/cover.webp",
     "accentColor": "#7B8C52",
-    "sourceCredit": "Public Domain · Project Gutenberg #15284"
+    "sourceCredit": "Public Domain · Project Gutenberg #15284",
+    "jamsuneStage": "J2"
   },
   {
     "id": "09-mother-goose",
@@ -150,7 +158,8 @@
     "wordCount": 255,
     "cover": "./assets/books/09-mother-goose/cover.webp",
     "accentColor": "#D1863C",
-    "sourceCredit": "Public Domain · Project Gutenberg #10607"
+    "sourceCredit": "Public Domain · Project Gutenberg #10607",
+    "jamsuneStage": "J3"
   },
   {
     "id": "10-aesop-fables",
@@ -167,7 +176,8 @@
     "wordCount": 252,
     "cover": "./assets/books/10-aesop-fables/cover.webp",
     "accentColor": "#5E7B57",
-    "sourceCredit": "Public Domain · Project Gutenberg #11339"
+    "sourceCredit": "Public Domain · Project Gutenberg #11339",
+    "jamsuneStage": "J3"
   },
   {
     "id": "11-benjamin-bunny",
@@ -184,7 +194,8 @@
     "wordCount": 287,
     "cover": "./assets/books/11-benjamin-bunny/cover.webp",
     "accentColor": "#537C5F",
-    "sourceCredit": "Public Domain · Project Gutenberg #14407"
+    "sourceCredit": "Public Domain · Project Gutenberg #14407",
+    "jamsuneStage": "J3"
   },
   {
     "id": "12-jemima-puddle-duck",
@@ -201,7 +212,8 @@
     "wordCount": 277,
     "cover": "./assets/books/12-jemima-puddle-duck/cover.webp",
     "accentColor": "#4E828E",
-    "sourceCredit": "Public Domain · Project Gutenberg #14814"
+    "sourceCredit": "Public Domain · Project Gutenberg #14814",
+    "jamsuneStage": "J3"
   },
   {
     "id": "13-jeremy-fisher",
@@ -218,7 +230,8 @@
     "wordCount": 285,
     "cover": "./assets/books/13-jeremy-fisher/cover.webp",
     "accentColor": "#3C8265",
-    "sourceCredit": "Public Domain · Project Gutenberg #15077"
+    "sourceCredit": "Public Domain · Project Gutenberg #15077",
+    "jamsuneStage": "J3"
   },
   {
     "id": "14-squirrel-nutkin",
@@ -235,7 +248,8 @@
     "wordCount": 276,
     "cover": "./assets/books/14-squirrel-nutkin/cover.webp",
     "accentColor": "#A56038",
-    "sourceCredit": "Public Domain · Project Gutenberg #14872"
+    "sourceCredit": "Public Domain · Project Gutenberg #14872",
+    "jamsuneStage": "J3"
   },
   {
     "id": "15-little-red-riding-hood",
@@ -252,7 +266,8 @@
     "wordCount": 228,
     "cover": "./assets/books/15-little-red-riding-hood/cover.webp",
     "accentColor": "#C24038",
-    "sourceCredit": "Public Domain · Project Gutenberg #20748, #29021, #49001"
+    "sourceCredit": "Public Domain · Project Gutenberg #20748, #29021, #49001",
+    "jamsuneStage": "J3"
   },
   {
     "id": "16-cinderella",
@@ -269,7 +284,8 @@
     "wordCount": 270,
     "cover": "./assets/books/16-cinderella/cover.webp",
     "accentColor": "#3C6E9C",
-    "sourceCredit": "Public Domain · Project Gutenberg #10830, #45907, #51275"
+    "sourceCredit": "Public Domain · Project Gutenberg #10830, #45907, #51275",
+    "jamsuneStage": "J3"
   },
   {
     "id": "17-jack-beanstalk",
@@ -286,7 +302,8 @@
     "wordCount": 285,
     "cover": "./assets/books/17-jack-beanstalk/cover.webp",
     "accentColor": "#458246",
-    "sourceCredit": "Public Domain · Project Gutenberg #17034, #20748"
+    "sourceCredit": "Public Domain · Project Gutenberg #17034, #20748",
+    "jamsuneStage": "J3"
   },
   {
     "id": "18-ugly-duckling",
@@ -303,7 +320,8 @@
     "wordCount": 248,
     "cover": "./assets/books/18-ugly-duckling/cover.webp",
     "accentColor": "#4D7E94",
-    "sourceCredit": "Public Domain · Project Gutenberg #20748, #32571"
+    "sourceCredit": "Public Domain · Project Gutenberg #20748, #32571",
+    "jamsuneStage": "J3"
   },
   {
     "id": "19-snow-white",
@@ -320,7 +338,8 @@
     "wordCount": 236,
     "cover": "./assets/books/19-snow-white/cover.webp",
     "accentColor": "#5E7EA1",
-    "sourceCredit": "Public Domain · Project Gutenberg #11027, #20748"
+    "sourceCredit": "Public Domain · Project Gutenberg #11027, #20748",
+    "jamsuneStage": "J3"
   },
   {
     "id": "20-hansel-gretel",
@@ -337,7 +356,8 @@
     "wordCount": 234,
     "cover": "./assets/books/20-hansel-gretel/cover.webp",
     "accentColor": "#9C6447",
-    "sourceCredit": "Public Domain · Project Gutenberg #11027, #20748, #49001"
+    "sourceCredit": "Public Domain · Project Gutenberg #11027, #20748, #49001",
+    "jamsuneStage": "J3"
   },
   {
     "id": "21-sleeping-beauty",
@@ -354,7 +374,8 @@
     "wordCount": 417,
     "cover": "./assets/books/21-sleeping-beauty/cover.webp",
     "accentColor": "#8C527A",
-    "sourceCredit": "Public Domain · Project Gutenberg #23521, #25451, #49001, #51275"
+    "sourceCredit": "Public Domain · Project Gutenberg #23521, #25451, #49001, #51275",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "22-golden-goose",
@@ -371,7 +392,8 @@
     "wordCount": 408,
     "cover": "./assets/books/22-golden-goose/cover.webp",
     "accentColor": "#D09B2C",
-    "sourceCredit": "Public Domain · Project Gutenberg #15661, #49001"
+    "sourceCredit": "Public Domain · Project Gutenberg #15661, #49001",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "23-puss-in-boots",
@@ -388,7 +410,8 @@
     "wordCount": 297,
     "cover": "./assets/books/23-puss-in-boots/cover.webp",
     "accentColor": "#B45E3E",
-    "sourceCredit": "Public Domain · Project Gutenberg #20748, #29021"
+    "sourceCredit": "Public Domain · Project Gutenberg #20748, #29021",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "24-beauty-and-beast",
@@ -405,7 +428,8 @@
     "wordCount": 372,
     "cover": "./assets/books/24-beauty-and-beast/cover.webp",
     "accentColor": "#8E4B5A",
-    "sourceCredit": "Public Domain · Project Gutenberg #20748, #49001, #51275"
+    "sourceCredit": "Public Domain · Project Gutenberg #20748, #49001, #51275",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "25-aladdin",
@@ -422,7 +446,8 @@
     "wordCount": 404,
     "cover": "./assets/books/25-aladdin/cover.webp",
     "accentColor": "#3A6E82",
-    "sourceCredit": "Public Domain · Project Gutenberg #20748, #47285"
+    "sourceCredit": "Public Domain · Project Gutenberg #20748, #47285",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "26-velveteen-rabbit",
@@ -439,7 +464,8 @@
     "wordCount": 336,
     "cover": "./assets/books/26-velveteen-rabbit/cover.webp",
     "accentColor": "#8C694A",
-    "sourceCredit": "Public Domain · Project Gutenberg #11757"
+    "sourceCredit": "Public Domain · Project Gutenberg #11757",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "27-alice-wonderland",
@@ -456,7 +482,8 @@
     "wordCount": 534,
     "cover": "./assets/books/27-alice-wonderland/cover.webp",
     "accentColor": "#C46B38",
-    "sourceCredit": "Public Domain · Project Gutenberg #55040 (The Nursery Alice)"
+    "sourceCredit": "Public Domain · Project Gutenberg #55040 (The Nursery Alice)",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "28-wizard-of-oz",
@@ -473,7 +500,8 @@
     "wordCount": 496,
     "cover": "./assets/books/28-wizard-of-oz/cover.webp",
     "accentColor": "#3C8056",
-    "sourceCredit": "Public Domain · Project Gutenberg #43936"
+    "sourceCredit": "Public Domain · Project Gutenberg #43936",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "29-pinocchio",
@@ -490,7 +518,8 @@
     "wordCount": 400,
     "cover": "./assets/books/29-pinocchio/cover.webp",
     "accentColor": "#A65A38",
-    "sourceCredit": "Public Domain · Project Gutenberg #16865"
+    "sourceCredit": "Public Domain · Project Gutenberg #16865",
+    "jamsuneStage": "J3~J4"
   },
   {
     "id": "30-peter-pan",
@@ -507,6 +536,217 @@
     "wordCount": 404,
     "cover": "./assets/books/30-peter-pan/cover.webp",
     "accentColor": "#2E7D6B",
-    "sourceCredit": "Public Domain · Project Gutenberg #39755"
+    "sourceCredit": "Public Domain · Project Gutenberg #39755",
+    "jamsuneStage": "J3~J4"
+  },
+  {
+    "id": "31-a-house-for-mouse",
+    "number": 31,
+    "titleEn": "A House for Mouse",
+    "titleKo": "생쥐의 새 집 찾기",
+    "author": "Michele Fry",
+    "illustrator": "Amy Uzzell & Jennifer Jacobs",
+    "level": 1,
+    "levelLabel": "1단계 · 기초",
+    "category": "현대 동물 그림책",
+    "year": 2014,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "새 집을 찾던 작은 생쥐가 강아지, 앵무새, 물고기 친구의 집에서 자 보다가, 자기에게 딱 맞는 따뜻하고 아늑한 집을 찾는 이야기예요.",
+    "pageCount": 11,
+    "wordCount": 98,
+    "cover": "./assets/books/31-a-house-for-mouse/cover.webp",
+    "accentColor": "#D48A45",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Michele Fry, Amy Uzzell, Jennifer Jacobs",
+    "jamsuneStage": "J1~J2"
+  },
+  {
+    "id": "32-bathtub-safari",
+    "number": 32,
+    "titleEn": "Bathtub Safari",
+    "titleKo": "욕조 속 사파리 모험",
+    "author": "Tracy Lynn Chemaly",
+    "illustrator": "Robert McEwan & Sarah-Jane Williams",
+    "level": 1,
+    "levelLabel": "1단계 · 기초",
+    "category": "현대 상상 그림책",
+    "year": 2014,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "목욕을 좋아하는 잭의 욕조가 갑자기 신나는 사파리로 변신해요! 악어, 코끼리, 기린, 하마, 사자까지 만나는 상상의 모험이에요.",
+    "pageCount": 11,
+    "wordCount": 107,
+    "cover": "./assets/books/32-bathtub-safari/cover.webp",
+    "accentColor": "#3E9BB8",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Tracy Lynn Chemaly, Robert McEwan, Sarah-Jane Williams",
+    "jamsuneStage": "J1~J2"
+  },
+  {
+    "id": "33-is-there-anyone-like-me",
+    "number": 33,
+    "titleEn": "Is There Anyone Like Me?",
+    "titleKo": "세상에 나랑 똑같은 친구가 있을까?",
+    "author": "Fred Strydom",
+    "illustrator": "Jess Jardim-Wedepohl & Stephen Wallace",
+    "level": 1,
+    "levelLabel": "1단계 · 기초",
+    "category": "현대 마음 그림책",
+    "year": 2015,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "작은 당나귀가 세상에 자기와 똑같은 친구가 있는지 곳곳을 찾아다니다가, 모두가 세상에 단 하나뿐인 소중한 존재라는 걸 깨닫는 이야기예요.",
+    "pageCount": 12,
+    "wordCount": 120,
+    "cover": "./assets/books/33-is-there-anyone-like-me/cover.webp",
+    "accentColor": "#5C7DC4",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Fred Strydom, Jess Jardim-Wedepohl, Stephen Wallace",
+    "jamsuneStage": "J1~J2"
+  },
+  {
+    "id": "34-what-if",
+    "number": 34,
+    "titleEn": "What If?",
+    "titleKo": "만약에 말야",
+    "author": "Julie Ann Smith-Belton",
+    "illustrator": "MaryAn Hampton & Cristy Zinn",
+    "level": 2,
+    "levelLabel": "2단계 · 초급",
+    "category": "현대 상상 그림책",
+    "year": 2015,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "파란 계단에 앉아 엉뚱하고 재미있는 상상을 펼치는 난디! 만약 젤리빈을 먹고 높이 뛴다면, 집이 로켓이라면 어떤 일이 벌어질까요?",
+    "pageCount": 12,
+    "wordCount": 154,
+    "cover": "./assets/books/34-what-if/cover.webp",
+    "accentColor": "#4F9A8A",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Julie Ann Smith-Belton, MaryAn Hampton, Cristy Zinn",
+    "jamsuneStage": "J1~J2"
+  },
+  {
+    "id": "35-little-ants-big-plan",
+    "number": 35,
+    "titleEn": "Little Ant's Big Plan",
+    "titleKo": "꼬마 개미의 큰 계획",
+    "author": "Candice Dingwall",
+    "illustrator": "Steven McKimmie & Telri Stoop",
+    "level": 2,
+    "levelLabel": "2단계 · 초급",
+    "category": "현대 동물 그림책",
+    "year": 2015,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "먹이를 모으기보다 책 읽기를 더 좋아하던 꼬마 개미가, 책에서 읽은 ‘식당’ 이야기를 떠올려 모두를 배부르게 돕는 멋진 이야기예요.",
+    "pageCount": 12,
+    "wordCount": 205,
+    "cover": "./assets/books/35-little-ants-big-plan/cover.webp",
+    "accentColor": "#C96A42",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Candice Dingwall, Steven McKimmie, Telri Stoop",
+    "jamsuneStage": "J2"
+  },
+  {
+    "id": "36-lara-the-yellow-ladybird",
+    "number": 36,
+    "titleEn": "Lara the Yellow Ladybird",
+    "titleKo": "노란 무당벌레 라라",
+    "author": "Martha Evans",
+    "illustrator": "Catherine Holtzhausen & Nadene Kriel",
+    "level": 2,
+    "levelLabel": "2단계 · 초급",
+    "category": "현대 동물 그림책",
+    "year": 2016,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "다른 친구들과 달리 노란 날개를 가진 무당벌레 라라가 빨간 날개로 칠해 보았다가, 자기 본래의 모습이 가장 소중하고 특별하다는 걸 알게 되는 이야기예요.",
+    "pageCount": 12,
+    "wordCount": 210,
+    "cover": "./assets/books/36-lara-the-yellow-ladybird/cover.webp",
+    "accentColor": "#E0A526",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2016) — Martha Evans, Catherine Holtzhausen, Nadene Kriel",
+    "jamsuneStage": "J2"
+  },
+  {
+    "id": "37-thatos-birthday-surprise",
+    "number": 37,
+    "titleEn": "Thato's Birthday Surprise",
+    "titleKo": "타토의 생일 깜짝 선물",
+    "author": "Jodi Houareau",
+    "illustrator": "Brad Cuzen & Corinne Lamoral-Rosmarin",
+    "level": 2,
+    "levelLabel": "2단계 · 초급",
+    "category": "현대 일상 그림책",
+    "year": 2015,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "생일이 일주일 남은 타토가 엄마가 준비한 깜짝 선물이 무엇일지 월요일부터 토요일까지 즐겁게 상상해요. 드디어 일요일, 세상 최고의 선물이 찾아와요!",
+    "pageCount": 12,
+    "wordCount": 216,
+    "cover": "./assets/books/37-thatos-birthday-surprise/cover.webp",
+    "accentColor": "#D9687A",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Jodi Houareau, Brad Cuzen, Corinne Lamoral-Rosmarin",
+    "jamsuneStage": "J2"
+  },
+  {
+    "id": "38-sleepy-mr-sloth",
+    "number": 38,
+    "titleEn": "Sleepy Mr Sloth",
+    "titleKo": "잠꾸러기 나무늘보 아저씨",
+    "author": "Graham Paterson",
+    "illustrator": "Paul Kennedy & Nick Mulgrew",
+    "level": 3,
+    "levelLabel": "3단계 · 도약",
+    "category": "현대 동물 그림책",
+    "year": 2014,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "잠꾸러기 나무늘보 아저씨가 낮잠 잘 나뭇가지를 찾다가 기린, 벌집, 뱀, 시끄러운 새와 부딪혀요. 과연 편안한 잠자리를 찾을 수 있을까요?",
+    "pageCount": 12,
+    "wordCount": 244,
+    "cover": "./assets/books/38-sleepy-mr-sloth/cover.webp",
+    "accentColor": "#5A9B64",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Graham Paterson, Paul Kennedy, Nick Mulgrew",
+    "jamsuneStage": "J2"
+  },
+  {
+    "id": "39-amazing-daisy",
+    "number": 39,
+    "titleEn": "Amazing Daisy!",
+    "titleKo": "멋진 데이지!",
+    "author": "Nozizwe Herero",
+    "illustrator": "Siya Masuku & Leona Ingram",
+    "level": 3,
+    "levelLabel": "3단계 · 도약",
+    "category": "현대 성장 그림책",
+    "year": 2015,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "하늘을 날고 싶었던 작은 병아리 데이지! 다른 닭들이 비웃고 자꾸 넘어져도 포기하지 않고 날갯짓해 마침내 하늘을 나는 멋진 성장 이야기예요.",
+    "pageCount": 12,
+    "wordCount": 339,
+    "cover": "./assets/books/39-amazing-daisy/cover.webp",
+    "accentColor": "#E6853C",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Nozizwe Herero, Siya Masuku, Leona Ingram",
+    "jamsuneStage": "J3"
+  },
+  {
+    "id": "40-tortoise-finds-his-home",
+    "number": 40,
+    "titleEn": "Tortoise Finds His Home",
+    "titleKo": "집을 찾아 나선 거북이",
+    "author": "Maya Fowler",
+    "illustrator": "Katrin Coetzer & Damian Gibbs",
+    "level": 3,
+    "levelLabel": "3단계 · 도약",
+    "category": "현대 동물 그림책",
+    "year": 2014,
+    "isModern": true,
+    "license": "CC BY 4.0",
+    "summaryKo": "집을 잃어버렸다며 초원을 걷는 거북이를 달팽이, 참새, 무당벌레, 생쥐 친구들이 등껍질 위에서 함께 도와줘요. 그런데 비바람이 치자 놀라운 반전이 펼쳐져요!",
+    "pageCount": 12,
+    "wordCount": 383,
+    "cover": "./assets/books/40-tortoise-finds-his-home/cover.webp",
+    "accentColor": "#7A8B4A",
+    "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Maya Fowler, Katrin Coetzer, Damian Gibbs",
+    "jamsuneStage": "J3"
   }
 ]

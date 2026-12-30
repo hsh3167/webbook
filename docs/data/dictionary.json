@@ -110,6 +110,16 @@
       "exampleKo": "빠른 토끼가 저 멀리 앞서 달렸어요.",
       "audio": "./audio/words/ahead.mp3"
     },
+    "air": {
+      "word": "air",
+      "readingKo": "에어",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "공기, 하늘",
+      "explanationKo": "우리 주위를 둘러싸고 숨 쉴 수 있게 해 주는 보이지 않는 기체예요.",
+      "exampleEn": "Birds fly high in the air.",
+      "exampleKo": "새들이 하늘 높이 날아요.",
+      "audio": "./audio/words/air.mp3"
+    },
     "alarm": {
       "word": "alarm",
       "readingKo": "얼람",
@@ -140,6 +150,16 @@
       "exampleKo": "엄마는 밖에서 노는 걸 허락해 주셨어요.",
       "audio": "./audio/words/allow.mp3"
     },
+    "alone": {
+      "word": "alone",
+      "readingKo": "얼론",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "혼자서, 외롭게",
+      "explanationKo": "다른 사람 없이 나 혼자만 있는 모습을 말해요.",
+      "exampleEn": "She sat alone on the bench.",
+      "exampleKo": "그녀는 벤치에 혼자 앉아 있었어요.",
+      "audio": "./audio/words/alone.mp3"
+    },
     "already": {
       "word": "already",
       "readingKo": "올레디",
@@ -159,6 +179,16 @@
       "exampleEn": "Jack stared up in amazement.",
       "exampleKo": "잭은 깜짝 놀라 위를 올려다보았어요.",
       "audio": "./audio/words/amazement.mp3"
+    },
+    "amazing": {
+      "word": "amazing",
+      "readingKo": "어메이징",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "놀라운, 아주 멋진",
+      "explanationKo": "입이 딱 벌어질 만큼 대단하고 신기할 때 쓰는 말이에요.",
+      "exampleEn": "Oh Daisy, you are amazing!",
+      "exampleKo": "오 데이지, 넌 정말 멋져!",
+      "audio": "./audio/words/amazing.mp3"
     },
     "ancient": {
       "word": "ancient",
@@ -270,6 +300,16 @@
       "exampleKo": "엄마는 아기를 품에 꼭 안으셨어요.",
       "audio": "./audio/words/arm.mp3"
     },
+    "around": {
+      "word": "around",
+      "readingKo": "어라운드",
+      "pos": "앞놓임씨 (전치사)",
+      "meaningKo": "주위에, 이리저리",
+      "explanationKo": "어떤 것의 둘레를 빙 둘러싸거나 여러 곳을 돌아다니는 뜻이에요.",
+      "exampleEn": "I looked around the park.",
+      "exampleKo": "나는 공원 주위를 둘러보았어요.",
+      "audio": "./audio/words/around.mp3"
+    },
     "arrive": {
       "word": "arrive",
       "readingKo": "어라이브",
@@ -370,6 +410,36 @@
       "exampleKo": "잭은 도끼를 가지러 달려갔어요.",
       "audio": "./audio/words/axe.mp3"
     },
+    "baby": {
+      "word": "baby",
+      "readingKo": "베이비",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "아기, 아주 어린",
+      "explanationKo": "갓 태어났거나 아직 아주 어린 아이나 동물을 말해요.",
+      "exampleEn": "The baby sister smiled brightly.",
+      "exampleKo": "어린 여동생이 환하게 웃었어요.",
+      "audio": "./audio/words/baby.mp3"
+    },
+    "background": {
+      "word": "background",
+      "readingKo": "백그라운드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "배경, 뒤쪽",
+      "explanationKo": "그림이나 장면에서 주인공 뒤쪽에 보이는 부분을 뜻해요.",
+      "exampleEn": "Something is hiding in the background.",
+      "exampleKo": "뒤쪽에 무언가가 숨어 있어요.",
+      "audio": "./audio/words/background.mp3"
+    },
+    "bad": {
+      "word": "bad",
+      "readingKo": "배드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "나쁜, 속상한",
+      "explanationKo": "기분이 좋지 않거나 행동이 옳지 않을 때 쓰는 말이에요.",
+      "exampleEn": "Little Ant felt really bad.",
+      "exampleKo": "꼬마 개미는 기분이 무척 속상했어요.",
+      "audio": "./audio/words/bad.mp3"
+    },
     "bag": {
       "word": "bag",
       "readingKo": "백",
@@ -420,6 +490,16 @@
       "exampleKo": "마법사는 열기구를 타고 떠났어요.",
       "audio": "./audio/words/balloon.mp3"
     },
+    "bam": {
+      "word": "bam",
+      "readingKo": "뱀",
+      "pos": "감탄사",
+      "meaningKo": "쿵!, 쾅!",
+      "explanationKo": "무언가가 세게 부딪히거나 떨어질 때 나는 큰 소리예요.",
+      "exampleEn": "BAM! The box fell down.",
+      "exampleKo": "쿵! 상자가 떨어졌어요.",
+      "audio": "./audio/words/bam.mp3"
+    },
     "bark": {
       "word": "bark",
       "readingKo": "바크",
@@ -439,6 +519,26 @@
       "exampleEn": "She carried a basket of warm cake.",
       "exampleKo": "그녀는 따뜻한 케이크가 든 바구니를 들었어요.",
       "audio": "./audio/words/basket.mp3"
+    },
+    "bath": {
+      "word": "bath",
+      "readingKo": "배스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "목욕",
+      "explanationKo": "따뜻한 물에 몸을 깨끗이 씻는 것을 말해요.",
+      "exampleEn": "Lara took a long warm bath.",
+      "exampleKo": "라라는 오래도록 따뜻한 목욕을 했어요.",
+      "audio": "./audio/words/bath.mp3"
+    },
+    "bathtub": {
+      "word": "bathtub",
+      "readingKo": "배스터브",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "욕조",
+      "explanationKo": "물을 받아 놓고 들어가서 목욕하는 큰 통이에요.",
+      "exampleEn": "Jack loves his bathtub safari.",
+      "exampleKo": "잭은 욕조 속 사파리를 정말 좋아해요.",
+      "audio": "./audio/words/bathtub.mp3"
     },
     "beak": {
       "word": "beak",
@@ -520,6 +620,26 @@
       "exampleKo": "그녀의 침실은 밝은 정원을 향해 있었어요.",
       "audio": "./audio/words/bedroom.mp3"
     },
+    "bee": {
+      "word": "bee",
+      "readingKo": "비",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "벌, 꿀벌",
+      "explanationKo": "꽃에서 꿀을 모으고 윙윙 소리를 내며 나는 노란 줄무늬 곤충이에요.",
+      "exampleEn": "A little bee flew to the flower.",
+      "exampleKo": "작은 벌이 꽃으로 날아갔어요.",
+      "audio": "./audio/words/bee.mp3"
+    },
+    "beehive": {
+      "word": "beehive",
+      "readingKo": "비하이브",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "벌집",
+      "explanationKo": "벌들이 함께 모여 살며 꿀을 저장하는 집이에요.",
+      "exampleEn": "Look out! There is a beehive.",
+      "exampleKo": "조심해요! 저기에 벌집이 있어요.",
+      "audio": "./audio/words/beehive.mp3"
+    },
     "beetle": {
       "word": "beetle",
       "readingKo": "비틀",
@@ -600,6 +720,16 @@
       "exampleKo": "왕은 사랑하는 딸을 꼭 안았어요.",
       "audio": "./audio/words/beloved.mp3"
     },
+    "below": {
+      "word": "below",
+      "readingKo": "빌로우",
+      "pos": "앞놓임씨 (전치사)",
+      "meaningKo": "아래에, 밑에",
+      "explanationKo": "어떤 것보다 더 낮은 쪽에 있다는 뜻이에요.",
+      "exampleEn": "She looked at the farm below.",
+      "exampleKo": "그녀는 아래에 있는 농장을 내려다보았어요.",
+      "audio": "./audio/words/below.mp3"
+    },
     "beneath": {
       "word": "beneath",
       "readingKo": "비니스",
@@ -609,6 +739,16 @@
       "exampleEn": "They rested beneath a shady tree.",
       "exampleKo": "그들은 그늘진 나무 아래에서 쉬었어요.",
       "audio": "./audio/words/beneath.mp3"
+    },
+    "best": {
+      "word": "best",
+      "readingKo": "베스트",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "가장 좋은, 최고의",
+      "explanationKo": "여러 개 중에서 제일 훌륭하고 마음에 드는 것을 말해요.",
+      "exampleEn": "It is the best present ever!",
+      "exampleKo": "세상에서 가장 멋진 선물이에요!",
+      "audio": "./audio/words/best.mp3"
     },
     "better": {
       "word": "better",
@@ -629,6 +769,26 @@
       "exampleEn": "The biggest egg hatched last.",
       "exampleKo": "가장 큰 알이 마지막에 깨어났어요.",
       "audio": "./audio/words/biggest.mp3"
+    },
+    "bird": {
+      "word": "bird",
+      "readingKo": "버드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "새",
+      "explanationKo": "날개와 깃털이 있고 하늘을 날 수 있는 동물이에요.",
+      "exampleEn": "A blue bird sang in the tree.",
+      "exampleKo": "파란 새 한 마리가 나무에서 노래했어요.",
+      "audio": "./audio/words/bird.mp3"
+    },
+    "birthday": {
+      "word": "birthday",
+      "readingKo": "버스데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "생일",
+      "explanationKo": "내가 세상에 태어난 날을 해마다 축하하는 특별한 날이에요.",
+      "exampleEn": "Happy birthday to you!",
+      "exampleKo": "생일 축하해요!",
+      "audio": "./audio/words/birthday.mp3"
     },
     "bite": {
       "word": "bite",
@@ -720,6 +880,16 @@
       "exampleKo": "늑대가 지푸라기 집을 불어 날렸어요.",
       "audio": "./audio/words/blow.mp3"
     },
+    "blue": {
+      "word": "blue",
+      "readingKo": "블루",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "파란색의",
+      "explanationKo": "맑은 하늘이나 깊은 바다 같은 파란 빛깔을 말해요.",
+      "exampleEn": "Nandi sat on the blue steps.",
+      "exampleKo": "난디는 파란 계단에 앉아 있었어요.",
+      "audio": "./audio/words/blue.mp3"
+    },
     "boast": {
       "word": "boast",
       "readingKo": "보스트",
@@ -760,6 +930,16 @@
       "exampleKo": "제마이마는 예쁜 파란 모자를 썼어요.",
       "audio": "./audio/words/bonnet.mp3"
     },
+    "bookshelf": {
+      "word": "bookshelf",
+      "readingKo": "북셸프",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "책장",
+      "explanationKo": "책을 가지런히 꽂아 두고 정리하는 가구예요.",
+      "exampleEn": "Mouse found a cozy bookshelf.",
+      "exampleKo": "생쥐는 아늑한 책장을 찾았어요.",
+      "audio": "./audio/words/bookshelf.mp3"
+    },
     "booming": {
       "word": "booming",
       "readingKo": "부밍",
@@ -769,6 +949,16 @@
       "exampleEn": "The lion gave a booming roar.",
       "exampleKo": "사자가 우렁찬 포효를 했어요.",
       "audio": "./audio/words/booming.mp3"
+    },
+    "boot": {
+      "word": "boot",
+      "readingKo": "부트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "장화, 부츠",
+      "explanationKo": "발목이나 종아리까지 올라오는 튼튼한 신발이에요.",
+      "exampleEn": "He wore his red soccer boots.",
+      "exampleKo": "그는 빨간 축구화를 신었어요.",
+      "audio": "./audio/words/boot.mp3"
     },
     "both": {
       "word": "both",
@@ -839,6 +1029,16 @@
       "exampleEn": "Papa Bear had a huge bowl.",
       "exampleKo": "아빠 곰은 아주 큰 그릇을 가졌어요.",
       "audio": "./audio/words/bowl.mp3"
+    },
+    "box": {
+      "word": "box",
+      "readingKo": "박스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "상자",
+      "explanationKo": "물건을 담아서 보관할 수 있는 네모난 통이에요.",
+      "exampleEn": "She opened the treasure box.",
+      "exampleKo": "그녀는 보물 상자를 열었어요.",
+      "audio": "./audio/words/box.mp3"
     },
     "bracken": {
       "word": "bracken",
@@ -1090,6 +1290,16 @@
       "exampleKo": "도로시는 물이 든 양동이를 들었어요.",
       "audio": "./audio/words/bucket.mp3"
     },
+    "bug": {
+      "word": "bug",
+      "readingKo": "버그",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "벌레, 곤충",
+      "explanationKo": "개미나 무당벌레처럼 아주 작은 벌레들을 말해요.",
+      "exampleEn": "Lara was a special little bug.",
+      "exampleKo": "라라는 특별한 작은 벌레였어요.",
+      "audio": "./audio/words/bug.mp3"
+    },
     "build": {
       "word": "build",
       "readingKo": "빌드",
@@ -1120,6 +1330,16 @@
       "exampleKo": "그녀는 나무에 코를 콩 부딪쳤어요.",
       "audio": "./audio/words/bump.mp3"
     },
+    "bun": {
+      "word": "bun",
+      "readingKo": "번",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "둥근 빵, 햄버거 빵",
+      "explanationKo": "부드럽고 동그랗게 구운 작은 빵을 뜻해요.",
+      "exampleEn": "The ant carried a warm bun.",
+      "exampleKo": "개미가 따뜻한 둥근 빵을 날랐어요.",
+      "audio": "./audio/words/bun.mp3"
+    },
     "bundle": {
       "word": "bundle",
       "readingKo": "번들",
@@ -1139,6 +1359,16 @@
       "exampleEn": "The little bunny hopped away.",
       "exampleKo": "아기 토끼가 폴짝 뛰어갔어요.",
       "audio": "./audio/words/bunny.mp3"
+    },
+    "burger": {
+      "word": "burger",
+      "readingKo": "버거",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "햄버거",
+      "explanationKo": "둥근 빵 사이에 고기 패티와 채소를 넣은 맛있는 음식이에요.",
+      "exampleEn": "They found a giant burger!",
+      "exampleKo": "그들은 커다란 햄버거를 찾았어요!",
+      "audio": "./audio/words/burger.mp3"
     },
     "burst": {
       "word": "burst",
@@ -1200,6 +1430,16 @@
       "exampleKo": "그녀는 노란 들꽃 너머로 막대를 던졌어요.",
       "audio": "./audio/words/buttercup.mp3"
     },
+    "butterfly": {
+      "word": "butterfly",
+      "readingKo": "버터플라이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "나비",
+      "explanationKo": "알록달록한 날개로 꽃 사이를 팔랑거리며 나는 곤충이에요.",
+      "exampleEn": "Bibi Butterfly waved hello.",
+      "exampleKo": "나비 비비가 반갑게 인사했어요.",
+      "audio": "./audio/words/butterfly.mp3"
+    },
     "button": {
       "word": "button",
       "readingKo": "버튼",
@@ -1219,6 +1459,16 @@
       "exampleEn": "A gnat buzzed near the lion.",
       "exampleKo": "각다귀가 사자 곁에서 윙윙거렸어요.",
       "audio": "./audio/words/buzz.mp3"
+    },
+    "cake": {
+      "word": "cake",
+      "readingKo": "케이크",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "케이크",
+      "explanationKo": "생일이나 기쁜 날에 촛불을 꽂아 나눠 먹는 달콤한 빵이에요.",
+      "exampleEn": "We ate a big birthday cake.",
+      "exampleKo": "우리는 커다란 생일 케이크를 먹었어요.",
+      "audio": "./audio/words/cake.mp3"
     },
     "candlestick": {
       "word": "candlestick",
@@ -1420,6 +1670,16 @@
       "exampleKo": "노란 아기 오리들이 즐겁게 삐약거렸어요.",
       "audio": "./audio/words/cheep.mp3"
     },
+    "cheer": {
+      "word": "cheer",
+      "readingKo": "치어",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "환호하다, 응원하다",
+      "explanationKo": "기쁘거나 신이 나서 힘차게 박수 치고 소리치는 것을 말해요.",
+      "exampleEn": "All the ants began to cheer.",
+      "exampleKo": "모든 개미가 환호하기 시작했어요.",
+      "audio": "./audio/words/cheer.mp3"
+    },
     "cheerfully": {
       "word": "cheerfully",
       "readingKo": "치어풀리",
@@ -1459,6 +1719,16 @@
       "exampleEn": "The hen fed her little chicks.",
       "exampleKo": "암탉은 아기 병아리들에게 먹이를 주었어요.",
       "audio": "./audio/words/chick.mp3"
+    },
+    "chicken": {
+      "word": "chicken",
+      "readingKo": "치킨",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "닭",
+      "explanationKo": "농장에 살며 알을 낳고 날개를 퍼덕이는 새예요.",
+      "exampleEn": "Daisy was a brave little chicken.",
+      "exampleKo": "데이지가 용감한 작은 닭이었어요.",
+      "audio": "./audio/words/chicken.mp3"
     },
     "chilly": {
       "word": "chilly",
@@ -1559,6 +1829,16 @@
       "exampleEn": "The children clapped with joy.",
       "exampleKo": "아이들은 기뻐하며 손뼉을 쳤어요.",
       "audio": "./audio/words/clap.mp3"
+    },
+    "classmate": {
+      "word": "classmate",
+      "readingKo": "클래스메이트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "반 친구",
+      "explanationKo": "학교에서 같은 교실에 다니며 함께 공부하고 노는 친구예요.",
+      "exampleEn": "My classmates are very kind.",
+      "exampleKo": "우리 반 친구들은 정말 친절해요.",
+      "audio": "./audio/words/classmate.mp3"
     },
     "clean": {
       "word": "clean",
@@ -1730,6 +2010,16 @@
       "exampleKo": "엄마 곰의 그릇은 너무 차가웠어요.",
       "audio": "./audio/words/cold.mp3"
     },
+    "collect": {
+      "word": "collect",
+      "readingKo": "콜렉트",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "모으다, 수집하다",
+      "explanationKo": "여기저기 흩어진 물건이나 먹이를 한곳에 차곡차곡 모으는 거예요.",
+      "exampleEn": "Ants collect food for winter.",
+      "exampleKo": "개미들은 겨울을 위해 먹이를 모아요.",
+      "audio": "./audio/words/collect.mp3"
+    },
     "collie": {
       "word": "collie",
       "readingKo": "콜리",
@@ -1819,6 +2109,26 @@
       "exampleEn": "They shared lively conversations.",
       "exampleKo": "그들은 즐거운 대화를 나누었어요.",
       "audio": "./audio/words/conversation.mp3"
+    },
+    "cook": {
+      "word": "cook",
+      "readingKo": "쿡",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "요리하다",
+      "explanationKo": "재료를 다듬고 익혀서 맛있는 음식을 만드는 거예요.",
+      "exampleEn": "Dad likes to cook supper.",
+      "exampleKo": "아빠는 저녁을 요리하는 걸 좋아해요.",
+      "audio": "./audio/words/cook.mp3"
+    },
+    "coop": {
+      "word": "coop",
+      "readingKo": "쿠프",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "닭장",
+      "explanationKo": "닭들이 비바람을 피하고 잠을 자는 작은 집이에요.",
+      "exampleEn": "Daisy climbed the chicken coop.",
+      "exampleKo": "데이지는 닭장 위로 올라갔어요.",
+      "audio": "./audio/words/coop.mp3"
     },
     "corner": {
       "word": "corner",
@@ -2110,6 +2420,16 @@
       "exampleKo": "“점점 더 신기해지네!” 앨리스가 놀랐어요.",
       "audio": "./audio/words/curiouser.mp3"
     },
+    "curl": {
+      "word": "curl",
+      "readingKo": "컬",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "곱슬머리, 동그랗게 말린 것",
+      "explanationKo": "털이나 머리카락이 돌돌 말려 있는 모양이에요.",
+      "exampleEn": "The donkey had cute curls.",
+      "exampleKo": "당나귀에게 귀여운 곱슬 털이 있었어요.",
+      "audio": "./audio/words/curl.mp3"
+    },
     "curtain": {
       "word": "curtain",
       "readingKo": "커튼",
@@ -2149,6 +2469,16 @@
       "exampleEn": "The cyclone lifted Dorothy’s house.",
       "exampleKo": "회오리바람이 도로시의 집을 들어 올렸어요.",
       "audio": "./audio/words/cyclone.mp3"
+    },
+    "dad": {
+      "word": "dad",
+      "readingKo": "대드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "아빠",
+      "explanationKo": "아버지를 친근하게 부르는 말이에요.",
+      "exampleEn": "Dad read me a funny story.",
+      "exampleKo": "아빠가 재미있는 이야기를 읽어 주셨어요.",
+      "audio": "./audio/words/dad.mp3"
     },
     "damp": {
       "word": "damp",
@@ -2209,6 +2539,16 @@
       "exampleEn": "Puss wore tall dashing boots.",
       "exampleKo": "푸스는 멋지고 당당한 긴 장화를 신었어요.",
       "audio": "./audio/words/dashing.mp3"
+    },
+    "day": {
+      "word": "day",
+      "readingKo": "데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "날, 하루",
+      "explanationKo": "해가 떠 있는 낮이나 아침부터 밤까지의 하루를 말해요.",
+      "exampleEn": "Seven days make one week.",
+      "exampleKo": "칠 일이 모이면 일주일이 돼요.",
+      "audio": "./audio/words/day.mp3"
     },
     "dazzling": {
       "word": "dazzling",
@@ -2360,6 +2700,16 @@
       "exampleKo": "그는 다른 친구들과 다르게 보였어요.",
       "audio": "./audio/words/different.mp3"
     },
+    "difficult": {
+      "word": "difficult",
+      "readingKo": "디피컬트",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "어려운, 힘든",
+      "explanationKo": "쉽게 해내기 힘들어서 많은 노력이 필요한 것을 말해요.",
+      "exampleEn": "Flying is difficult for chickens.",
+      "exampleKo": "날기는 닭에게 아주 어려워요.",
+      "audio": "./audio/words/difficult.mp3"
+    },
     "dignified": {
       "word": "dignified",
       "readingKo": "디그니파이드",
@@ -2509,6 +2859,16 @@
       "exampleEn": "Noisy drumbeats tempted Pinocchio.",
       "exampleKo": "시끄러운 북소리가 피노키오를 이끌었어요.",
       "audio": "./audio/words/drumbeat.mp3"
+    },
+    "dry": {
+      "word": "dry",
+      "readingKo": "드라이",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "마른, 보송보송한",
+      "explanationKo": "물기가 전혀 없어서 젖지 않고 기분 좋게 뽀송뽀송한 상태예요.",
+      "exampleEn": "Mouse needed a warm, dry bed.",
+      "exampleKo": "생쥐는 따뜻하고 보송한 침대가 필요했어요.",
+      "audio": "./audio/words/dry.mp3"
     },
     "duck": {
       "word": "duck",
@@ -2730,6 +3090,26 @@
       "exampleKo": "그들은 저녁에 식사를 했어요.",
       "audio": "./audio/words/evening.mp3"
     },
+    "ever": {
+      "word": "ever",
+      "readingKo": "에버",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "여태껏, 언제나",
+      "explanationKo": "지금까지 살아오면서 한 번이라도 또는 언제든을 뜻해요.",
+      "exampleEn": "It is the best idea ever!",
+      "exampleKo": "여태껏 가장 멋진 생각이에요!",
+      "audio": "./audio/words/ever.mp3"
+    },
+    "every": {
+      "word": "every",
+      "readingKo": "에브리",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "모든, 매~",
+      "explanationKo": "빠지는 것 없이 하나하나 전부 다를 가리켜요.",
+      "exampleEn": "Every day she practiced flying.",
+      "exampleKo": "그녀는 매일매일 나는 연습을 했어요.",
+      "audio": "./audio/words/every.mp3"
+    },
     "everywhere": {
       "word": "everywhere",
       "readingKo": "에브리웨어",
@@ -2739,6 +3119,26 @@
       "exampleEn": "Flowers bloomed everywhere in spring.",
       "exampleKo": "봄에는 꽃이 어디에나 피어나요.",
       "audio": "./audio/words/everywhere.mp3"
+    },
+    "exactly": {
+      "word": "exactly",
+      "readingKo": "이그잭틀리",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "정확하게, 딱",
+      "explanationKo": "조금의 틀림도 없이 바로 그대로라는 뜻이에요.",
+      "exampleEn": "Thato knows exactly what to do.",
+      "exampleKo": "타토는 무엇을 할지 정확히 알고 있어요.",
+      "audio": "./audio/words/exactly.mp3"
+    },
+    "except": {
+      "word": "except",
+      "readingKo": "익셉트",
+      "pos": "앞놓임씨 (전치사)",
+      "meaningKo": "~을 빼고, 제외하고",
+      "explanationKo": "나머지는 다 그렇지만 이것만 다르다고 할 때 써요.",
+      "exampleEn": "I never paint, except for fun.",
+      "exampleKo": "재미로 할 때만 빼고는 절대 안 칠해.",
+      "audio": "./audio/words/except.mp3"
     },
     "explain": {
       "word": "explain",
@@ -2779,6 +3179,16 @@
       "exampleEn": "Open your sparkling eyes!",
       "exampleKo": "반짝이는 눈을 떠 보세요!",
       "audio": "./audio/words/eye.mp3"
+    },
+    "face": {
+      "word": "face",
+      "readingKo": "페이스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "얼굴",
+      "explanationKo": "눈, 코, 입이 있는 앞쪽 머리 부분이에요.",
+      "exampleEn": "She smiled with a happy face.",
+      "exampleKo": "그녀는 행복한 얼굴로 미소 지었어요.",
+      "audio": "./audio/words/face.mp3"
     },
     "faded": {
       "word": "faded",
@@ -2910,6 +3320,16 @@
       "exampleKo": "피터는 아주 빠르게 집으로 달렸어요.",
       "audio": "./audio/words/fast.mp3"
     },
+    "favorite": {
+      "word": "favorite",
+      "readingKo": "페이버릿",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "가장 좋아하는",
+      "explanationKo": "다른 무엇보다 제일 마음에 들고 사랑하는 것을 말해요. 영국식 철자는 favourite예요.",
+      "exampleEn": "Blue is my favorite color.",
+      "exampleKo": "파란색은 내가 가장 좋아하는 색이에요.",
+      "audio": "./audio/words/favorite.mp3"
+    },
     "fearless": {
       "word": "fearless",
       "readingKo": "피어리스",
@@ -2939,6 +3359,16 @@
       "exampleEn": "The goose had pure golden feathers.",
       "exampleKo": "거위는 순금빛 깃털을 가졌어요.",
       "audio": "./audio/words/feather.mp3"
+    },
+    "feed": {
+      "word": "feed",
+      "readingKo": "피드",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "먹다, 먹이를 주다",
+      "explanationKo": "배가 고프지 않게 음식을 먹거나 다른 이에게 밥을 주는 거예요.",
+      "exampleEn": "Ants work hard to feed everyone.",
+      "exampleKo": "개미들은 모두의 먹이를 구하려 열심히 일해요.",
+      "audio": "./audio/words/feed.mp3"
     },
     "feel": {
       "word": "feel",
@@ -3020,6 +3450,16 @@
       "exampleKo": "그는 자루를 양파로 가득 채웠어요.",
       "audio": "./audio/words/fill.mp3"
     },
+    "fin": {
+      "word": "fin",
+      "readingKo": "핀",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "지느러미, 오리발",
+      "explanationKo": "물고기가 헤엄칠 때 쓰는 날개 같은 부분이나 물놀이 오리발이에요.",
+      "exampleEn": "Fish swim fast with their fins.",
+      "exampleKo": "물고기는 지느러미로 빠르게 헤엄쳐요.",
+      "audio": "./audio/words/fin.mp3"
+    },
     "finally": {
       "word": "finally",
       "readingKo": "파이널리",
@@ -3069,6 +3509,16 @@
       "exampleEn": "The first pig used yellow straw.",
       "exampleKo": "첫째 돼지는 노란 지푸라기를 썼어요.",
       "audio": "./audio/words/first.mp3"
+    },
+    "fish": {
+      "word": "fish",
+      "readingKo": "피시",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "물고기",
+      "explanationKo": "물속에서 지느러미를 움직이며 헤엄쳐 사는 동물이에요.",
+      "exampleEn": "A golden fish swam in the tank.",
+      "exampleKo": "금붕어가 어항 속에서 헤엄쳤어요.",
+      "audio": "./audio/words/fish.mp3"
     },
     "flap": {
       "word": "flap",
@@ -3190,6 +3640,16 @@
       "exampleKo": "카드들이 가을 낙엽처럼 팔랑였어요.",
       "audio": "./audio/words/flutter.mp3"
     },
+    "fly": {
+      "word": "fly",
+      "readingKo": "플라이",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "날다",
+      "explanationKo": "새나 비행기처럼 날개로 공중에 떠올라 나아가는 거예요.",
+      "exampleEn": "One day I will fly high!",
+      "exampleKo": "언젠가 나도 높이 날 거야!",
+      "audio": "./audio/words/fly.mp3"
+    },
     "foaming": {
       "word": "foaming",
       "readingKo": "포밍",
@@ -3199,6 +3659,16 @@
       "exampleEn": "He braved the foaming sea waves.",
       "exampleKo": "그는 거품 이는 바닷물결을 헤쳤어요.",
       "audio": "./audio/words/foaming.mp3"
+    },
+    "following": {
+      "word": "following",
+      "readingKo": "팔로잉",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "다음의, 뒤따르는",
+      "explanationKo": "바로 그 뒤에 이어서 오는 날이나 차례를 말해요.",
+      "exampleEn": "The following day was sunny.",
+      "exampleKo": "그다음 날은 화창했어요.",
+      "audio": "./audio/words/following.mp3"
     },
     "fondly": {
       "word": "fondly",
@@ -3310,6 +3780,16 @@
       "exampleKo": "우리 마을을 구해 주어 고마워요!",
       "audio": "./audio/words/freeing.mp3"
     },
+    "friday": {
+      "word": "friday",
+      "readingKo": "프라이데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "금요일",
+      "explanationKo": "일주일 중 목요일 다음이고 토요일 앞인 요일이에요.",
+      "exampleEn": "On Friday we play soccer.",
+      "exampleKo": "금요일에 우리는 축구를 해요.",
+      "audio": "./audio/words/friday.mp3"
+    },
     "friend": {
       "word": "friend",
       "readingKo": "프렌드",
@@ -3359,6 +3839,16 @@
       "exampleEn": "The roof was made of frosted cake.",
       "exampleKo": "지붕은 크림을 바른 케이크였어요.",
       "audio": "./audio/words/frosted.mp3"
+    },
+    "fun": {
+      "word": "fun",
+      "readingKo": "펀",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "재미, 즐거움",
+      "explanationKo": "마음이 신나고 웃음이 나오는 즐거운 기분이에요.",
+      "exampleEn": "Painting stars is lots of fun.",
+      "exampleKo": "별을 그리는 건 정말 재미있어요.",
+      "audio": "./audio/words/fun.mp3"
     },
     "funny": {
       "word": "funny",
@@ -3530,6 +4020,16 @@
       "exampleKo": "그들은 과자 집을 발견했어요.",
       "audio": "./audio/words/gingerbread.mp3"
     },
+    "giraffe": {
+      "word": "giraffe",
+      "readingKo": "지라프",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "기린",
+      "explanationKo": "목과 다리가 아주 길고 노란 털에 갈색 무늬가 있는 동물이에요.",
+      "exampleEn": "The giraffe ate leaves from the top.",
+      "exampleKo": "기린이 나무 꼭대기 잎을 먹었어요.",
+      "audio": "./audio/words/giraffe.mp3"
+    },
     "give": {
       "word": "give",
       "readingKo": "기브",
@@ -3559,6 +4059,16 @@
       "exampleEn": "She glanced down from the window.",
       "exampleKo": "그녀는 창문 아래를 힐끗 보았어요.",
       "audio": "./audio/words/glance.mp3"
+    },
+    "gleam": {
+      "word": "gleam",
+      "readingKo": "글림",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "반짝반짝 빛나다",
+      "explanationKo": "깨끗하게 닦여 맑고 예쁜 빛이 반사되는 모습이에요.",
+      "exampleEn": "Her golden wings gleamed brightly.",
+      "exampleKo": "그녀의 황금빛 날개가 환하게 반짝였어요.",
+      "audio": "./audio/words/gleam.mp3"
     },
     "gleaming": {
       "word": "gleaming",
@@ -3649,6 +4159,16 @@
       "exampleEn": "Where are you going today?",
       "exampleKo": "오늘 어디에 가나요?",
       "audio": "./audio/words/go.mp3"
+    },
+    "goat": {
+      "word": "goat",
+      "readingKo": "고트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "염소",
+      "explanationKo": "뿔과 짧은 꼬리가 있고 풀을 즐겨 먹는 농장 동물이에요.",
+      "exampleEn": "Can a goat tell a funny joke?",
+      "exampleKo": "염소가 재미있는 농담을 할 수 있을까요?",
+      "audio": "./audio/words/goat.mp3"
     },
     "golden": {
       "word": "golden",
@@ -3840,6 +4360,16 @@
       "exampleKo": "그들은 근처에서 녹슨 신음 소리를 들었어요.",
       "audio": "./audio/words/groan.mp3"
     },
+    "ground": {
+      "word": "ground",
+      "readingKo": "그라운드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "땅, 바닥",
+      "explanationKo": "우리가 발을 딛고 걸어 다니는 흙이나 바닥이에요.",
+      "exampleEn": "She lifted off the ground.",
+      "exampleKo": "그녀는 땅에서 떠올랐어요.",
+      "audio": "./audio/words/ground.mp3"
+    },
     "grow": {
       "word": "grow",
       "readingKo": "그로우",
@@ -3919,6 +4449,16 @@
       "exampleEn": "The huntsman guided her safely.",
       "exampleKo": "사냥꾼이 그녀를 안전하게 안내했어요.",
       "audio": "./audio/words/guide.mp3"
+    },
+    "gumboot": {
+      "word": "gumboot",
+      "readingKo": "검부트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "고무장화",
+      "explanationKo": "비가 오거나 진흙길에서도 발이 젖지 않게 신는 방수 장화예요.",
+      "exampleEn": "My pink gumboots are magical!",
+      "exampleKo": "내 분홍색 고무장화는 마법 장화야!",
+      "audio": "./audio/words/gumboot.mp3"
     },
     "hand": {
       "word": "hand",
@@ -4040,6 +4580,16 @@
       "exampleKo": "귀여운 아기 오리 넷이 오늘 깨어났어요.",
       "audio": "./audio/words/hatch.mp3"
     },
+    "head": {
+      "word": "head",
+      "readingKo": "헤드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "머리",
+      "explanationKo": "몸의 가장 윗부분으로 뇌와 얼굴이 있는 곳이에요.",
+      "exampleEn": "Stories flew around her head.",
+      "exampleKo": "이야기들이 그녀의 머리 주위를 날아다녔어요.",
+      "audio": "./audio/words/head.mp3"
+    },
     "hear": {
       "word": "hear",
       "readingKo": "히어",
@@ -4079,6 +4629,16 @@
       "exampleEn": "A rose hedge surrounded the castle.",
       "exampleKo": "장미 울타리가 성을 둘러쌌어요.",
       "audio": "./audio/words/hedge.mp3"
+    },
+    "hello": {
+      "word": "hello",
+      "readingKo": "헬로",
+      "pos": "감탄사",
+      "meaningKo": "안녕, 안녕하세요",
+      "explanationKo": "친구나 사람을 만났을 때 반갑게 건네는 인사말이에요.",
+      "exampleEn": "Hello, Butterfly!",
+      "exampleKo": "안녕, 나비야!",
+      "audio": "./audio/words/hello.mp3"
     },
     "help": {
       "word": "help",
@@ -4130,6 +4690,26 @@
       "exampleKo": "여우가 정원 허브를 부탁했어요.",
       "audio": "./audio/words/herb.mp3"
     },
+    "here": {
+      "word": "here",
+      "readingKo": "히어",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "여기에, 이쪽에",
+      "explanationKo": "지금 내가 서 있거나 바로 가까운 곳을 가리켜요.",
+      "exampleEn": "Oh, here is my house!",
+      "exampleKo": "오, 내 집이 여기 있었네!",
+      "audio": "./audio/words/here.mp3"
+    },
+    "hey": {
+      "word": "hey",
+      "readingKo": "헤이",
+      "pos": "감탄사",
+      "meaningKo": "어!, 이봐!",
+      "explanationKo": "무언가를 갑자기 발견했거나 친구를 반갑게 부를 때 써요.",
+      "exampleEn": "Hey, look at that restaurant!",
+      "exampleKo": "어, 저 식당 좀 봐!",
+      "audio": "./audio/words/hey.mp3"
+    },
     "hide": {
       "word": "hide",
       "readingKo": "하이드",
@@ -4139,6 +4719,16 @@
       "exampleEn": "Grandma was hidden in the closet.",
       "exampleKo": "할머니는 옷장 안에 숨어 계셨어요.",
       "audio": "./audio/words/hide.mp3"
+    },
+    "high": {
+      "word": "high",
+      "readingKo": "하이",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "높이, 높은",
+      "explanationKo": "땅에서 하늘 쪽으로 아주 멀리 떨어진 곳을 말해요.",
+      "exampleEn": "She flew higher and higher!",
+      "exampleKo": "그녀는 점점 더 높이 날아올랐어요!",
+      "audio": "./audio/words/high.mp3"
     },
     "hill": {
       "word": "hill",
@@ -4400,6 +4990,26 @@
       "exampleKo": "연못이 반짝이는 얼음으로 변했어요.",
       "audio": "./audio/words/ice.mp3"
     },
+    "idea": {
+      "word": "idea",
+      "readingKo": "아이디어",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "생각, 좋은 꾀",
+      "explanationKo": "머릿속에 번쩍 떠오른 새롭고 멋진 계획이에요.",
+      "exampleEn": "That is a splendid idea!",
+      "exampleKo": "정말 멋진 생각이에요!",
+      "audio": "./audio/words/idea.mp3"
+    },
+    "imagine": {
+      "word": "imagine",
+      "readingKo": "이매진",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "상상하다",
+      "explanationKo": "눈앞에 없지만 머릿속으로 그림을 그리듯 떠올려 보는 거예요.",
+      "exampleEn": "She imagined herself flying.",
+      "exampleKo": "그녀는 자신이 나는 모습을 상상했어요.",
+      "audio": "./audio/words/imagine.mp3"
+    },
     "impatiently": {
       "word": "impatiently",
       "readingKo": "임페이션틀리",
@@ -4520,6 +5130,16 @@
       "exampleKo": "질투가 난 왕비가 화를 냈어요.",
       "audio": "./audio/words/jealous.mp3"
     },
+    "jelly": {
+      "word": "jelly",
+      "readingKo": "젤리",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "젤리",
+      "explanationKo": "말랑말랑하고 달콤하게 만든 간식이에요.",
+      "exampleEn": "Jelly beans are sweet and chewy.",
+      "exampleKo": "젤리빈은 달콤하고 쫄깃해요.",
+      "audio": "./audio/words/jelly.mp3"
+    },
     "jewel": {
       "word": "jewel",
       "readingKo": "주얼",
@@ -4539,6 +5159,16 @@
       "exampleEn": "She oiled his rusty joints.",
       "exampleKo": "그녀는 그의 녹슨 관절에 기름을 칠했어요.",
       "audio": "./audio/words/joint.mp3"
+    },
+    "joke": {
+      "word": "joke",
+      "readingKo": "조크",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "농담, 우스갯소리",
+      "explanationKo": "듣는 사람을 깔깔 웃게 만들려고 하는 재미있는 말이에요.",
+      "exampleEn": "He told a really funny joke.",
+      "exampleKo": "그는 정말 웃긴 농담을 했어요.",
+      "audio": "./audio/words/joke.mp3"
     },
     "jokingly": {
       "word": "jokingly",
@@ -4579,6 +5209,36 @@
       "exampleEn": "Jump over the bright candlestick!",
       "exampleKo": "밝은 촛대 위로 폴짝 뛰어보세요!",
       "audio": "./audio/words/jump.mp3"
+    },
+    "just": {
+      "word": "just",
+      "readingKo": "저스트",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "그냥, 딱, 방금",
+      "explanationKo": "특별한 이유 없이 가볍게 또는 꼭 맞는 상태를 말해요.",
+      "exampleEn": "I am just wondering.",
+      "exampleKo": "나는 그냥 상상해 보는 중이야.",
+      "audio": "./audio/words/just.mp3"
+    },
+    "keep": {
+      "word": "keep",
+      "readingKo": "킵",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "계속하다, 지키다",
+      "explanationKo": "하던 일을 멈추지 않고 쭉 이어가거나 소중히 간직하는 거예요.",
+      "exampleEn": "She kept trying every day.",
+      "exampleKo": "그녀는 매일 계속 도전했어요.",
+      "audio": "./audio/words/keep.mp3"
+    },
+    "key": {
+      "word": "key",
+      "readingKo": "키",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "열쇠",
+      "explanationKo": "잠겨 있는 문이나 상자를 열 때 쓰는 도구예요.",
+      "exampleEn": "This key opens the treasure box.",
+      "exampleKo": "이 열쇠로 보물 상자를 열 수 있어요.",
+      "audio": "./audio/words/key.mp3"
     },
     "kind": {
       "word": "kind",
@@ -4640,6 +5300,26 @@
       "exampleKo": "방에 들어가기 전에 꼭 노크하세요.",
       "audio": "./audio/words/knock.mp3"
     },
+    "know": {
+      "word": "know",
+      "readingKo": "노우",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "알다",
+      "explanationKo": "어떤 사실이나 방법을 머릿속에 잘 이해하고 기억하는 거예요.",
+      "exampleEn": "He knows how to swing.",
+      "exampleKo": "그는 그네처럼 매달릴 줄 알아요.",
+      "audio": "./audio/words/know.mp3"
+    },
+    "ladybird": {
+      "word": "ladybird",
+      "readingKo": "레이디버드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "무당벌레",
+      "explanationKo": "둥근 등에 작은 점이 콕콕 박힌 귀여운 벌레예요. 미국에서는 ladybug라고 해요.",
+      "exampleEn": "Lara is a yellow ladybird.",
+      "exampleKo": "라라는 노란 무당벌레예요.",
+      "audio": "./audio/words/ladybird.mp3"
+    },
     "lagoon": {
       "word": "lagoon",
       "readingKo": "러군",
@@ -4669,6 +5349,16 @@
       "exampleEn": "You may play in the green lane.",
       "exampleKo": "초록 골목길에서 놀아도 좋아요.",
       "audio": "./audio/words/lane.mp3"
+    },
+    "last": {
+      "word": "last",
+      "readingKo": "래스트",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "오래가다, 계속되다",
+      "explanationKo": "시간이 지나도 사라지지 않고 오래도록 이어지는 뜻이에요.",
+      "exampleEn": "The ice-lolly could last all summer.",
+      "exampleKo": "아이스크림이 여름 내내 녹지 않고 오래갈 텐데.",
+      "audio": "./audio/words/last.mp3"
     },
     "latch": {
       "word": "latch",
@@ -4790,6 +5480,16 @@
       "exampleKo": "그녀는 자정 전에 떠나야 했어요.",
       "audio": "./audio/words/leave.mp3"
     },
+    "leg": {
+      "word": "leg",
+      "readingKo": "레그",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "다리",
+      "explanationKo": "걷고 뛰고 서 있을 때 몸을 받쳐 주는 부분이에요.",
+      "exampleEn": "Sally has very long legs.",
+      "exampleKo": "샐리는 다리가 아주 길어요.",
+      "audio": "./audio/words/leg.mp3"
+    },
     "legend": {
       "word": "legend",
       "readingKo": "레전드",
@@ -4870,6 +5570,16 @@
       "exampleKo": "넛킨은 충고를 귀담아듣지 않았어요.",
       "audio": "./audio/words/listen.mp3"
     },
+    "little": {
+      "word": "little",
+      "readingKo": "리틀",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "작은, 어린",
+      "explanationKo": "크기가 자그마하거나 나이가 어려서 귀여운 모습이에요.",
+      "exampleEn": "A little mouse found a house.",
+      "exampleKo": "작은 생쥐가 집을 찾았어요.",
+      "audio": "./audio/words/little.mp3"
+    },
     "live": {
       "word": "live",
       "readingKo": "리브",
@@ -4930,6 +5640,16 @@
       "exampleKo": "그는 초원에서 뛰놀길 간절히 바랐어요.",
       "audio": "./audio/words/long.mp3"
     },
+    "look": {
+      "word": "look",
+      "readingKo": "룩",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "보다, ~해 보이다",
+      "explanationKo": "눈을 돌려 살피거나 어떤 모습처럼 보일 때 써요.",
+      "exampleEn": "This looks like a nice house.",
+      "exampleKo": "이 집은 괜찮아 보여요.",
+      "audio": "./audio/words/look.mp3"
+    },
     "lord": {
       "word": "lord",
       "readingKo": "로드",
@@ -4970,6 +5690,16 @@
       "exampleKo": "그는 벌보다 더 크게 노래했어요.",
       "audio": "./audio/words/louder.mp3"
     },
+    "love": {
+      "word": "love",
+      "readingKo": "러브",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "사랑하다, 무척 좋아하다",
+      "explanationKo": "마음을 다해 아끼고 정말 좋아할 때 쓰는 말이에요.",
+      "exampleEn": "Little Ant loved to read.",
+      "exampleKo": "꼬마 개미는 책 읽는 걸 무척 좋아했어요.",
+      "audio": "./audio/words/love.mp3"
+    },
     "lovely": {
       "word": "lovely",
       "readingKo": "러블리",
@@ -4990,6 +5720,26 @@
       "exampleKo": "켑은 용감하고 믿음직한 개였어요.",
       "audio": "./audio/words/loyal.mp3"
     },
+    "lunch": {
+      "word": "lunch",
+      "readingKo": "런치",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "점심밥",
+      "explanationKo": "하루 중 한낮에 먹는 식사예요.",
+      "exampleEn": "He thought you were his lunch!",
+      "exampleKo": "그는 너를 점심밥인 줄 알았대!",
+      "audio": "./audio/words/lunch.mp3"
+    },
+    "lurk": {
+      "word": "lurk",
+      "readingKo": "러크",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "몰래 숨어 있다",
+      "explanationKo": "들키지 않게 뒤나 어두운 곳에 가만히 숨어 지켜보는 거예요.",
+      "exampleEn": "A lion is lurking behind the bush.",
+      "exampleKo": "사자가 수풀 뒤에 숨어 있어요.",
+      "audio": "./audio/words/lurk.mp3"
+    },
     "lush": {
       "word": "lush",
       "readingKo": "러시",
@@ -4999,6 +5749,16 @@
       "exampleEn": "They entered a lush rose garden.",
       "exampleKo": "그들은 무성한 장미 정원에 들어갔어요.",
       "audio": "./audio/words/lush.mp3"
+    },
+    "mad": {
+      "word": "mad",
+      "readingKo": "매드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "화가 난, 몹시 신난",
+      "explanationKo": "화가 잔뜩 나거나, 'cheer like mad'처럼 몹시 신난 모습을 말해요.",
+      "exampleEn": "Mum and Dad got really mad.",
+      "exampleKo": "엄마와 아빠가 정말 화가 나셨어요.",
+      "audio": "./audio/words/mad.mp3"
     },
     "magic": {
       "word": "magic",
@@ -5029,6 +5789,16 @@
       "exampleEn": "They held a magnificent feast.",
       "exampleKo": "그들은 웅장한 잔치를 열었어요.",
       "audio": "./audio/words/magnificent.mp3"
+    },
+    "mantis": {
+      "word": "mantis",
+      "readingKo": "맨티스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "사마귀",
+      "explanationKo": "앞다리를 기도하듯 모으고 풀밭에 사는 초록색 곤충이에요.",
+      "exampleEn": "Manto Mantis always waved.",
+      "exampleKo": "사마귀 만토가 늘 손을 흔들었어요.",
+      "audio": "./audio/words/mantis.mp3"
     },
     "marble": {
       "word": "marble",
@@ -5139,6 +5909,16 @@
       "exampleEn": "True friends matter more than gold.",
       "exampleKo": "좋은 친구가 금보다 더 중요해요.",
       "audio": "./audio/words/matter.mp3"
+    },
+    "maybe": {
+      "word": "maybe",
+      "readingKo": "메이비",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "어쩌면, 아마도",
+      "explanationKo": "확실하진 않지만 그럴지도 모른다고 추측할 때 써요.",
+      "exampleEn": "Maybe I will get giant wings!",
+      "exampleKo": "어쩌면 커다란 날개를 받을지도 몰라!",
+      "audio": "./audio/words/maybe.mp3"
     },
     "meadow": {
       "word": "meadow",
@@ -5330,6 +6110,36 @@
       "exampleKo": "겸손한 미녀는 장미 한 송이만 청했어요.",
       "audio": "./audio/words/modest.mp3"
     },
+    "mom": {
+      "word": "mom",
+      "readingKo": "맘",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "엄마",
+      "explanationKo": "어머니를 다정하게 부르는 말이에요. 영국식으로는 mum이라고도 써요.",
+      "exampleEn": "Mom gave me a warm hug.",
+      "exampleKo": "엄마가 나를 따뜻하게 안아 주셨어요.",
+      "audio": "./audio/words/mom.mp3"
+    },
+    "moment": {
+      "word": "moment",
+      "readingKo": "모먼트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "잠깐, 순간",
+      "explanationKo": "눈 깜짝할 사이의 아주 짧은 시간을 뜻해요.",
+      "exampleEn": "I will be back in a few moments.",
+      "exampleKo": "잠깐만 있으면 돌아올게.",
+      "audio": "./audio/words/moment.mp3"
+    },
+    "monday": {
+      "word": "monday",
+      "readingKo": "먼데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "월요일",
+      "explanationKo": "일주일이 새로 시작되는 첫 번째 학교 가는 요일이에요.",
+      "exampleEn": "On Monday Thato thought of wings.",
+      "exampleKo": "월요일에 타토는 날개를 떠올렸어요.",
+      "audio": "./audio/words/monday.mp3"
+    },
     "moon": {
       "word": "moon",
       "readingKo": "문",
@@ -5500,6 +6310,16 @@
       "exampleKo": "말썽꾸러기 피터가 문 밑으로 갔어요.",
       "audio": "./audio/words/naughty.mp3"
     },
+    "nearby": {
+      "word": "nearby",
+      "readingKo": "니어바이",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "가까이, 근처에",
+      "explanationKo": "멀리 떨어지지 않고 바로 옆 가까운 곳에 있다는 뜻이에요.",
+      "exampleEn": "There is a nice park nearby.",
+      "exampleKo": "근처에 멋진 공원이 있어요.",
+      "audio": "./audio/words/nearby.mp3"
+    },
     "neat": {
       "word": "neat",
       "readingKo": "니트",
@@ -5509,6 +6329,16 @@
       "exampleEn": "Seven neat beds stood in a row.",
       "exampleKo": "단정한 침대 일곱 개가 나란히 있었어요.",
       "audio": "./audio/words/neat.mp3"
+    },
+    "need": {
+      "word": "need",
+      "readingKo": "니드",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "필요하다",
+      "explanationKo": "무언가가 꼭 있어야 한다고 느낄 때 쓰는 말이에요.",
+      "exampleEn": "Mouse needed a warm house.",
+      "exampleKo": "생쥐에게는 따뜻한 집이 필요했어요.",
+      "audio": "./audio/words/need.mp3"
     },
     "needle": {
       "word": "needle",
@@ -5580,6 +6410,16 @@
       "exampleKo": "그들은 달콤한 사탕 벽을 야금야금 먹었어요.",
       "audio": "./audio/words/nibble.mp3"
     },
+    "nice": {
+      "word": "nice",
+      "readingKo": "나이스",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "좋은, 멋진, 다정한",
+      "explanationKo": "기분 좋게 마음에 들거나 친절할 때 쓰는 말이에요.",
+      "exampleEn": "What a nice bookshelf!",
+      "exampleKo": "정말 멋진 책장이네요!",
+      "audio": "./audio/words/nice.mp3"
+    },
     "nickname": {
       "word": "nickname",
       "readingKo": "닉네임",
@@ -5630,6 +6470,26 @@
       "exampleKo": "제 고귀한 주인님의 선물입니다!",
       "audio": "./audio/words/noble.mp3"
     },
+    "nobody": {
+      "word": "nobody",
+      "readingKo": "노바디",
+      "pos": "이름씨 (대명사)",
+      "meaningKo": "아무도 (~않다)",
+      "explanationKo": "단 한 사람도 없다는 뜻이에요.",
+      "exampleEn": "Nobody greeted Lara that day.",
+      "exampleKo": "그날은 아무도 라라에게 인사하지 않았어요.",
+      "audio": "./audio/words/nobody.mp3"
+    },
+    "noise": {
+      "word": "noise",
+      "readingKo": "노이즈",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "시끄러운 소리, 소음",
+      "explanationKo": "귀를 울릴 만큼 크고 시끄러운 소리를 말해요.",
+      "exampleEn": "The loud noise woke him up.",
+      "exampleKo": "큰 소리에 그가 깨어났어요.",
+      "audio": "./audio/words/noise.mp3"
+    },
     "noisy": {
       "word": "noisy",
       "readingKo": "노이지",
@@ -5640,6 +6500,16 @@
       "exampleKo": "도시 거리는 시끄럽게 느껴졌어요.",
       "audio": "./audio/words/noisy.mp3"
     },
+    "none": {
+      "word": "none",
+      "readingKo": "넌",
+      "pos": "이름씨 (대명사)",
+      "meaningKo": "하나도 (~없다)",
+      "explanationKo": "여러 개나 여러 명 가운데 아무것도 없음을 나타내요.",
+      "exampleEn": "None of her friends said hello.",
+      "exampleKo": "친구 중 아무도 안녕이라고 하지 않았어요.",
+      "audio": "./audio/words/none.mp3"
+    },
     "nose": {
       "word": "nose",
       "readingKo": "노즈",
@@ -5649,6 +6519,16 @@
       "exampleEn": "She bumped her little pink nose.",
       "exampleKo": "그녀는 작은 분홍 코를 콩 부딪쳤어요.",
       "audio": "./audio/words/nose.mp3"
+    },
+    "notice": {
+      "word": "notice",
+      "readingKo": "노티스",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "알아차리다, 눈치채다",
+      "explanationKo": "무언가가 바뀐 것이나 숨은 것을 눈으로 발견하는 거예요.",
+      "exampleEn": "No one noticed her new wings.",
+      "exampleKo": "아무도 그녀의 새 날개를 눈치채지 못했어요.",
+      "audio": "./audio/words/notice.mp3"
     },
     "nursery": {
       "word": "nursery",
@@ -5710,6 +6590,16 @@
       "exampleKo": "옛날 옛적에 토끼 넷이 살았어요.",
       "audio": "./audio/words/once.mp3"
     },
+    "one": {
+      "word": "one",
+      "readingKo": "원",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "하나, 숫자 1",
+      "explanationKo": "가장 첫 번째 수나 하나뿐인 것을 뜻해요.",
+      "exampleEn": "There is only one me!",
+      "exampleKo": "세상에 나는 단 하나뿐이에요!",
+      "audio": "./audio/words/one.mp3"
+    },
     "onion": {
       "word": "onion",
       "readingKo": "어니언",
@@ -5719,6 +6609,16 @@
       "exampleEn": "He picked sweet red onions.",
       "exampleKo": "그는 달콤한 붉은 양파를 땄어요.",
       "audio": "./audio/words/onion.mp3"
+    },
+    "only": {
+      "word": "only",
+      "readingKo": "온리",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "오직, 단 ~뿐인",
+      "explanationKo": "다른 것은 없고 딱 이것 하나뿐이라는 뜻이에요.",
+      "exampleEn": "There is only one of you!",
+      "exampleKo": "너도 세상에 단 하나뿐이란다!",
+      "audio": "./audio/words/only.mp3"
     },
     "onto": {
       "word": "onto",
@@ -5759,6 +6659,16 @@
       "exampleEn": "Oz was simply an ordinary man.",
       "exampleKo": "오즈는 그저 평범한 아저씨였어요.",
       "audio": "./audio/words/ordinary.mp3"
+    },
+    "other": {
+      "word": "other",
+      "readingKo": "아더",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "다른",
+      "explanationKo": "지금 가리키는 것이 아니라 그 밖의 또 다른 것들을 말해요.",
+      "exampleEn": "The other chickens laughed.",
+      "exampleKo": "다른 닭들이 웃었어요.",
+      "audio": "./audio/words/other.mp3"
     },
     "ought": {
       "word": "ought",
@@ -5869,6 +6779,26 @@
       "exampleEn": "They laughed at the silly parade.",
       "exampleKo": "그들은 웃긴 행렬을 보며 웃었어요.",
       "audio": "./audio/words/parade.mp3"
+    },
+    "park": {
+      "word": "park",
+      "readingKo": "파크",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "공원",
+      "explanationKo": "나무와 잔디가 많아서 산책하고 놀기 좋은 넓은 곳이에요.",
+      "exampleEn": "I went down to the park.",
+      "exampleKo": "나는 공원에 내려갔어요.",
+      "audio": "./audio/words/park.mp3"
+    },
+    "parrot": {
+      "word": "parrot",
+      "readingKo": "패럿",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "앵무새",
+      "explanationKo": "알록달록한 깃털을 가졌고 사람의 말도 따라 하는 새예요.",
+      "exampleEn": "A bright parrot lived in the tree.",
+      "exampleKo": "알록달록한 앵무새가 나무에 살았어요.",
+      "audio": "./audio/words/parrot.mp3"
     },
     "part": {
       "word": "part",
@@ -6100,6 +7030,16 @@
       "exampleKo": "그는 예쁜 소풍 바구니를 챙겼어요.",
       "audio": "./audio/words/picnic.mp3"
     },
+    "picture": {
+      "word": "picture",
+      "readingKo": "픽처",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "그림, 사진",
+      "explanationKo": "색연필이나 물감으로 그리거나 카메라로 찍은 모습이에요.",
+      "exampleEn": "I love the pictures in this book.",
+      "exampleKo": "나는 이 책의 그림들을 좋아해요.",
+      "audio": "./audio/words/picture.mp3"
+    },
     "pie": {
       "word": "pie",
       "readingKo": "파이",
@@ -6140,6 +7080,16 @@
       "exampleKo": "그들은 키 큰 소나무 아래를 걸었어요.",
       "audio": "./audio/words/pine.mp3"
     },
+    "pink": {
+      "word": "pink",
+      "readingKo": "핑크",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "분홍색의",
+      "explanationKo": "봄날 벚꽃이나 솜사탕 같은 사랑스러운 분홍 빛깔이에요.",
+      "exampleEn": "She wore pink rain boots.",
+      "exampleKo": "그녀는 분홍색 장화를 신었어요.",
+      "audio": "./audio/words/pink.mp3"
+    },
     "pirate": {
       "word": "pirate",
       "readingKo": "파이럿",
@@ -6159,6 +7109,16 @@
       "exampleEn": "A thirsty crow found a tall pitcher.",
       "exampleKo": "목마른 까마귀가 큰 물병을 찾았어요.",
       "audio": "./audio/words/pitcher.mp3"
+    },
+    "place": {
+      "word": "place",
+      "readingKo": "플레이스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "장소, 곳",
+      "explanationKo": "사람이나 동물이 머물거나 찾아가는 어떤 자리를 말해요.",
+      "exampleEn": "What a wonderful place!",
+      "exampleKo": "정말 멋진 곳이네요!",
+      "audio": "./audio/words/place.mp3"
     },
     "plain": {
       "word": "plain",
@@ -6320,6 +7280,16 @@
       "exampleKo": "제레미는 해 맑은 연못가에 살았어요.",
       "audio": "./audio/words/pond.mp3"
     },
+    "poor": {
+      "word": "poor",
+      "readingKo": "푸어",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "가엾은, 불쌍한",
+      "explanationKo": "어려운 일을 당하거나 놀라서 안타까울 때 쓰는 다정한 말이에요.",
+      "exampleEn": "Poor old snake got a scare!",
+      "exampleKo": "가엾은 뱀 아저씨가 깜짝 놀랐네!",
+      "audio": "./audio/words/poor.mp3"
+    },
     "pop": {
       "word": "pop",
       "readingKo": "팝",
@@ -6349,6 +7319,16 @@
       "exampleEn": "They set a big pot over the fire.",
       "exampleKo": "그들은 불 위에 큰 솥을 올렸어요.",
       "audio": "./audio/words/pot.mp3"
+    },
+    "practice": {
+      "word": "practice",
+      "readingKo": "프랙티스",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "연습하다",
+      "explanationKo": "잘할 수 있을 때까지 여러 번 반복해서 익히는 거예요. 영국식으로는 practise라고 해요.",
+      "exampleEn": "Daisy practiced every single day.",
+      "exampleKo": "데이지는 하루도 빠짐없이 연습했어요.",
+      "audio": "./audio/words/practice.mp3"
     },
     "prairie": {
       "word": "prairie",
@@ -6520,6 +7500,16 @@
       "exampleKo": "용감한 강아지 둘이 언덕을 달렸어요.",
       "audio": "./audio/words/puppy.mp3"
     },
+    "purple": {
+      "word": "purple",
+      "readingKo": "퍼플",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "보라색의",
+      "explanationKo": "포도나 제비꽃 같은 예쁜 보라 빛깔이에요.",
+      "exampleEn": "She painted a bit of purple.",
+      "exampleKo": "그녀는 보라색을 조금 칠했어요.",
+      "audio": "./audio/words/purple.mp3"
+    },
     "purr": {
       "word": "purr",
       "readingKo": "퍼",
@@ -6549,6 +7539,16 @@
       "exampleEn": "“Not I!” quacked the farm duck.",
       "exampleKo": "“난 싫어!” 농장 오리가 꽥 했어요.",
       "audio": "./audio/words/quack.mp3"
+    },
+    "queen": {
+      "word": "queen",
+      "readingKo": "퀸",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "여왕",
+      "explanationKo": "나라나 개미 무리를 이끄는 가장 높은 여성 지도자예요.",
+      "exampleEn": "The Queen was very glad.",
+      "exampleKo": "여왕개미는 무척 기뻐했어요.",
+      "audio": "./audio/words/queen.mp3"
     },
     "quick": {
       "word": "quick",
@@ -6589,6 +7589,16 @@
       "exampleEn": "They slept beneath the cozy quilt.",
       "exampleKo": "그들은 포근한 누비 이불 아래 잤어요.",
       "audio": "./audio/words/quilt.mp3"
+    },
+    "quite": {
+      "word": "quite",
+      "readingKo": "콰이트",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "꽤, 상당히",
+      "explanationKo": "아주 대단한 정도는 아니지만 제법 그럴듯할 때 써요.",
+      "exampleEn": "I am quite good at climbing.",
+      "exampleKo": "나는 나무 오르는 걸 꽤 잘해요.",
+      "audio": "./audio/words/quite.mp3"
     },
     "rabbit": {
       "word": "rabbit",
@@ -6650,6 +7660,16 @@
       "exampleKo": "노란 우비가 그를 구해 주었어요!",
       "audio": "./audio/words/raincoat.mp3"
     },
+    "rare": {
+      "word": "rare",
+      "readingKo": "레어",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "귀한, 드문",
+      "explanationKo": "흔하게 볼 수 없어서 더욱 특별하고 소중한 것을 말해요.",
+      "exampleEn": "Yellow ladybirds are very rare.",
+      "exampleKo": "노란 무당벌레는 아주 귀해요.",
+      "audio": "./audio/words/rare.mp3"
+    },
     "rarely": {
       "word": "rarely",
       "readingKo": "레얼리",
@@ -6680,6 +7700,26 @@
       "exampleKo": "그는 높은 포도에 닿지 않았어요.",
       "audio": "./audio/words/reach.mp3"
     },
+    "ready": {
+      "word": "ready",
+      "readingKo": "레디",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "준비된",
+      "explanationKo": "이제 막 시작할 수 있도록 다 채비를 마친 상태예요.",
+      "exampleEn": "Are you ready for bed?",
+      "exampleKo": "잘 준비가 다 되었니?",
+      "audio": "./audio/words/ready.mp3"
+    },
+    "really": {
+      "word": "really",
+      "readingKo": "리얼리",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "정말로, 아주",
+      "explanationKo": "장난이 아니라 진짜로, 매우라는 뜻이에요.",
+      "exampleEn": "You can jump really high!",
+      "exampleKo": "넌 정말 높이 뛸 수 있구나!",
+      "audio": "./audio/words/really.mp3"
+    },
     "receive": {
       "word": "receive",
       "readingKo": "리시브",
@@ -6709,6 +7749,16 @@
       "exampleEn": "The Boy soon recovered from fever.",
       "exampleKo": "소년은 곧 열병에서 건강해졌어요.",
       "audio": "./audio/words/recover.mp3"
+    },
+    "red": {
+      "word": "red",
+      "readingKo": "레드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "빨간색의",
+      "explanationKo": "잘 익은 사과나 소방차 같은 선명한 빨간 빛깔이에요.",
+      "exampleEn": "Ladybirds usually have red wings.",
+      "exampleKo": "무당벌레는 보통 빨간 날개를 가졌어요.",
+      "audio": "./audio/words/red.mp3"
     },
     "reed": {
       "word": "reed",
@@ -6799,6 +7849,16 @@
       "exampleEn": "He learned a lesson about respect.",
       "exampleKo": "그는 존중에 대한 교훈을 배웠어요.",
       "audio": "./audio/words/respect.mp3"
+    },
+    "restaurant": {
+      "word": "restaurant",
+      "readingKo": "레스토랑",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "식당, 레스토랑",
+      "explanationKo": "사람들이 맛있는 음식을 주문해서 먹고 가는 가게예요.",
+      "exampleEn": "Let us walk to the restaurant!",
+      "exampleKo": "식당까지 걸어가자!",
+      "audio": "./audio/words/restaurant.mp3"
     },
     "return": {
       "word": "return",
@@ -6920,6 +7980,16 @@
       "exampleKo": "그들은 구운 간식을 먹으며 웃었어요.",
       "audio": "./audio/words/roast.mp3"
     },
+    "rocket": {
+      "word": "rocket",
+      "readingKo": "로켓",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "로켓, 우주선",
+      "explanationKo": "불꽃을 내뿜으며 하늘을 뚫고 우주로 날아가는 탈것이에요.",
+      "exampleEn": "The rocket zoomed to the moon.",
+      "exampleKo": "로켓이 달로 휙 날아갔어요.",
+      "audio": "./audio/words/rocket.mp3"
+    },
     "rocky": {
       "word": "rocky",
       "readingKo": "로키",
@@ -6939,6 +8009,16 @@
       "exampleEn": "Roll the dough and pat it flat!",
       "exampleKo": "반죽을 밀고 토닥토닥 펴세요!",
       "audio": "./audio/words/roll.mp3"
+    },
+    "rondavel": {
+      "word": "rondavel",
+      "readingKo": "론다벨",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "둥근 오두막집",
+      "explanationKo": "남아프리카에서 흔히 볼 수 있는 둥근 벽과 뾰족한 초가지붕의 집이에요.",
+      "exampleEn": "Daisy climbed the tall rondavel.",
+      "exampleKo": "데이지는 높은 둥근 오두막집에 올랐어요.",
+      "audio": "./audio/words/rondavel.mp3"
     },
     "room": {
       "word": "room",
@@ -7060,6 +8140,16 @@
       "exampleKo": "그는 제페토의 희생을 떠올렸어요.",
       "audio": "./audio/words/sacrifice.mp3"
     },
+    "safari": {
+      "word": "safari",
+      "readingKo": "사파리",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "사파리, 야생 동물 탐험",
+      "explanationKo": "넓은 자연 속에서 코끼리나 사자 같은 야생 동물을 만나는 여행이에요.",
+      "exampleEn": "We went on a bathtub safari.",
+      "exampleKo": "우리는 욕조 속 사파리 여행을 떠났어요.",
+      "audio": "./audio/words/safari.mp3"
+    },
     "safe": {
       "word": "safe",
       "readingKo": "세이프",
@@ -7090,6 +8180,16 @@
       "exampleKo": "그녀는 짠 눈물 연못에서 헤엄쳤어요.",
       "audio": "./audio/words/salty.mp3"
     },
+    "same": {
+      "word": "same",
+      "readingKo": "세임",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "똑같은",
+      "explanationKo": "모양이나 색깔, 성질이 서로 다르지 않고 일치하는 거예요.",
+      "exampleEn": "They wore the same blue hat.",
+      "exampleKo": "그들은 똑같은 파란 모자를 썼어요.",
+      "audio": "./audio/words/same.mp3"
+    },
     "sandwich": {
       "word": "sandwich",
       "readingKo": "샌드위치",
@@ -7110,6 +8210,16 @@
       "exampleKo": "그는 램프를 허리띠 안에 챙겼어요.",
       "audio": "./audio/words/sash.mp3"
     },
+    "saturday": {
+      "word": "saturday",
+      "readingKo": "새터데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "토요일",
+      "explanationKo": "일주일 중 학교에 가지 않고 쉬는 주말의 첫 번째 날이에요.",
+      "exampleEn": "On Saturday we open the box.",
+      "exampleKo": "토요일에 우리는 상자를 열어요.",
+      "audio": "./audio/words/saturday.mp3"
+    },
     "save": {
       "word": "save",
       "readingKo": "세이브",
@@ -7129,6 +8239,16 @@
       "exampleEn": "“Thank you!” said Mother Rabbit.",
       "exampleKo": "“고마워!” 엄마 토끼가 말했어요.",
       "audio": "./audio/words/say.mp3"
+    },
+    "scare": {
+      "word": "scare",
+      "readingKo": "스케어",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "깜짝 놀람, 겁",
+      "explanationKo": "갑자기 예상 못 한 일이 생겨 가슴이 철렁 놀라는 거예요.",
+      "exampleEn": "You gave him quite a scare!",
+      "exampleKo": "그를 정말 깜짝 놀라게 했구나!",
+      "audio": "./audio/words/scare.mp3"
     },
     "scarecrow": {
       "word": "scarecrow",
@@ -7160,6 +8280,16 @@
       "exampleKo": "선명한 빨간 양귀비 꽃밭이 빛났어요.",
       "audio": "./audio/words/scarlet.mp3"
     },
+    "school": {
+      "word": "school",
+      "readingKo": "스쿨",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "학교",
+      "explanationKo": "친구들과 함께 선생님께 여러 가지를 배우는 곳이에요.",
+      "exampleEn": "She walked happily to school.",
+      "exampleKo": "그녀는 신나게 학교로 걸어갔어요.",
+      "audio": "./audio/words/school.mp3"
+    },
     "scoff": {
       "word": "scoff",
       "readingKo": "스코프",
@@ -7179,6 +8309,26 @@
       "exampleEn": "Dorothy scolded the big Lion.",
       "exampleKo": "도로시는 큰 사자를 꾸짖었어요.",
       "audio": "./audio/words/scold.mp3"
+    },
+    "score": {
+      "word": "score",
+      "readingKo": "스코어",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "득점하다, 골을 넣다",
+      "explanationKo": "축구 같은 경기에서 공을 골대에 넣어 점수를 얻는 거예요.",
+      "exampleEn": "I can score a goal today!",
+      "exampleKo": "오늘 골을 넣을 수 있어요!",
+      "audio": "./audio/words/score.mp3"
+    },
+    "scrub": {
+      "word": "scrub",
+      "readingKo": "스크럽",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "빡빡 문질러 씻다",
+      "explanationKo": "솔이나 수건으로 얼룩이나 페인트가 지워지도록 힘차게 닦는 거예요.",
+      "exampleEn": "Lara scrubbed her wings clean.",
+      "exampleKo": "라라는 날개가 깨끗해질 때까지 문질러 씻었어요.",
+      "audio": "./audio/words/scrub.mp3"
     },
     "search": {
       "word": "search",
@@ -7209,6 +8359,16 @@
       "exampleEn": "The fox laughed secretly to himself.",
       "exampleKo": "여우는 혼자 속으로 몰래 웃었어요.",
       "audio": "./audio/words/secretly.mp3"
+    },
+    "see": {
+      "word": "see",
+      "readingKo": "시",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "보다",
+      "explanationKo": "두 눈으로 사물이나 사람의 모습을 바라보는 거예요.",
+      "exampleEn": "Have you seen my house?",
+      "exampleKo": "내 집을 본 적 있니?",
+      "audio": "./audio/words/see.mp3"
     },
     "selfish": {
       "word": "selfish",
@@ -7249,6 +8409,16 @@
       "exampleEn": "She served polite afternoon tea.",
       "exampleKo": "그녀는 오후의 차를 대접했어요.",
       "audio": "./audio/words/serve.mp3"
+    },
+    "setting": {
+      "word": "setting",
+      "readingKo": "세팅",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "저무는, 지고 있는",
+      "explanationKo": "해나 달이 저녁에 하늘 아래로 천천히 내려가는 모습이에요.",
+      "exampleEn": "They marched into the setting sun.",
+      "exampleKo": "그들은 지는 해를 향해 행진했어요.",
+      "audio": "./audio/words/setting.mp3"
     },
     "shabby": {
       "word": "shabby",
@@ -7330,6 +8500,16 @@
       "exampleKo": "생쥐가 선반 위에서 춤췄어요.",
       "audio": "./audio/words/shelf.mp3"
     },
+    "shell": {
+      "word": "shell",
+      "readingKo": "셸",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "등껍질, 조개껍데기",
+      "explanationKo": "거북이나 달팽이가 몸을 지키려고 등에 지고 다니는 단단한 집이에요.",
+      "exampleEn": "Tortoise hid inside his shell.",
+      "exampleKo": "거북이는 등껍질 안으로 숨었어요.",
+      "audio": "./audio/words/shell.mp3"
+    },
     "shelter": {
       "word": "shelter",
       "readingKo": "셸터",
@@ -7369,6 +8549,16 @@
       "exampleEn": "He shivered under bare branches.",
       "exampleKo": "그는 앙상한 가지 아래서 떨었어요.",
       "audio": "./audio/words/shiver.mp3"
+    },
+    "shocked": {
+      "word": "shocked",
+      "readingKo": "쇼크드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "깜짝 놀란, 충격받은",
+      "explanationKo": "전혀 생각하지 못한 일을 보고 눈이 휘둥그레진 상태예요.",
+      "exampleEn": "Her classmates were shocked.",
+      "exampleKo": "반 친구들은 깜짝 놀랐어요.",
+      "audio": "./audio/words/shocked.mp3"
     },
     "shoe": {
       "word": "shoe",
@@ -7430,6 +8620,16 @@
       "exampleKo": "작은 쥐로 작아질 수 있어요?",
       "audio": "./audio/words/shrink.mp3"
     },
+    "shut": {
+      "word": "shut",
+      "readingKo": "셧",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "감은, 닫힌",
+      "explanationKo": "문이나 눈이 꼭 닫혀서 열리지 않은 모습을 말해요.",
+      "exampleEn": "She squeezed her eyes shut.",
+      "exampleKo": "그녀는 두 눈을 꼭 감았어요.",
+      "audio": "./audio/words/shut.mp3"
+    },
     "shy": {
       "word": "shy",
       "readingKo": "샤이",
@@ -7449,6 +8649,16 @@
       "exampleEn": "“I want my own eggs,” Jemima sighed.",
       "exampleKo": "“내 알을 품고 싶어,” 제마이마가 한숨 쉬었어요.",
       "audio": "./audio/words/sigh.mp3"
+    },
+    "sign": {
+      "word": "sign",
+      "readingKo": "사인",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "흔적, 표시, 표지판",
+      "explanationKo": "무언가가 거기에 있다는 걸 알려 주는 단서나 그림이에요.",
+      "exampleEn": "There was no sign of a house.",
+      "exampleKo": "집의 흔적은 전혀 없었어요.",
+      "audio": "./audio/words/sign.mp3"
     },
     "silk": {
       "word": "silk",
@@ -7520,6 +8730,16 @@
       "exampleKo": "그레텔은 용감한 여동생이었어요.",
       "audio": "./audio/words/sister.mp3"
     },
+    "sit": {
+      "word": "sit",
+      "readingKo": "싯",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "앉다",
+      "explanationKo": "의자나 땅 위에 엉덩이를 대고 자리를 잡는 거예요.",
+      "exampleEn": "Nandi sat on the cool step.",
+      "exampleKo": "난디는 시원한 계단에 앉았어요.",
+      "audio": "./audio/words/sit.mp3"
+    },
     "skip": {
       "word": "skip",
       "readingKo": "스킵",
@@ -7529,6 +8749,16 @@
       "exampleEn": "She skipped into the green woods.",
       "exampleKo": "그녀는 초록 숲으로 깡충 걸어갔어요.",
       "audio": "./audio/words/skip.mp3"
+    },
+    "sky": {
+      "word": "sky",
+      "readingKo": "스카이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "하늘",
+      "explanationKo": "고개를 들면 머리 위에 끝없이 펼쳐진 파란 공간이에요.",
+      "exampleEn": "Fly high into the sky!",
+      "exampleKo": "하늘 높이 날아올라요!",
+      "audio": "./audio/words/sky.mp3"
     },
     "slam": {
       "word": "slam",
@@ -7610,6 +8840,16 @@
       "exampleKo": "미끄러운 우비가 그를 살렸어요!",
       "audio": "./audio/words/slippery.mp3"
     },
+    "sloth": {
+      "word": "sloth",
+      "readingKo": "슬로스",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "나무늘보",
+      "explanationKo": "나무에 매달려 아주 천천히 움직이고 잠을 푹 자는 동물이에요.",
+      "exampleEn": "Mr Sloth loves to take naps.",
+      "exampleKo": "나무늘보 아저씨는 낮잠 자는 걸 좋아해요.",
+      "audio": "./audio/words/sloth.mp3"
+    },
     "slumber": {
       "word": "slumber",
       "readingKo": "슬럼버",
@@ -7679,6 +8919,26 @@
       "exampleEn": "The boat glided smoothly away.",
       "exampleKo": "배가 부드럽게 미끄러져 갔어요.",
       "audio": "./audio/words/smoothly.mp3"
+    },
+    "snail": {
+      "word": "snail",
+      "readingKo": "스네일",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "달팽이",
+      "explanationKo": "등에 동그란 껍데기를 메고 천천히 기어가는 작은 동물이에요.",
+      "exampleEn": "Snail climbed on Tortoise's back.",
+      "exampleKo": "달팽이가 거북이 등 위로 올라탔어요.",
+      "audio": "./audio/words/snail.mp3"
+    },
+    "snake": {
+      "word": "snake",
+      "readingKo": "스네이크",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "뱀",
+      "explanationKo": "다리가 없고 긴 몸을 꾸불꾸불 움직여 기어다니는 동물이에요.",
+      "exampleEn": "That branch was actually a snake!",
+      "exampleKo": "그 나뭇가지는 사실 뱀이었어요!",
+      "audio": "./audio/words/snake.mp3"
     },
     "snatch": {
       "word": "snatch",
@@ -7750,6 +9010,16 @@
       "exampleKo": "그들은 별을 향해 높이 날아올랐어요.",
       "audio": "./audio/words/soar.mp3"
     },
+    "soccer": {
+      "word": "soccer",
+      "readingKo": "사커",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "축구",
+      "explanationKo": "발로 공을 차서 상대방 골대에 넣으며 즐기는 운동이에요.",
+      "exampleEn": "He wore magic soccer boots.",
+      "exampleKo": "그는 마법 축구화를 신었어요.",
+      "audio": "./audio/words/soccer.mp3"
+    },
     "soft": {
       "word": "soft",
       "readingKo": "소프트",
@@ -7809,6 +9079,16 @@
       "exampleEn": "“Someone ate my porridge!”",
       "exampleKo": "“누군가 내 죽을 먹었어!”",
       "audio": "./audio/words/someone.mp3"
+    },
+    "somewhere": {
+      "word": "somewhere",
+      "readingKo": "섬웨어",
+      "pos": "어찌씨 (부사)",
+      "meaningKo": "어딘가에",
+      "explanationKo": "정확한 곳은 모르지만 어떤 한 장소를 뜻해요.",
+      "exampleEn": "He needed somewhere warm.",
+      "exampleKo": "그에게는 따뜻한 어딘가가 필요했어요.",
+      "audio": "./audio/words/somewhere.mp3"
     },
     "son": {
       "word": "son",
@@ -7900,6 +9180,16 @@
       "exampleKo": "연못 위 이슬이 반짝반짝 빛났어요.",
       "audio": "./audio/words/sparkle.mp3"
     },
+    "sparrow": {
+      "word": "sparrow",
+      "readingKo": "스패로우",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "참새",
+      "explanationKo": "우리 주변 나무에서 짹짹 지저귀는 작고 귀여운 갈색 새예요.",
+      "exampleEn": "A sparrow perched on the branch.",
+      "exampleKo": "참새 한 마리가 나뭇가지에 앉았어요.",
+      "audio": "./audio/words/sparrow.mp3"
+    },
     "special": {
       "word": "special",
       "readingKo": "스페셜",
@@ -7939,6 +9229,16 @@
       "exampleEn": "Geppetto bought him a spelling book.",
       "exampleKo": "제페토가 철자 책을 사 주었어요.",
       "audio": "./audio/words/spelling.mp3"
+    },
+    "spider": {
+      "word": "spider",
+      "readingKo": "스파이더",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "거미",
+      "explanationKo": "다리가 여덟 개이고 가느다란 거미줄을 짓는 작은 생물이에요.",
+      "exampleEn": "Sesa Spider spun a silky web.",
+      "exampleKo": "거미 세사가 부드러운 거미줄을 쳤어요.",
+      "audio": "./audio/words/spider.mp3"
     },
     "spin": {
       "word": "spin",
@@ -8009,6 +9309,16 @@
       "exampleEn": "He became a splendid white swan!",
       "exampleKo": "그는 아주 멋진 하얀 백조가 되었어요!",
       "audio": "./audio/words/splendid.mp3"
+    },
+    "splosh": {
+      "word": "splosh",
+      "readingKo": "스플로시",
+      "pos": "감탄사",
+      "meaningKo": "철퍼덕!, 풍덩!",
+      "explanationKo": "무겁고 커다란 것이 물에 빠져 물보라가 튀는 소리예요.",
+      "exampleEn": "SPLOSH! Hippo jumped into the water.",
+      "exampleKo": "철퍼덕! 하마가 물속으로 뛰어들었어요.",
+      "audio": "./audio/words/splosh.mp3"
     },
     "spoon": {
       "word": "spoon",
@@ -8090,6 +9400,16 @@
       "exampleKo": "동전 천 닢이 돋아날 거야!",
       "audio": "./audio/words/sprout.mp3"
     },
+    "squawk": {
+      "word": "squawk",
+      "readingKo": "스쿼크",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "깍깍 크게 울다",
+      "explanationKo": "새가 놀라거나 신이 나서 날카롭고 큰 소리로 우는 거예요.",
+      "exampleEn": "The bird was squawking loudly.",
+      "exampleKo": "새가 크게 깍깍 울고 있었어요.",
+      "audio": "./audio/words/squawk.mp3"
+    },
     "squeak": {
       "word": "squeak",
       "readingKo": "스퀵",
@@ -8099,6 +9419,26 @@
       "exampleEn": "“It is fake!” squeaked the mouse.",
       "exampleKo": "“가짜야!” 생쥐가 찍찍거렸어요.",
       "audio": "./audio/words/squeak.mp3"
+    },
+    "squeeze": {
+      "word": "squeeze",
+      "readingKo": "스퀴즈",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "꼭 감다, 꽉 쥐다",
+      "explanationKo": "두 눈이나 손을 힘을 주어 꽉 오므리는 동작이에요.",
+      "exampleEn": "Squeeze your eyes shut and wish!",
+      "exampleKo": "눈을 꼭 감고 소원을 빌어 봐요!",
+      "audio": "./audio/words/squeeze.mp3"
+    },
+    "squint": {
+      "word": "squint",
+      "readingKo": "스퀸트",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "눈을 가늘게 뜨다",
+      "explanationKo": "먼 곳이나 밝은 곳을 잘 보려고 눈을 찡그리며 좁게 뜨는 거예요.",
+      "exampleEn": "He squinted at the tall grass.",
+      "exampleKo": "그는 키 큰 풀밭을 가늘게 눈 뜨고 보았어요.",
+      "audio": "./audio/words/squint.mp3"
     },
     "squirrel": {
       "word": "squirrel",
@@ -8159,6 +9499,16 @@
       "exampleEn": "Jack stared up at the beanstalk.",
       "exampleKo": "잭은 콩나무를 뚫어지게 올려다보았어요.",
       "audio": "./audio/words/stare.mp3"
+    },
+    "start": {
+      "word": "start",
+      "readingKo": "스타트",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "시작하다",
+      "explanationKo": "어떤 일이나 놀이의 첫걸음을 떼는 거예요.",
+      "exampleEn": "A gentle breeze started to blow.",
+      "exampleKo": "부드러운 산들바람이 불기 시작했어요.",
+      "audio": "./audio/words/start.mp3"
     },
     "startled": {
       "word": "startled",
@@ -8450,6 +9800,16 @@
       "exampleKo": "한 집이 한 생쥐에게 딱 어울려요!",
       "audio": "./audio/words/suit.mp3"
     },
+    "sulky": {
+      "word": "sulky",
+      "readingKo": "설키",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "뾰로통한, 토라진",
+      "explanationKo": "기분이 상해 말없이 입을 삐죽 내밀고 있는 모습이에요.",
+      "exampleEn": "Even the sulky spider smiled.",
+      "exampleKo": "뾰로통한 거미조차 미소를 지었어요.",
+      "audio": "./audio/words/sulky.mp3"
+    },
     "summer": {
       "word": "summer",
       "readingKo": "서머",
@@ -8469,6 +9829,16 @@
       "exampleEn": "The warm Sun smiled brightly.",
       "exampleKo": "따뜻한 해님이 환하게 웃었어요.",
       "audio": "./audio/words/sun.mp3"
+    },
+    "sunday": {
+      "word": "sunday",
+      "readingKo": "선데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "일요일",
+      "explanationKo": "일주일의 마지막이자 편안하게 쉬는 주말의 날이에요.",
+      "exampleEn": "On Sunday it was his birthday.",
+      "exampleKo": "일요일은 그의 생일이었어요.",
+      "audio": "./audio/words/sunday.mp3"
     },
     "sunset": {
       "word": "sunset",
@@ -8490,6 +9860,16 @@
       "exampleKo": "고양이가 따뜻한 햇살 아래 낮잠 잤어요.",
       "audio": "./audio/words/sunshine.mp3"
     },
+    "supper": {
+      "word": "supper",
+      "readingKo": "서퍼",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "저녁밥",
+      "explanationKo": "하루 일을 마치고 저녁 시간에 가족들과 먹는 식사예요.",
+      "exampleEn": "Supper arrived on the table!",
+      "exampleKo": "저녁밥이 식탁에 도착했어요!",
+      "audio": "./audio/words/supper.mp3"
+    },
     "surprise": {
       "word": "surprise",
       "readingKo": "서프라이즈",
@@ -8509,6 +9889,16 @@
       "exampleEn": "She saw three surprised bears!",
       "exampleKo": "그녀는 깜짝 놀란 곰 셋을 보았어요!",
       "audio": "./audio/words/surprised.mp3"
+    },
+    "swallow": {
+      "word": "swallow",
+      "readingKo": "스왈로우",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "제비",
+      "explanationKo": "꼬리가 두 갈래로 갈라져 있고 하늘을 날쌔게 나는 새예요.",
+      "exampleEn": "Swallows swooped past Daisy.",
+      "exampleKo": "제비들이 데이지 곁을 쌩 날아갔어요.",
+      "audio": "./audio/words/swallow.mp3"
     },
     "swan": {
       "word": "swan",
@@ -8570,6 +9960,16 @@
       "exampleKo": "제레미가 물가로 빨리 헤엄쳤어요.",
       "audio": "./audio/words/swim.mp3"
     },
+    "swing": {
+      "word": "swing",
+      "readingKo": "스윙",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "흔들다, 그네 타듯 매달리다",
+      "explanationKo": "나뭇가지나 그네에 매달려 앞뒤로 신나게 움직이는 거예요.",
+      "exampleEn": "Mr Sloth knows how to swing.",
+      "exampleKo": "나무늘보 아저씨는 매달릴 줄 알아요.",
+      "audio": "./audio/words/swing.mp3"
+    },
     "swirl": {
       "word": "swirl",
       "readingKo": "스월",
@@ -8579,6 +9979,16 @@
       "exampleEn": "Golden starlight swirled around them.",
       "exampleKo": "황금 별빛이 그들 주위를 감싸 돌았어요.",
       "audio": "./audio/words/swirl.mp3"
+    },
+    "swish": {
+      "word": "swish",
+      "readingKo": "스위시",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "찰랑거림, 휙 하는 소리",
+      "explanationKo": "꼬리나 물결이 부드럽게 스치며 움직이는 소리나 모양이에요.",
+      "exampleEn": "There was a swish of a tail.",
+      "exampleKo": "꼬리가 찰랑거리는 소리가 났어요.",
+      "audio": "./audio/words/swish.mp3"
     },
     "swoosh": {
       "word": "swoosh",
@@ -8650,6 +10060,16 @@
       "exampleKo": "웬디는 따뜻한 잠자리 동화를 들려줬어요.",
       "audio": "./audio/words/tale.mp3"
     },
+    "talk": {
+      "word": "talk",
+      "readingKo": "토크",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "말하다, 이야기하다",
+      "explanationKo": "다른 사람과 목소리를 주고받으며 대화를 나누는 거예요.",
+      "exampleEn": "What if chickens could talk?",
+      "exampleKo": "만약 닭들이 말을 할 수 있다면 어떨까요?",
+      "audio": "./audio/words/talk.mp3"
+    },
     "tangled": {
       "word": "tangled",
       "readingKo": "탱글드",
@@ -8709,6 +10129,16 @@
       "exampleEn": "Alice grew tall like a telescope!",
       "exampleKo": "앨리스가 망원경처럼 쑥 커졌어요!",
       "audio": "./audio/words/telescope.mp3"
+    },
+    "tell": {
+      "word": "tell",
+      "readingKo": "텔",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "말해 주다, 알려 주다",
+      "explanationKo": "이야기나 사실을 다른 사람에게 들려주는 거예요.",
+      "exampleEn": "We told you chickens can't fly!",
+      "exampleKo": "닭은 못 난다고 우리가 말했잖아!",
+      "audio": "./audio/words/tell.mp3"
     },
     "tempt": {
       "word": "tempt",
@@ -8880,6 +10310,16 @@
       "exampleKo": "우렁찬 포효가 정원을 흔들었어요.",
       "audio": "./audio/words/thunderous.mp3"
     },
+    "thursday": {
+      "word": "thursday",
+      "readingKo": "서즈데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "목요일",
+      "explanationKo": "일주일 중 수요일 다음이고 금요일 앞인 요일이에요.",
+      "exampleEn": "On Thursday he dreamed of fins.",
+      "exampleKo": "목요일에 그는 오리발을 꿈꿨어요.",
+      "audio": "./audio/words/thursday.mp3"
+    },
     "tidy": {
       "word": "tidy",
       "readingKo": "타이디",
@@ -8909,6 +10349,16 @@
       "exampleEn": "He held his coat even tighter.",
       "exampleKo": "그는 외투를 훨씬 더 꽉 잡았어요.",
       "audio": "./audio/words/tighter.mp3"
+    },
+    "time": {
+      "word": "time",
+      "readingKo": "타임",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "시간, 때",
+      "explanationKo": "시계가 흘러가는 동안이나 무언가를 할 알맞은 순간이에요.",
+      "exampleEn": "It is time to get out now.",
+      "exampleKo": "이제 나올 시간이에요.",
+      "audio": "./audio/words/time.mp3"
     },
     "tiny": {
       "word": "tiny",
@@ -9010,6 +10460,16 @@
       "exampleKo": "오늘 밤 멋진 저녁 식사를 같이 해요!",
       "audio": "./audio/words/tonight.mp3"
     },
+    "tooot": {
+      "word": "tooot",
+      "readingKo": "투우웃",
+      "pos": "감탄사",
+      "meaningKo": "뿌우우!",
+      "explanationKo": "코끼리가 긴 코를 들어 올리며 신나게 부는 나팔 소리예요.",
+      "exampleEn": "TOOOT! The elephant sprayed water.",
+      "exampleKo": "뿌우우! 코끼리가 물을 뿜었어요.",
+      "audio": "./audio/words/tooot.mp3"
+    },
     "tooth": {
       "word": "tooth",
       "readingKo": "투스",
@@ -9100,6 +10560,16 @@
       "exampleKo": "정직함은 보물보다 더 빛나요.",
       "audio": "./audio/words/treasure.mp3"
     },
+    "tree": {
+      "word": "tree",
+      "readingKo": "트리",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "나무",
+      "explanationKo": "단단한 줄기와 가지, 초록 잎을 가진 큰 식물이에요.",
+      "exampleEn": "All the friends slept in the tree.",
+      "exampleKo": "친구들이 모두 나무에서 잠들었어요.",
+      "audio": "./audio/words/tree.mp3"
+    },
     "trembling": {
       "word": "trembling",
       "readingKo": "트렘블링",
@@ -9139,6 +10609,16 @@
       "exampleEn": "A giant trout leaped from the pond.",
       "exampleKo": "커다란 송어가 연못에서 뛰어올랐어요.",
       "audio": "./audio/words/trout.mp3"
+    },
+    "true": {
+      "word": "true",
+      "readingKo": "트루",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "사실인, 진짜인",
+      "explanationKo": "거짓이 아니라 정말 맞는 이야기일 때 써요.",
+      "exampleEn": "I am special, oh it is true!",
+      "exampleKo": "나는 특별해, 정말이야!",
+      "audio": "./audio/words/true.mp3"
     },
     "truly": {
       "word": "truly",
@@ -9180,6 +10660,16 @@
       "exampleKo": "잭은 암탉을 품에 쏙 안았어요.",
       "audio": "./audio/words/tuck.mp3"
     },
+    "tuesday": {
+      "word": "tuesday",
+      "readingKo": "튜즈데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "화요일",
+      "explanationKo": "일주일 중 월요일 다음이고 수요일 앞인 요일이에요.",
+      "exampleEn": "On Tuesday he imagined a cake.",
+      "exampleKo": "화요일에 그는 케이크를 상상했어요.",
+      "audio": "./audio/words/tuesday.mp3"
+    },
     "tug": {
       "word": "tug",
       "readingKo": "터그",
@@ -9210,6 +10700,16 @@
       "exampleKo": "그들은 덤불 아래 굴을 만들었어요.",
       "audio": "./audio/words/tunnel.mp3"
     },
+    "turn": {
+      "word": "turn",
+      "readingKo": "턴",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "돌기, 방향 바꾸기, 차례",
+      "explanationKo": "몸을 빙그르르 돌리거나 내 순서가 오는 것을 뜻해요.",
+      "exampleEn": "There is a twist and a turn.",
+      "exampleKo": "빙글빙글 돌고 또 돌아요.",
+      "audio": "./audio/words/turn.mp3"
+    },
     "twelve": {
       "word": "twelve",
       "readingKo": "트웰브",
@@ -9229,6 +10729,16 @@
       "exampleEn": "Twinkling stars shone in the sky.",
       "exampleKo": "반짝이는 별이 하늘에 빛났어요.",
       "audio": "./audio/words/twinkling.mp3"
+    },
+    "twist": {
+      "word": "twist",
+      "readingKo": "트위스트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "비틀기, 꼬임",
+      "explanationKo": "리본이나 물줄기가 꽈배기처럼 휘어지며 감기는 모습이에요.",
+      "exampleEn": "The tap made a funny twist.",
+      "exampleKo": "수도꼭지에서 빙글빙글 휘어지며 나왔어요.",
+      "audio": "./audio/words/twist.mp3"
     },
     "umbrella": {
       "word": "umbrella",
@@ -9290,6 +10800,16 @@
       "exampleKo": "그들은 큰 바구니 밑에 숨었어요.",
       "audio": "./audio/words/underneath.mp3"
     },
+    "understand": {
+      "word": "understand",
+      "readingKo": "언더스탠드",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "이해하다, 알다",
+      "explanationKo": "상대방의 마음이나 어려운 뜻을 머리로 환하게 깨닫는 거예요.",
+      "exampleEn": "Now I think I understand!",
+      "exampleKo": "이제 조금 알 것 같아!",
+      "audio": "./audio/words/understand.mp3"
+    },
     "unforgettable": {
       "word": "unforgettable",
       "readingKo": "언포게터블",
@@ -9309,6 +10829,16 @@
       "exampleEn": "An uninvited fairy swept in.",
       "exampleKo": "초대받지 않은 요정이 들어왔어요.",
       "audio": "./audio/words/uninvited.mp3"
+    },
+    "unique": {
+      "word": "unique",
+      "readingKo": "유니크",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "독특한, 세상에 하나뿐인",
+      "explanationKo": "다른 것과 똑같지 않고 나만의 특별한 매력이 있는 모습이에요.",
+      "exampleEn": "Your wings are so unique!",
+      "exampleKo": "너의 날개는 정말 독특해!",
+      "audio": "./audio/words/unique.mp3"
     },
     "until": {
       "word": "until",
@@ -9349,6 +10879,16 @@
       "exampleEn": "The Cheshire Cat slowly vanished.",
       "exampleKo": "체셔 고양이가 천천히 사라졌어요.",
       "audio": "./audio/words/vanish.mp3"
+    },
+    "veld": {
+      "word": "veld",
+      "readingKo": "벨트",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "넓은 초원",
+      "explanationKo": "남아프리카에 펼쳐져 있는 풀과 낮은 나무가 자라는 넓은 들판이에요.",
+      "exampleEn": "Tortoise walked through the veld.",
+      "exampleKo": "거북이가 넓은 초원을 걸어갔어요.",
+      "audio": "./audio/words/veld.mp3"
     },
     "velvet": {
       "word": "velvet",
@@ -9480,6 +11020,16 @@
       "exampleKo": "그는 조용한 언덕을 거닐었어요.",
       "audio": "./audio/words/wander.mp3"
     },
+    "want": {
+      "word": "want",
+      "readingKo": "원트",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "원하다, ~하고 싶다",
+      "explanationKo": "마음속으로 무언가를 바라고 가지고 싶어 하는 거예요.",
+      "exampleEn": "I want to fly high!",
+      "exampleKo": "나는 높이 날고 싶어요!",
+      "audio": "./audio/words/want.mp3"
+    },
     "warm": {
       "word": "warm",
       "readingKo": "웜",
@@ -9550,6 +11100,16 @@
       "exampleKo": "그녀는 매일 아침 밀에 물을 주었어요.",
       "audio": "./audio/words/water.mp3"
     },
+    "wave": {
+      "word": "wave",
+      "readingKo": "웨이브",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "손을 흔들다",
+      "explanationKo": "만나거나 헤어질 때 반갑게 손을 이리저리 흔들어 인사하는 거예요.",
+      "exampleEn": "Her friends always waved hello.",
+      "exampleKo": "친구들이 늘 손을 흔들며 인사했어요.",
+      "audio": "./audio/words/wave.mp3"
+    },
     "wealthy": {
       "word": "wealthy",
       "readingKo": "웰시",
@@ -9590,6 +11150,36 @@
       "exampleKo": "그들은 즐거운 결혼식을 축하했어요.",
       "audio": "./audio/words/wedding.mp3"
     },
+    "wednesday": {
+      "word": "wednesday",
+      "readingKo": "웬즈데이",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "수요일",
+      "explanationKo": "일주일의 한가운데에 있는 요일이에요.",
+      "exampleEn": "On Wednesday he wanted a rocket.",
+      "exampleKo": "수요일에 그는 로켓을 원했어요.",
+      "audio": "./audio/words/wednesday.mp3"
+    },
+    "week": {
+      "word": "week",
+      "readingKo": "위크",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "일주일, 한 주",
+      "explanationKo": "월요일부터 일요일까지 7일을 하나로 묶은 시간이에요.",
+      "exampleEn": "One week until my birthday!",
+      "exampleKo": "내 생일까지 일주일 남았어요!",
+      "audio": "./audio/words/week.mp3"
+    },
+    "weird": {
+      "word": "weird",
+      "readingKo": "위어드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "이상한, 엉뚱한",
+      "explanationKo": "평소 보던 모습과 달라서 신기하거나 이상하다고 느낄 때 써요.",
+      "exampleEn": "They thought her dream was weird.",
+      "exampleKo": "그들은 그녀의 꿈이 엉뚱하다고 생각했어요.",
+      "audio": "./audio/words/weird.mp3"
+    },
     "welcome": {
       "word": "welcome",
       "readingKo": "웰컴",
@@ -9610,6 +11200,16 @@
       "exampleKo": "물뿌리개는 차갑고 젖어 있었어요.",
       "audio": "./audio/words/wet.mp3"
     },
+    "what": {
+      "word": "what",
+      "readingKo": "왓",
+      "pos": "이름씨 (대명사)",
+      "meaningKo": "무엇, 어떤 것",
+      "explanationKo": "궁금한 물건이나 일을 물어볼 때 쓰는 말이에요.",
+      "exampleEn": "What do you want to do?",
+      "exampleKo": "무엇을 하고 싶니?",
+      "audio": "./audio/words/what.mp3"
+    },
     "wheat": {
       "word": "wheat",
       "readingKo": "휘트",
@@ -9629,6 +11229,16 @@
       "exampleEn": "Whenever he fibbed, his nose grew.",
       "exampleKo": "거짓말할 때마다 그의 코가 자랐어요.",
       "audio": "./audio/words/whenever.mp3"
+    },
+    "whip": {
+      "word": "whip",
+      "readingKo": "휩",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "휙 몰아치다, 세차게 날리다",
+      "explanationKo": "바람이나 채찍이 아주 빠르고 강하게 휘몰아치는 거예요.",
+      "exampleEn": "The strong wind whipped the leaves.",
+      "exampleKo": "거센 바람이 나뭇잎을 세차게 날렸어요.",
+      "audio": "./audio/words/whip.mp3"
     },
     "whirl": {
       "word": "whirl",
@@ -9670,6 +11280,26 @@
       "exampleKo": "벤자민이 신나게 속삭였어요.",
       "audio": "./audio/words/whisper.mp3"
     },
+    "whizz": {
+      "word": "whizz",
+      "readingKo": "휘즈",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "휙 날아가다",
+      "explanationKo": "아주 빠른 속도로 바람을 가르며 쌩 지나가는 거예요.",
+      "exampleEn": "The rocket will whizz to the moon.",
+      "exampleKo": "로켓이 달까지 휙 날아갈 거예요.",
+      "audio": "./audio/words/whizz.mp3"
+    },
+    "whole": {
+      "word": "whole",
+      "readingKo": "홀",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "전체의, 꼬박, 온",
+      "explanationKo": "하나도 빠짐없이 꽉 찬 전부를 말해요.",
+      "exampleEn": "They played the whole day long.",
+      "exampleKo": "그들은 하루 종일 놀았어요.",
+      "audio": "./audio/words/whole.mp3"
+    },
     "wicked": {
       "word": "wicked",
       "readingKo": "위키드",
@@ -9690,6 +11320,16 @@
       "exampleKo": "그들은 엮은 바구니 밑에 숨었어요.",
       "audio": "./audio/words/wicker.mp3"
     },
+    "wild": {
+      "word": "wild",
+      "readingKo": "와일드",
+      "pos": "꾸밈씨 (형용사)",
+      "meaningKo": "거친, 야생의",
+      "explanationKo": "자연 그대로 자유롭고 신나게 요동치는 모습이에요.",
+      "exampleEn": "The jungle dreams were wild.",
+      "exampleKo": "정글 꿈은 무척 거칠고 야생적이었어요.",
+      "audio": "./audio/words/wild.mp3"
+    },
     "wildflower": {
       "word": "wildflower",
       "readingKo": "와일드플라워",
@@ -9709,6 +11349,16 @@
       "exampleEn": "The giant vine shook wildly.",
       "exampleKo": "커다란 콩나무가 마구 흔들렸어요.",
       "audio": "./audio/words/wildly.mp3"
+    },
+    "wind": {
+      "word": "wind",
+      "readingKo": "윈드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "바람",
+      "explanationKo": "공기가 빠르게 움직이며 볼이나 나뭇잎을 스치는 거예요.",
+      "exampleEn": "The wind helped Daisy fly.",
+      "exampleKo": "바람이 데이지가 날도록 도왔어요.",
+      "audio": "./audio/words/wind.mp3"
     },
     "winding": {
       "word": "winding",
@@ -9910,6 +11560,26 @@
       "exampleKo": "부드러운 양털 세 자루 가득!",
       "audio": "./audio/words/wool.mp3"
     },
+    "work": {
+      "word": "work",
+      "readingKo": "워크",
+      "pos": "움직씨 (동사)",
+      "meaningKo": "일하다",
+      "explanationKo": "목표를 이루기 위해 몸이나 마음을 써서 부지런히 움직이는 거예요.",
+      "exampleEn": "Ants work together every autumn.",
+      "exampleKo": "개미들은 가을마다 함께 일해요.",
+      "audio": "./audio/words/work.mp3"
+    },
+    "world": {
+      "word": "world",
+      "readingKo": "월드",
+      "pos": "이름씨 (명사)",
+      "meaningKo": "세상, 세계",
+      "explanationKo": "우리가 살고 있는 지구 전체와 그 안의 모든 사람과 자연이에요.",
+      "exampleEn": "There is only one me in the world!",
+      "exampleKo": "이 세상에 나는 단 하나뿐이에요!",
+      "audio": "./audio/words/world.mp3"
+    },
     "worried": {
       "word": "worried",
       "readingKo": "워리드",
@@ -9975,6 +11645,7 @@
     "barked": "bark",
     "beamed": "beam",
     "became": "become",
+    "bees": "bee",
     "began": "begin",
     "belongs": "belong",
     "bit": "bite",
@@ -9983,6 +11654,7 @@
     "blocked": "block",
     "bloomed": "bloom",
     "boasted": "boast",
+    "boots": "boot",
     "bounded": "bound",
     "bowed": "bow",
     "broke": "break",
@@ -9998,20 +11670,25 @@
     "celebrated": "celebrate",
     "chased": "chase",
     "cheeping": "cheep",
+    "chickens": "chicken",
     "chiming": "chime",
     "claimed": "claim",
     "clapped": "clap",
+    "classmates": "classmate",
     "climbed": "climb",
     "climbing": "climb",
     "climbs": "climb",
+    "cosy": "cozy",
     "creeping": "creep",
     "creeps": "creep",
     "crept": "creep",
     "cried": "cry",
+    "curls": "curl",
     "danced": "dance",
     "dances": "dance",
     "darted": "dart",
     "dashed": "dash",
+    "days": "day",
     "decided": "decide",
     "declared": "declare",
     "discovered": "discover",
@@ -10022,12 +11699,15 @@
     "explained": "explain",
     "fairies": "fairy",
     "falling": "fall",
+    "favourite": "favorite",
     "fell": "fall",
     "felt": "feel",
     "fibbed": "fib",
     "filled": "fill",
+    "fins": "fin",
     "flapped": "flap",
     "fled": "flee",
+    "flew": "fly",
     "flipped": "flip",
     "floated": "float",
     "floating": "float",
@@ -10042,9 +11722,11 @@
     "giggles": "giggle",
     "given": "give",
     "glanced": "glance",
+    "gleamed": "gleam",
     "glided": "glide",
     "gliding": "glide",
     "glittered": "glitter",
+    "goats": "goat",
     "gone": "go",
     "grabbed": "grab",
     "granting": "grant",
@@ -10053,22 +11735,29 @@
     "grown": "grow",
     "guarded": "guard",
     "guided": "guide",
+    "gumboots": "gumboot",
     "heard": "hear",
     "hears": "hear",
     "hid": "hide",
     "hidden": "hide",
+    "higher": "high",
     "hopped": "hop",
     "huffed": "huff",
     "hugging": "hug",
     "humming": "hum",
     "hung": "hang",
     "hurried": "hurry",
+    "imagined": "imagine",
     "insisted": "insist",
     "instructed": "instruct",
     "invented": "invent",
+    "jokes": "joke",
     "jumps": "jump",
+    "kept": "keep",
     "kissed": "kiss",
     "knocked": "knock",
+    "knows": "know",
+    "ladybirds": "ladybird",
     "laid": "lay",
     "landed": "land",
     "laughed": "laugh",
@@ -10078,6 +11767,7 @@
     "leaving": "leave",
     "led": "lead",
     "left": "leave",
+    "legs": "leg",
     "lies": "lie",
     "lifted": "lift",
     "lifting": "lift",
@@ -10085,7 +11775,11 @@
     "lived": "live",
     "locked": "lock",
     "longed": "long",
+    "looking": "look",
+    "looks": "look",
     "lost": "lose",
+    "loved": "love",
+    "lurking": "lurk",
     "marched": "march",
     "marching": "march",
     "married": "marry",
@@ -10095,10 +11789,14 @@
     "meowed": "meow",
     "mice": "mouse",
     "missed": "miss",
+    "moments": "moment",
+    "mum": "mom",
     "munched": "munch",
     "murmured": "murmur",
+    "needed": "need",
     "nestled": "nestle",
     "nibbled": "nibble",
+    "noticed": "notice",
     "offered": "offer",
     "packed": "pack",
     "paddled": "paddle",
@@ -10109,10 +11807,13 @@
     "peeked": "peek",
     "peeping": "peep",
     "perched": "perch",
+    "pictures": "picture",
     "pleaded": "plead",
     "poked": "poke",
     "popped": "pop",
     "pops": "pop",
+    "practise": "practice",
+    "practised": "practice",
     "pretending": "pretend",
     "pretends": "pretend",
     "promised": "promise",
@@ -10138,10 +11839,13 @@
     "rumbled": "rumble",
     "running": "run",
     "said": "say",
+    "sat": "sit",
     "scoffed": "scoff",
     "scolded": "scold",
+    "scrubbed": "scrub",
     "searched": "search",
     "searching": "search",
+    "seen": "see",
     "served": "serve",
     "shared": "share",
     "shimmered": "shimmer",
@@ -10167,13 +11871,18 @@
     "sold": "sell",
     "sparkled": "sparkle",
     "sparkling": "sparkle",
+    "sparrows": "sparrow",
     "spotted": "spot",
     "sprinkled": "sprinkle",
     "sprinted": "sprint",
     "spun": "spin",
+    "squawking": "squawk",
     "squeaked": "squeak",
     "squeaking": "squeak",
+    "squeezed": "squeeze",
+    "squinted": "squint",
     "stared": "stare",
+    "started": "start",
     "stepped": "step",
     "stepping": "step",
     "stitched": "stitch",
@@ -10188,6 +11897,7 @@
     "sweeps": "sweep",
     "swept": "sweep",
     "swirled": "swirl",
+    "talks": "talk",
     "tasted": "taste",
     "teased": "tease",
     "teeth": "tooth",
@@ -10197,9 +11907,11 @@
     "tidied": "tidy",
     "ties": "tie",
     "tiptoed": "tiptoe",
+    "told": "tell",
     "tossed": "toss",
     "traded": "trade",
     "trapped": "trap",
+    "trees": "tree",
     "tugged": "tug",
     "tumbled": "tumble",
     "tumbling": "tumble",
@@ -10207,17 +11919,21 @@
     "vanishing": "vanish",
     "visited": "visit",
     "waddled": "waddle",
+    "wanted": "want",
     "warned": "warn",
     "washed": "wash",
     "wasting": "waste",
     "watched": "watch",
     "watered": "water",
     "watering": "water",
+    "waved": "wave",
     "welcomed": "welcome",
     "went": "go",
+    "whipped": "whip",
     "whirled": "whirl",
     "whisked": "whisk",
     "whispered": "whisper",
+    "whizzed": "whizz",
     "winking": "wink",
     "woke": "wake",
     "wolves": "wolf",

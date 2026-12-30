@@ -1,0 +1,749 @@
+{
+  "id": "33-is-there-anyone-like-me",
+  "number": 33,
+  "titleEn": "Is There Anyone Like Me?",
+  "titleKo": "세상에 나랑 똑같은 친구가 있을까?",
+  "author": "Fred Strydom",
+  "illustrator": "Jess Jardim-Wedepohl & Stephen Wallace",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 마음 그림책",
+  "year": 2015,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "작은 당나귀가 세상에 자기와 똑같은 친구가 있는지 곳곳을 찾아다니다가, 모두가 세상에 단 하나뿐인 소중한 존재라는 걸 깨닫는 이야기예요.",
+  "talkPromptKo": "당나귀가 깨달은 가장 멋진 비밀은 무엇이었나요? 내 모습이나 성격 중 가장 특별하다고 생각하는 점을 말해 봐요!",
+  "accentColor": "#5C7DC4",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Fred Strydom, Jess Jardim-Wedepohl, Stephen Wallace",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/33-is-there-anyone-like-me/p01.webp",
+      "imageAlt": "Donkey lies on the grass and wonders to herself.",
+      "text": "I wonder if there’s another me somewhere in the world.",
+      "translationKo": "세상 어딘가에 나랑 똑같은 또 다른 내가 있을까 궁금해.",
+      "keyWords": [
+        "wonder",
+        "another",
+        "somewhere",
+        "world"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p01.mp3",
+      "timings": [
+        [
+          105,
+          257,
+          "I"
+        ],
+        [
+          272,
+          647,
+          "wonder"
+        ],
+        [
+          661,
+          758,
+          "if"
+        ],
+        [
+          772,
+          966,
+          "there’s"
+        ],
+        [
+          980,
+          1341,
+          "another"
+        ],
+        [
+          1355,
+          1507,
+          "me"
+        ],
+        [
+          1522,
+          1924,
+          "somewhere"
+        ],
+        [
+          1938,
+          2021,
+          "in"
+        ],
+        [
+          2036,
+          2119,
+          "the"
+        ],
+        [
+          2133,
+          2674,
+          "world"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/33-is-there-anyone-like-me/p02.webp",
+      "imageAlt": "She leans over the river bank and gazes at herself in the water. She brays loudly across the cliffs.",
+      "text": "Who looks the same. And talks the same.",
+      "translationKo": "나랑 똑같이 생기고, 나랑 똑같이 말하는 친구 말이야.",
+      "keyWords": [
+        "looks",
+        "same",
+        "talks"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p02.mp3",
+      "timings": [
+        [
+          105,
+          341,
+          "Who"
+        ],
+        [
+          355,
+          646,
+          "looks"
+        ],
+        [
+          661,
+          772,
+          "the"
+        ],
+        [
+          786,
+          1313,
+          "same"
+        ],
+        [
+          2277,
+          2527,
+          "And"
+        ],
+        [
+          2541,
+          2943,
+          "talks"
+        ],
+        [
+          2958,
+          3096,
+          "the"
+        ],
+        [
+          3111,
+          3624,
+          "same"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/33-is-there-anyone-like-me/p03.webp",
+      "imageAlt": "Donkey stands next to Hippo and Mouse and they compare their curly tails.",
+      "text": "And even has my curls.",
+      "translationKo": "심지어 내 곱슬 꼬리까지 닮은 친구.",
+      "keyWords": [
+        "even",
+        "curls"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p03.mp3",
+      "timings": [
+        [
+          105,
+          341,
+          "And"
+        ],
+        [
+          355,
+          660,
+          "even"
+        ],
+        [
+          675,
+          966,
+          "has"
+        ],
+        [
+          980,
+          1160,
+          "my"
+        ],
+        [
+          1175,
+          1827,
+          "curls"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/33-is-there-anyone-like-me/p04.webp",
+      "imageAlt": "Donkey looks up at her pointy ears with her big green eyes. Donkey laughs.",
+      "text": "Someone with my eyes my ears. Who even has my laugh.",
+      "translationKo": "내 눈과 내 귀를 가지고, 내 웃음소리까지 똑같은 누군가.",
+      "keyWords": [
+        "someone",
+        "eyes",
+        "ears",
+        "laugh"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p04.mp3",
+      "timings": [
+        [
+          105,
+          591,
+          "Someone"
+        ],
+        [
+          605,
+          757,
+          "with"
+        ],
+        [
+          772,
+          966,
+          "my"
+        ],
+        [
+          980,
+          1313,
+          "eyes"
+        ],
+        [
+          1327,
+          1521,
+          "my"
+        ],
+        [
+          1536,
+          2119,
+          "ears"
+        ],
+        [
+          3097,
+          3319,
+          "Who"
+        ],
+        [
+          3333,
+          3638,
+          "even"
+        ],
+        [
+          3652,
+          3929,
+          "has"
+        ],
+        [
+          3944,
+          4096,
+          "my"
+        ],
+        [
+          4111,
+          4680,
+          "laugh"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/33-is-there-anyone-like-me/p05.webp",
+      "imageAlt": "Donkey and Hyena jump over the rocks.",
+      "text": "Who can do what I can do ...",
+      "translationKo": "내가 할 수 있는 걸 똑같이 할 수 있고...",
+      "keyWords": [
+        "what"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p05.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "Who"
+        ],
+        [
+          341,
+          521,
+          "can"
+        ],
+        [
+          536,
+          716,
+          "do"
+        ],
+        [
+          730,
+          868,
+          "what"
+        ],
+        [
+          883,
+          994,
+          "I"
+        ],
+        [
+          1008,
+          1188,
+          "can"
+        ],
+        [
+          1202,
+          1618,
+          "do"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/33-is-there-anyone-like-me/p06.webp",
+      "imageAlt": "Monkey peels a banana. Donkey and Guinea Fowl look at the banana. They are confused.",
+      "text": "... and can’t do what I can’t.",
+      "translationKo": "...내가 못 하는 건 똑같이 못 하는 친구.",
+      "keyWords": [
+        "what"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p06.mp3",
+      "timings": [
+        [
+          105,
+          341,
+          "and"
+        ],
+        [
+          355,
+          674,
+          "can’t"
+        ],
+        [
+          688,
+          854,
+          "do"
+        ],
+        [
+          869,
+          994,
+          "what"
+        ],
+        [
+          1008,
+          1105,
+          "I"
+        ],
+        [
+          1119,
+          1702,
+          "can’t"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/33-is-there-anyone-like-me/p07.webp",
+      "imageAlt": "Donkey is at the park. She peers around a tree.",
+      "text": "I’ve looked and looked everywhere to find another me. I went down to the park and looked behind the trees.",
+      "translationKo": "또 다른 나를 찾으려고 사방을 찾아보고 또 찾아보았어. 공원에 내려가 나무 뒤도 들여다봤지.",
+      "keyWords": [
+        "everywhere",
+        "find",
+        "park",
+        "behind",
+        "trees"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p07.mp3",
+      "timings": [
+        [
+          105,
+          341,
+          "I’ve"
+        ],
+        [
+          355,
+          688,
+          "looked"
+        ],
+        [
+          702,
+          827,
+          "and"
+        ],
+        [
+          841,
+          1118,
+          "looked"
+        ],
+        [
+          1133,
+          1660,
+          "everywhere"
+        ],
+        [
+          1675,
+          1772,
+          "to"
+        ],
+        [
+          1786,
+          2105,
+          "find"
+        ],
+        [
+          2119,
+          2452,
+          "another"
+        ],
+        [
+          2466,
+          2771,
+          "me"
+        ],
+        [
+          3750,
+          3902,
+          "I"
+        ],
+        [
+          3916,
+          4179,
+          "went"
+        ],
+        [
+          4194,
+          4457,
+          "down"
+        ],
+        [
+          4472,
+          4541,
+          "to"
+        ],
+        [
+          4555,
+          4666,
+          "the"
+        ],
+        [
+          4680,
+          5124,
+          "park"
+        ],
+        [
+          5138,
+          5276,
+          "and"
+        ],
+        [
+          5291,
+          5554,
+          "looked"
+        ],
+        [
+          5569,
+          5957,
+          "behind"
+        ],
+        [
+          5972,
+          6041,
+          "the"
+        ],
+        [
+          6055,
+          6707,
+          "trees"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/33-is-there-anyone-like-me/p08.webp",
+      "imageAlt": "Donkey looks closely at Bird in her nest and Mouse in his hole.",
+      "text": "I looked around, up and down ...",
+      "translationKo": "이리저리, 위아래를 모두 살펴보았어...",
+      "keyWords": [
+        "around",
+        "down"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p08.mp3",
+      "timings": [
+        [
+          105,
+          243,
+          "I"
+        ],
+        [
+          258,
+          535,
+          "looked"
+        ],
+        [
+          550,
+          1022,
+          "around"
+        ],
+        [
+          1216,
+          1410,
+          "up"
+        ],
+        [
+          1425,
+          1550,
+          "and"
+        ],
+        [
+          1563,
+          2076,
+          "down"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/33-is-there-anyone-like-me/p09.webp",
+      "imageAlt": "Donkey examines Buffalo, Giraffe and Elephant across the watering hole.",
+      "text": "... at every single face.",
+      "translationKo": "...모든 얼굴을 하나하나 자세히 보면서.",
+      "keyWords": [
+        "every",
+        "single",
+        "face"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p09.mp3",
+      "timings": [
+        [
+          105,
+          382,
+          "at"
+        ],
+        [
+          397,
+          674,
+          "every"
+        ],
+        [
+          688,
+          1090,
+          "single"
+        ],
+        [
+          1105,
+          1688,
+          "face"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/33-is-there-anyone-like-me/p10.webp",
+      "imageAlt": "Donkey looks at her own shadow.",
+      "text": "I couldn’t find another me in any single place.",
+      "translationKo": "어느 곳에서도 또 다른 나를 찾을 수 없었어.",
+      "keyWords": [
+        "find",
+        "another",
+        "single",
+        "place"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p10.mp3",
+      "timings": [
+        [
+          105,
+          285,
+          "I"
+        ],
+        [
+          300,
+          633,
+          "couldn’t"
+        ],
+        [
+          647,
+          924,
+          "find"
+        ],
+        [
+          938,
+          1299,
+          "another"
+        ],
+        [
+          1313,
+          1507,
+          "me"
+        ],
+        [
+          1522,
+          1758,
+          "in"
+        ],
+        [
+          1772,
+          2008,
+          "any"
+        ],
+        [
+          2022,
+          2383,
+          "single"
+        ],
+        [
+          2397,
+          2980,
+          "place"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/33-is-there-anyone-like-me/p11.webp",
+      "imageAlt": "Donkey smiles and all the other animals smile too.",
+      "text": "There’s only one me in the world! I’m special, oh it’s true!",
+      "translationKo": "세상에 나는 단 하나뿐이야! 나는 특별해, 정말이야!",
+      "keyWords": [
+        "only",
+        "world",
+        "special",
+        "true"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p11.mp3",
+      "timings": [
+        [
+          105,
+          438,
+          "There’s"
+        ],
+        [
+          452,
+          729,
+          "only"
+        ],
+        [
+          744,
+          994,
+          "one"
+        ],
+        [
+          1008,
+          1146,
+          "me"
+        ],
+        [
+          1161,
+          1258,
+          "in"
+        ],
+        [
+          1272,
+          1369,
+          "the"
+        ],
+        [
+          1383,
+          1952,
+          "world"
+        ],
+        [
+          2916,
+          3152,
+          "I’m"
+        ],
+        [
+          3166,
+          3735,
+          "special"
+        ],
+        [
+          3944,
+          4110,
+          "oh"
+        ],
+        [
+          4125,
+          4333,
+          "it’s"
+        ],
+        [
+          4347,
+          4888,
+          "true"
+        ]
+      ]
+    },
+    {
+      "page": 12,
+      "image": "./assets/books/33-is-there-anyone-like-me/p12.webp",
+      "imageAlt": "Donkey winks.",
+      "text": "But not just me, don’t you see? There’s only one of you!",
+      "translationKo": "하지만 나만 그런 게 아니야, 보이지? 너도 세상에 단 하나뿐이란다!",
+      "keyWords": [
+        "just",
+        "only"
+      ],
+      "audio": "./audio/books/33-is-there-anyone-like-me/p12.mp3",
+      "timings": [
+        [
+          105,
+          313,
+          "But"
+        ],
+        [
+          327,
+          604,
+          "not"
+        ],
+        [
+          619,
+          910,
+          "just"
+        ],
+        [
+          925,
+          1230,
+          "me"
+        ],
+        [
+          1411,
+          1633,
+          "don’t"
+        ],
+        [
+          1647,
+          1772,
+          "you"
+        ],
+        [
+          1786,
+          2202,
+          "see"
+        ],
+        [
+          3180,
+          3513,
+          "There’s"
+        ],
+        [
+          3527,
+          3818,
+          "only"
+        ],
+        [
+          3833,
+          4069,
+          "one"
+        ],
+        [
+          4083,
+          4152,
+          "of"
+        ],
+        [
+          4166,
+          4541,
+          "you"
+        ]
+      ]
+    }
+  ]
+}

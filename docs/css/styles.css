@@ -379,6 +379,24 @@ body.tv-mode :focus-visible {
   border-color: var(--border-oak);
 }
 
+.filter-tab.filter-tab-modern {
+  border-color: #DFB792;
+  background: linear-gradient(135deg, #FFFDF8 0%, #FDF2E4 100%);
+  color: #8A4B1C;
+}
+
+.filter-tab.filter-tab-modern:hover {
+  background: #FBEAD4;
+  border-color: #C98B57;
+}
+
+.filter-tab.filter-tab-modern.is-active {
+  background: var(--ink-primary);
+  color: #FFFDF8;
+  border-color: var(--ink-primary);
+  box-shadow: 0 4px 12px rgba(43, 33, 26, 0.22);
+}
+
 .filter-tab.is-active {
   background: var(--ink-primary);
   color: #FFFDF8;
@@ -568,6 +586,24 @@ body.tv-mode .btn-play {
   font-size: 0.76rem;
   font-weight: 900;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  white-space: nowrap;
+}
+
+.book-new-ribbon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: #D95F43;
+  color: #FFFDF8;
+  font-size: 0.74rem;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  white-space: nowrap;
 }
 
 .book-card-body {
@@ -583,6 +619,116 @@ body.tv-mode .btn-play {
   align-items: center;
   justify-content: space-between;
   gap: 6px;
+}
+
+.book-badges-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+
+.jamsune-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: #F1ECE3;
+  color: #5D4E42;
+  border: 1px solid #DDD1BF;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.jamsune-modal {
+  max-width: 760px;
+}
+
+.jamsune-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .jamsune-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.jamsune-card {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: var(--bg-cream);
+  border: 1.5px solid var(--border-soft);
+}
+
+.jamsune-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.jamsune-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.jamsune-pill.j-1 { background: #E4F2EE; color: #1E6B59; }
+.jamsune-pill.j-2 { background: #E8F0FA; color: #2D5A92; }
+.jamsune-pill.j-3 { background: #FDF1DF; color: #99581A; }
+.jamsune-pill.j-4 { background: #F6E6EE; color: #8A355C; }
+
+.jamsune-count {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.jamsune-desc {
+  margin: 0 0 6px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+.jamsune-books {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.jamsune-pair-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #FFFDF8;
+  border: 1.5px dashed var(--border-oak);
+}
+
+.jamsune-pair-note {
+  margin: 4px 0 8px;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.jamsune-pair-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.83rem;
+  line-height: 1.6;
+  color: var(--ink-primary);
 }
 
 .level-badge {

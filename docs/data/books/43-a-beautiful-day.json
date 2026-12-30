@@ -1,0 +1,803 @@
+{
+  "id": "43-a-beautiful-day",
+  "number": 3,
+  "titleEn": "A Beautiful Day",
+  "titleKo": "멋진 소풍날",
+  "author": "Raeesah Vawda",
+  "illustrator": "Lindy Pelzl & Elana Bregin",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 일상 그림책",
+  "year": 2015,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "화창한 아침, 니콜라스 가족과 친구 제이콥, 당나귀와 강아지까지 모두 함께 강가로 떠나는 신나는 소풍 이야기예요.",
+  "talkPromptKo": "소풍에 가고 싶다고 따라나선 친구들은 누구였나요? 가족과 함께 가 보고 싶은 소풍 장소는 어디인가요?",
+  "accentColor": "#62A45A",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Raeesah Vawda, Lindy Pelzl, Elana Bregin",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/43-a-beautiful-day/p01.webp",
+      "imageAlt": "Mom and baby greet Nicholas as he stretches in bed.",
+      "text": "“What a beautiful day,” says Mom. “Wake up Nicholas.” “Hello sun,” says Nicholas. “Good morning birds.”",
+      "translationKo": "“정말 멋진 날이구나.” 엄마가 말했어요. “니콜라스야, 일어나렴.” “안녕, 해님.” 니콜라스가 말했어요. “좋은 아침, 새들아.”",
+      "keyWords": [
+        "beautiful",
+        "day",
+        "wake",
+        "sun",
+        "birds"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p01.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "What"
+        ],
+        [
+          411,
+          480,
+          "a"
+        ],
+        [
+          494,
+          966,
+          "beautiful"
+        ],
+        [
+          980,
+          1313,
+          "day"
+        ],
+        [
+          1466,
+          1743,
+          "says"
+        ],
+        [
+          1758,
+          2188,
+          "Mom"
+        ],
+        [
+          3166,
+          3527,
+          "Wake"
+        ],
+        [
+          3541,
+          3735,
+          "up"
+        ],
+        [
+          3750,
+          4513,
+          "Nicholas"
+        ],
+        [
+          5472,
+          5902,
+          "Hello"
+        ],
+        [
+          5916,
+          6360,
+          "sun"
+        ],
+        [
+          6513,
+          6818,
+          "says"
+        ],
+        [
+          6833,
+          7513,
+          "Nicholas"
+        ],
+        [
+          8472,
+          8694,
+          "Good"
+        ],
+        [
+          8708,
+          9110,
+          "morning"
+        ],
+        [
+          9125,
+          9708,
+          "birds"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/43-a-beautiful-day/p02.webp",
+      "imageAlt": "Dad and Nicholas sit at the breakfast table. Nicholas waves to his friend Jacob through the kitchen window.",
+      "text": "“It’s a lovely day,” says Dad. “Let’s have a picnic by the river.” “Can my friend Jacob come?” asks Nicholas.",
+      "translationKo": "“정말 사랑스러운 날이네.” 아빠가 말했어요. “강가로 소풍 가자.” “내 친구 제이콥도 같이 가도 돼요?” 니콜라스가 물었어요.",
+      "keyWords": [
+        "lovely",
+        "picnic",
+        "river",
+        "friend"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p02.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "It’s"
+        ],
+        [
+          341,
+          410,
+          "a"
+        ],
+        [
+          425,
+          827,
+          "lovely"
+        ],
+        [
+          841,
+          1188,
+          "day"
+        ],
+        [
+          1411,
+          1674,
+          "says"
+        ],
+        [
+          1688,
+          2174,
+          "Dad"
+        ],
+        [
+          3152,
+          3471,
+          "Let’s"
+        ],
+        [
+          3486,
+          3638,
+          "have"
+        ],
+        [
+          3652,
+          3735,
+          "a"
+        ],
+        [
+          3750,
+          4222,
+          "picnic"
+        ],
+        [
+          4236,
+          4388,
+          "by"
+        ],
+        [
+          4402,
+          4527,
+          "the"
+        ],
+        [
+          4541,
+          4985,
+          "river"
+        ],
+        [
+          5944,
+          6166,
+          "Can"
+        ],
+        [
+          6180,
+          6360,
+          "my"
+        ],
+        [
+          6375,
+          6708,
+          "friend"
+        ],
+        [
+          6722,
+          7124,
+          "Jacob"
+        ],
+        [
+          7138,
+          7443,
+          "come"
+        ],
+        [
+          7638,
+          8013,
+          "asks"
+        ],
+        [
+          8027,
+          8777,
+          "Nicholas"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/43-a-beautiful-day/p03.webp",
+      "imageAlt": "The animals jump up and down with excitement. Nicholas and Jacob put their arms around each other.",
+      "text": "“Don’t forget me. I love picnics!” says Donkey. “And me. I want to come too!” says Dog. “Follow us,” say the birds.",
+      "translationKo": "“나를 잊지 마. 난 소풍이 정말 좋아!” 당나귀가 말했어요. “나도! 나도 같이 가고 싶어!” 강아지가 말했어요. “우리를 따라와.” 새들이 말했어요.",
+      "keyWords": [
+        "forget",
+        "love",
+        "donkey",
+        "follow"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p03.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "Don’t"
+        ],
+        [
+          425,
+          841,
+          "forget"
+        ],
+        [
+          855,
+          1160,
+          "me"
+        ],
+        [
+          2138,
+          2318,
+          "I"
+        ],
+        [
+          2333,
+          2694,
+          "love"
+        ],
+        [
+          2708,
+          3291,
+          "picnics"
+        ],
+        [
+          3444,
+          3707,
+          "says"
+        ],
+        [
+          3722,
+          4277,
+          "Donkey"
+        ],
+        [
+          5236,
+          5527,
+          "And"
+        ],
+        [
+          5541,
+          5957,
+          "me"
+        ],
+        [
+          6930,
+          7068,
+          "I"
+        ],
+        [
+          7083,
+          7319,
+          "want"
+        ],
+        [
+          7333,
+          7416,
+          "to"
+        ],
+        [
+          7430,
+          7680,
+          "come"
+        ],
+        [
+          7694,
+          7985,
+          "too"
+        ],
+        [
+          8152,
+          8443,
+          "says"
+        ],
+        [
+          8458,
+          8916,
+          "Dog"
+        ],
+        [
+          9875,
+          10375,
+          "Follow"
+        ],
+        [
+          10388,
+          10624,
+          "us"
+        ],
+        [
+          10805,
+          11013,
+          "say"
+        ],
+        [
+          11027,
+          11138,
+          "the"
+        ],
+        [
+          11152,
+          11749,
+          "birds"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/43-a-beautiful-day/p04.webp",
+      "imageAlt": "Nicholas and the dog get ready to race.",
+      "text": "“I’ll race you to that tree,” Nicholas says.",
+      "translationKo": "“저 나무까지 누가 빨리 가나 시합하자.” 니콜라스가 말했어요.",
+      "keyWords": [
+        "race",
+        "tree"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p04.mp3",
+      "timings": [
+        [
+          105,
+          341,
+          "I’ll"
+        ],
+        [
+          355,
+          646,
+          "race"
+        ],
+        [
+          661,
+          758,
+          "you"
+        ],
+        [
+          772,
+          855,
+          "to"
+        ],
+        [
+          869,
+          1119,
+          "that"
+        ],
+        [
+          1133,
+          1563,
+          "tree"
+        ],
+        [
+          1744,
+          2174,
+          "Nicholas"
+        ],
+        [
+          2188,
+          2688,
+          "says"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/43-a-beautiful-day/p05.webp",
+      "imageAlt": "At the tree, Nicholas bends over panting.",
+      "text": "“I won, I won,” says Donkey. “Not fair,” says Nicholas. “You’ve got four legs.”",
+      "translationKo": "“내가 이겼어, 내가 이겼어!” 당나귀가 말했어요. “반칙이야!” 니콜라스가 말했어요. “넌 다리가 네 개잖아.”",
+      "keyWords": [
+        "won",
+        "fair",
+        "four",
+        "legs"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p05.mp3",
+      "timings": [
+        [
+          105,
+          285,
+          "I"
+        ],
+        [
+          300,
+          716,
+          "won"
+        ],
+        [
+          897,
+          1008,
+          "I"
+        ],
+        [
+          1022,
+          1438,
+          "won"
+        ],
+        [
+          1591,
+          1896,
+          "says"
+        ],
+        [
+          1911,
+          2508,
+          "Donkey"
+        ],
+        [
+          3486,
+          3888,
+          "Not"
+        ],
+        [
+          3902,
+          4346,
+          "fair"
+        ],
+        [
+          4500,
+          4763,
+          "says"
+        ],
+        [
+          4777,
+          5513,
+          "Nicholas"
+        ],
+        [
+          6472,
+          6708,
+          "You’ve"
+        ],
+        [
+          6722,
+          7027,
+          "got"
+        ],
+        [
+          7041,
+          7346,
+          "four"
+        ],
+        [
+          7361,
+          7958,
+          "legs"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/43-a-beautiful-day/p06.webp",
+      "imageAlt": "Nicholas does a handstand. Jacob does a handstand on one hand.",
+      "text": "“Look what I can do,” says Nicholas. “I bet you can’t do this,” says Jacob.",
+      "translationKo": "“내가 뭘 할 수 있는지 봐.” 니콜라스가 말했어요. “넌 이건 못 할걸.” 제이콥이 말했어요.",
+      "keyWords": [
+        "look",
+        "bet"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p06.mp3",
+      "timings": [
+        [
+          105,
+          410,
+          "Look"
+        ],
+        [
+          425,
+          563,
+          "what"
+        ],
+        [
+          577,
+          674,
+          "I"
+        ],
+        [
+          688,
+          882,
+          "can"
+        ],
+        [
+          897,
+          1188,
+          "do"
+        ],
+        [
+          1383,
+          1660,
+          "says"
+        ],
+        [
+          1675,
+          2341,
+          "Nicholas"
+        ],
+        [
+          3305,
+          3457,
+          "I"
+        ],
+        [
+          3472,
+          3735,
+          "bet"
+        ],
+        [
+          3750,
+          3875,
+          "you"
+        ],
+        [
+          3888,
+          4221,
+          "can’t"
+        ],
+        [
+          4236,
+          4402,
+          "do"
+        ],
+        [
+          4416,
+          4735,
+          "this"
+        ],
+        [
+          4847,
+          5124,
+          "says"
+        ],
+        [
+          5138,
+          5679,
+          "Jacob"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/43-a-beautiful-day/p07.webp",
+      "imageAlt": "Mom, Dad and baby arrive at the river bank.",
+      "text": "“Here’s our picnic spot,” says Dad.",
+      "translationKo": "“여기가 우리 소풍 자리야.” 아빠가 말했어요.",
+      "keyWords": [
+        "here",
+        "picnic",
+        "spot"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p07.mp3",
+      "timings": [
+        [
+          105,
+          452,
+          "Here’s"
+        ],
+        [
+          466,
+          604,
+          "our"
+        ],
+        [
+          619,
+          1035,
+          "picnic"
+        ],
+        [
+          1050,
+          1466,
+          "spot"
+        ],
+        [
+          1675,
+          1952,
+          "says"
+        ],
+        [
+          1966,
+          2438,
+          "Dad"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/43-a-beautiful-day/p08.webp",
+      "imageAlt": "Nicholas, Jacob, Donkey and Dog leap into the river.",
+      "text": "“Race you to the water!” says Jacob.",
+      "translationKo": "“물가까지 시합하자!” 제이콥이 말했어요.",
+      "keyWords": [
+        "race",
+        "water"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p08.mp3",
+      "timings": [
+        [
+          105,
+          521,
+          "Race"
+        ],
+        [
+          536,
+          647,
+          "you"
+        ],
+        [
+          661,
+          744,
+          "to"
+        ],
+        [
+          758,
+          883,
+          "the"
+        ],
+        [
+          897,
+          1355,
+          "water"
+        ],
+        [
+          1536,
+          1813,
+          "says"
+        ],
+        [
+          1827,
+          2368,
+          "Jacob"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/43-a-beautiful-day/p09.webp",
+      "imageAlt": "The family sits on a red and white checked picnic blanket and eat their snacks.",
+      "text": "“Come and eat, boys and girls,” says Mom.",
+      "translationKo": "“얘들아, 와서 밥 먹으렴.” 엄마가 말했어요.",
+      "keyWords": [
+        "come",
+        "eat",
+        "boys",
+        "girls"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p09.mp3",
+      "timings": [
+        [
+          105,
+          382,
+          "Come"
+        ],
+        [
+          397,
+          522,
+          "and"
+        ],
+        [
+          536,
+          730,
+          "eat"
+        ],
+        [
+          911,
+          1230,
+          "boys"
+        ],
+        [
+          1244,
+          1327,
+          "and"
+        ],
+        [
+          1341,
+          1799,
+          "girls"
+        ],
+        [
+          1994,
+          2271,
+          "says"
+        ],
+        [
+          2286,
+          2786,
+          "Mom"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/43-a-beautiful-day/p10.webp",
+      "imageAlt": "Outside Jacob's house, Nicholas waves goodbye to his friend.",
+      "text": "“Time to go home,” says Mom. “Say goodbye to Jacob.”",
+      "translationKo": "“집에 갈 시간이야.” 엄마가 말했어요. “제이콥에게 잘 가라고 인사하렴.”",
+      "keyWords": [
+        "time",
+        "home",
+        "goodbye"
+      ],
+      "audio": "./audio/books/43-a-beautiful-day/p10.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "Time"
+        ],
+        [
+          438,
+          521,
+          "to"
+        ],
+        [
+          536,
+          702,
+          "go"
+        ],
+        [
+          716,
+          1160,
+          "home"
+        ],
+        [
+          1327,
+          1577,
+          "says"
+        ],
+        [
+          1591,
+          2063,
+          "Mom"
+        ],
+        [
+          3027,
+          3402,
+          "Say"
+        ],
+        [
+          3416,
+          3832,
+          "goodbye"
+        ],
+        [
+          3847,
+          3985,
+          "to"
+        ],
+        [
+          4000,
+          4625,
+          "Jacob"
+        ]
+      ]
+    }
+  ]
+}

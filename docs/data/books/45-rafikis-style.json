@@ -1,0 +1,914 @@
+{
+  "id": "45-rafikis-style",
+  "number": 11,
+  "titleEn": "Rafiki's Style",
+  "titleKo": "라피키만의 멋진 스타일",
+  "author": "Louis Greenberg",
+  "illustrator": "Audrey Anderson & Wesley Thompson",
+  "level": 2,
+  "levelLabel": "2단계 · 초급",
+  "category": "현대 동물 그림책",
+  "year": 2015,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "유행을 따라 하지 않는다고 친구들에게 놀림받던 라피키! 하지만 가족들의 따뜻한 응원 덕분에 나다운 스타일이 가장 멋지다는 걸 알게 돼요.",
+  "talkPromptKo": "친구들이 라피키를 왜 놀렸고, 마지막엔 왜 칭찬했나요? 유행을 따라가는 것보다 더 멋진 나만의 매력은 무엇일까요?",
+  "accentColor": "#C95D7A",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Louis Greenberg, Audrey Anderson, Wesley Thompson",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/45-rafikis-style/p01.webp",
+      "imageAlt": "Rafiki watches soccer on TV with his aunt and uncle. The soccer player wears a red and yellow soccer shirt. His hair is stripey like a zebra.",
+      "text": "On Sunday, Jimmy Zogba scored the winning goal.",
+      "translationKo": "일요일에 지미 조그바가 결승 골을 넣었어요.",
+      "keyWords": [
+        "sunday",
+        "scored",
+        "winning",
+        "goal"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p01.mp3",
+      "timings": [
+        [
+          105,
+          368,
+          "On"
+        ],
+        [
+          383,
+          910,
+          "Sunday"
+        ],
+        [
+          1161,
+          1480,
+          "Jimmy"
+        ],
+        [
+          1494,
+          1952,
+          "Zogba"
+        ],
+        [
+          1966,
+          2354,
+          "scored"
+        ],
+        [
+          2369,
+          2466,
+          "the"
+        ],
+        [
+          2480,
+          2771,
+          "winning"
+        ],
+        [
+          2786,
+          3230,
+          "goal"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/45-rafikis-style/p02.webp",
+      "imageAlt": "Rafiki wears his usual white shirt. The Cool Cat Crew wear red and yellow soccer shirts and zebra hairstyles.",
+      "text": "On Monday, the Cool Cat Crew strutted by.",
+      "translationKo": "월요일에 ‘쿨 캣 크루’ 친구들이 폼을 잡으며 지나갔어요.",
+      "keyWords": [
+        "monday",
+        "cool",
+        "crew",
+        "strutted"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p02.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "On"
+        ],
+        [
+          341,
+          854,
+          "Monday"
+        ],
+        [
+          1008,
+          1119,
+          "the"
+        ],
+        [
+          1133,
+          1438,
+          "Cool"
+        ],
+        [
+          1452,
+          1743,
+          "Cat"
+        ],
+        [
+          1758,
+          2063,
+          "Crew"
+        ],
+        [
+          2077,
+          2479,
+          "strutted"
+        ],
+        [
+          2494,
+          2938,
+          "by"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/45-rafikis-style/p03.webp",
+      "imageAlt": "One of the Cool Cat Crew points to his zebra hair. Rafiki looks glum.",
+      "text": "“Hey, Rafiki, where’s your zebra hair? Your hair’s so plain, like you don’t care.”",
+      "translationKo": "“야 라피키, 네 얼룩말 머리는 어디 갔어? 네 머리는 너무 밋밋해, 신경도 안 쓰나 봐.”",
+      "keyWords": [
+        "zebra",
+        "hair",
+        "plain",
+        "care"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p03.mp3",
+      "timings": [
+        [
+          105,
+          452,
+          "Hey"
+        ],
+        [
+          772,
+          1327,
+          "Rafiki"
+        ],
+        [
+          1508,
+          1785,
+          "where’s"
+        ],
+        [
+          1800,
+          1925,
+          "your"
+        ],
+        [
+          1938,
+          2299,
+          "zebra"
+        ],
+        [
+          2313,
+          2757,
+          "hair"
+        ],
+        [
+          3722,
+          3944,
+          "Your"
+        ],
+        [
+          3958,
+          4277,
+          "hair’s"
+        ],
+        [
+          4291,
+          4485,
+          "so"
+        ],
+        [
+          4500,
+          4930,
+          "plain"
+        ],
+        [
+          5194,
+          5402,
+          "like"
+        ],
+        [
+          5416,
+          5513,
+          "you"
+        ],
+        [
+          5527,
+          5790,
+          "don’t"
+        ],
+        [
+          5805,
+          6263,
+          "care"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/45-rafikis-style/p04.webp",
+      "imageAlt": "Another member of the Cool Cat Crew shows Rafiki the fake tatoo of a soccer ball on his arm.",
+      "text": "“Hey, Rafiki, where’s your fake tattoo? Your skin’s so boring. You are too.”",
+      "translationKo": "“야 라피키, 네 가짜 문신은 어디 있어? 네 피부는 너무 지루해. 너도 그렇고.”",
+      "keyWords": [
+        "fake",
+        "tattoo",
+        "skin",
+        "boring"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p04.mp3",
+      "timings": [
+        [
+          105,
+          466,
+          "Hey"
+        ],
+        [
+          758,
+          1285,
+          "Rafiki"
+        ],
+        [
+          1452,
+          1688,
+          "where’s"
+        ],
+        [
+          1702,
+          1840,
+          "your"
+        ],
+        [
+          1855,
+          2132,
+          "fake"
+        ],
+        [
+          2147,
+          2758,
+          "tattoo"
+        ],
+        [
+          3722,
+          3958,
+          "Your"
+        ],
+        [
+          3972,
+          4416,
+          "skin’s"
+        ],
+        [
+          4430,
+          4638,
+          "so"
+        ],
+        [
+          4652,
+          5221,
+          "boring"
+        ],
+        [
+          6180,
+          6416,
+          "You"
+        ],
+        [
+          6430,
+          6624,
+          "are"
+        ],
+        [
+          6638,
+          7165,
+          "too"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/45-rafikis-style/p05.webp",
+      "imageAlt": "The third member of the gang points to his gold teeth. Rafiki touches his own teeth.",
+      "text": "“Hey, Rafiki, where’s your bling? Your teeth are wonky, that’s the thing.”",
+      "translationKo": "“야 라피키, 번쩍이는 장신구는 어디 있어? 네 이빨은 삐뚤삐뚤하네.”",
+      "keyWords": [
+        "bling",
+        "teeth",
+        "wonky"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p05.mp3",
+      "timings": [
+        [
+          105,
+          466,
+          "Hey"
+        ],
+        [
+          716,
+          1271,
+          "Rafiki"
+        ],
+        [
+          1466,
+          1729,
+          "where’s"
+        ],
+        [
+          1744,
+          1882,
+          "your"
+        ],
+        [
+          1897,
+          2341,
+          "bling"
+        ],
+        [
+          3305,
+          3555,
+          "Your"
+        ],
+        [
+          3569,
+          3888,
+          "teeth"
+        ],
+        [
+          3902,
+          4013,
+          "are"
+        ],
+        [
+          4027,
+          4471,
+          "wonky"
+        ],
+        [
+          4666,
+          4929,
+          "that’s"
+        ],
+        [
+          4944,
+          5055,
+          "the"
+        ],
+        [
+          5069,
+          5513,
+          "thing"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/45-rafikis-style/p06.webp",
+      "imageAlt": "Rafiki walks on the pavement, head hung low.",
+      "text": "That day, Rafiki walked home slowly.",
+      "translationKo": "그날, 라피키는 터벅터벅 천천히 집으로 걸어갔어요.",
+      "keyWords": [
+        "walked",
+        "home",
+        "slowly"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p06.mp3",
+      "timings": [
+        [
+          105,
+          438,
+          "That"
+        ],
+        [
+          452,
+          715,
+          "day"
+        ],
+        [
+          994,
+          1535,
+          "Rafiki"
+        ],
+        [
+          1550,
+          1855,
+          "walked"
+        ],
+        [
+          1869,
+          2119,
+          "home"
+        ],
+        [
+          2133,
+          2730,
+          "slowly"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/45-rafikis-style/p07.webp",
+      "imageAlt": "Rafiki's aunt prepares to cut his hair.",
+      "text": "“Auntie, can I have zebra hair?” “I can’t cut you zebra hair. Actually, I wouldn’t dare.”",
+      "translationKo": "“이모, 나도 얼룩말 머리 해 주세요.” “난 얼룩말 머리는 못 깎아. 솔직히 엄두가 안 나는구나.”",
+      "keyWords": [
+        "auntie",
+        "zebra",
+        "hair",
+        "dare"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p07.mp3",
+      "timings": [
+        [
+          105,
+          660,
+          "Auntie"
+        ],
+        [
+          800,
+          966,
+          "can"
+        ],
+        [
+          980,
+          1091,
+          "I"
+        ],
+        [
+          1105,
+          1327,
+          "have"
+        ],
+        [
+          1341,
+          1716,
+          "zebra"
+        ],
+        [
+          1730,
+          2160,
+          "hair"
+        ],
+        [
+          3125,
+          3305,
+          "I"
+        ],
+        [
+          3319,
+          3680,
+          "can’t"
+        ],
+        [
+          3694,
+          3944,
+          "cut"
+        ],
+        [
+          3958,
+          4096,
+          "you"
+        ],
+        [
+          4111,
+          4499,
+          "zebra"
+        ],
+        [
+          4513,
+          4999,
+          "hair"
+        ],
+        [
+          5972,
+          6638,
+          "Actually"
+        ],
+        [
+          6763,
+          6901,
+          "I"
+        ],
+        [
+          6916,
+          7304,
+          "wouldn’t"
+        ],
+        [
+          7319,
+          7791,
+          "dare"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/45-rafikis-style/p08.webp",
+      "imageAlt": "Rafiki's sister sits and draws. Rafiki asks her to draw him a tattoo.",
+      "text": "“My skin’s so boring, Sisi. Can you make a fake tattoo?” “You don’t need one to look like you.”",
+      "translationKo": "“누나, 내 피부는 너무 지루해. 가짜 문신 그려 줄래?” “네가 너답게 보이는 데 그런 건 필요 없어.”",
+      "keyWords": [
+        "skin",
+        "boring",
+        "need",
+        "look"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p08.mp3",
+      "timings": [
+        [
+          105,
+          368,
+          "My"
+        ],
+        [
+          383,
+          841,
+          "skin’s"
+        ],
+        [
+          855,
+          1049,
+          "so"
+        ],
+        [
+          1063,
+          1535,
+          "boring"
+        ],
+        [
+          1744,
+          2355,
+          "Sisi"
+        ],
+        [
+          3333,
+          3555,
+          "Can"
+        ],
+        [
+          3569,
+          3694,
+          "you"
+        ],
+        [
+          3708,
+          3930,
+          "make"
+        ],
+        [
+          3944,
+          4027,
+          "a"
+        ],
+        [
+          4041,
+          4332,
+          "fake"
+        ],
+        [
+          4347,
+          4972,
+          "tattoo"
+        ],
+        [
+          5930,
+          6110,
+          "You"
+        ],
+        [
+          6125,
+          6347,
+          "don’t"
+        ],
+        [
+          6361,
+          6583,
+          "need"
+        ],
+        [
+          6597,
+          6819,
+          "one"
+        ],
+        [
+          6833,
+          6930,
+          "to"
+        ],
+        [
+          6944,
+          7166,
+          "look"
+        ],
+        [
+          7180,
+          7402,
+          "like"
+        ],
+        [
+          7416,
+          7749,
+          "you"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/45-rafikis-style/p09.webp",
+      "imageAlt": "Rafiki talks to his uncle while his uncle fixes a car.",
+      "text": "“Mkhulu, I wish I had some bling.” “Bling, my child, don’t mean a thing.”",
+      "translationKo": "“할아버지, 저도 번쩍이는 장신구가 있었으면 좋겠어요.” “얘야, 그런 반짝임은 아무것도 아니란다.”",
+      "keyWords": [
+        "wish",
+        "bling",
+        "child",
+        "mean"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p09.mp3",
+      "timings": [
+        [
+          105,
+          618,
+          "Mkhulu"
+        ],
+        [
+          841,
+          966,
+          "I"
+        ],
+        [
+          980,
+          1271,
+          "wish"
+        ],
+        [
+          1286,
+          1369,
+          "I"
+        ],
+        [
+          1383,
+          1660,
+          "had"
+        ],
+        [
+          1675,
+          1855,
+          "some"
+        ],
+        [
+          1869,
+          2313,
+          "bling"
+        ],
+        [
+          3291,
+          3763,
+          "Bling"
+        ],
+        [
+          3972,
+          4124,
+          "my"
+        ],
+        [
+          4138,
+          4651,
+          "child"
+        ],
+        [
+          4833,
+          5083,
+          "don’t"
+        ],
+        [
+          5097,
+          5305,
+          "mean"
+        ],
+        [
+          5319,
+          5374,
+          "a"
+        ],
+        [
+          5388,
+          5874,
+          "thing"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/45-rafikis-style/p10.webp",
+      "imageAlt": "Rafiki watches soccer on TV with his aunt and uncle. The soccer player wears a white shirt and his hair is shaved like Rafiki's.",
+      "text": "The next weekend, Santi Ramires scored the winning goal.",
+      "translationKo": "다음 주말, 산티 라미레스가 결승 골을 넣었어요.",
+      "keyWords": [
+        "next",
+        "weekend",
+        "scored",
+        "goal"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p10.mp3",
+      "timings": [
+        [
+          105,
+          299,
+          "The"
+        ],
+        [
+          313,
+          688,
+          "next"
+        ],
+        [
+          702,
+          1202,
+          "weekend"
+        ],
+        [
+          1452,
+          1840,
+          "Santi"
+        ],
+        [
+          1855,
+          2410,
+          "Ramires"
+        ],
+        [
+          2425,
+          2827,
+          "scored"
+        ],
+        [
+          2841,
+          2952,
+          "the"
+        ],
+        [
+          2966,
+          3257,
+          "winning"
+        ],
+        [
+          3272,
+          3730,
+          "goal"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/45-rafikis-style/p11.webp",
+      "imageAlt": "Rafiki wears his usual white shirt. The Cool Cat Crew wear white soccer shirts. Their hair is now shaved.",
+      "text": "On Monday, the Cool Cat Crew strutted by. “Hey, Rafiki! Looking fine!”",
+      "translationKo": "월요일에 ‘쿨 캣 크루’가 다시 폼을 잡으며 지나갔어요. “야 라피키! 정말 멋져 보인다!”",
+      "keyWords": [
+        "monday",
+        "cool",
+        "crew",
+        "fine"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p11.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "On"
+        ],
+        [
+          341,
+          854,
+          "Monday"
+        ],
+        [
+          1008,
+          1119,
+          "the"
+        ],
+        [
+          1133,
+          1438,
+          "Cool"
+        ],
+        [
+          1452,
+          1743,
+          "Cat"
+        ],
+        [
+          1758,
+          2063,
+          "Crew"
+        ],
+        [
+          2077,
+          2479,
+          "strutted"
+        ],
+        [
+          2494,
+          2938,
+          "by"
+        ],
+        [
+          3916,
+          4291,
+          "Hey"
+        ],
+        [
+          4569,
+          5263,
+          "Rafiki"
+        ],
+        [
+          6222,
+          6666,
+          "Looking"
+        ],
+        [
+          6680,
+          7235,
+          "fine"
+        ]
+      ]
+    },
+    {
+      "page": 12,
+      "image": "./assets/books/45-rafikis-style/p12.webp",
+      "imageAlt": "Rafiki stands with his aunt and uncle and sister. He shrugs.",
+      "text": "Rafiki shrugged. “I look like me; this style is mine.”",
+      "translationKo": "라피키는 어깨를 으쓱했어요. “난 그냥 나처럼 보여. 이게 바로 내 스타일이야.”",
+      "keyWords": [
+        "shrugged",
+        "style",
+        "mine"
+      ],
+      "audio": "./audio/books/45-rafikis-style/p12.mp3",
+      "timings": [
+        [
+          105,
+          716,
+          "Rafiki"
+        ],
+        [
+          730,
+          1382,
+          "shrugged"
+        ],
+        [
+          2347,
+          2485,
+          "I"
+        ],
+        [
+          2500,
+          2750,
+          "look"
+        ],
+        [
+          2763,
+          3013,
+          "like"
+        ],
+        [
+          3027,
+          3360,
+          "me"
+        ],
+        [
+          3583,
+          3777,
+          "this"
+        ],
+        [
+          3791,
+          4179,
+          "style"
+        ],
+        [
+          4194,
+          4319,
+          "is"
+        ],
+        [
+          4333,
+          4833,
+          "mine"
+        ]
+      ]
+    }
+  ]
+}

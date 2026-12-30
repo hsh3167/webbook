@@ -1,0 +1,607 @@
+{
+  "id": "42-how-about-you",
+  "number": 2,
+  "titleEn": "How About You?",
+  "titleKo": "너는 어때?",
+  "author": "Renate van Rensburg",
+  "illustrator": "Margot Bertelsmann & Ronèll Botes",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 마음 그림책",
+  "year": 2015,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "서로 전혀 다르게 생긴 두 아이와 귀여운 괴물 친구가 물웅덩이에서 함께 웃고 놀며 친해지는 신나는 리듬 그림책이에요.",
+  "talkPromptKo": "아이들과 괴물은 어떤 점이 달랐고 어떤 점이 같았나요? 나랑 다른 친구와 친해지는 좋은 방법을 말해 봐요!",
+  "accentColor": "#4A9B8E",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Renate van Rensburg, Margot Bertelsmann, Ronèll Botes",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/42-how-about-you/p01.webp",
+      "imageAlt": "A girl wearing dungarees and a cap and a boy wearing a tutu and playing a guitar stand in a puddle.",
+      "text": "Who are you?",
+      "translationKo": "넌 누구니?",
+      "keyWords": [
+        "who"
+      ],
+      "audio": "./audio/books/42-how-about-you/p01.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "Who"
+        ],
+        [
+          341,
+          521,
+          "are"
+        ],
+        [
+          536,
+          924,
+          "you"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/42-how-about-you/p02.webp",
+      "imageAlt": "A monster dripping goo looks in their direction.",
+      "text": "Is that goo? Eeuw! I want some too.",
+      "translationKo": "저거 끈적끈적한 진흙이야? 으엑! 나도 좀 갖고 싶어.",
+      "keyWords": [
+        "goo",
+        "want",
+        "some"
+      ],
+      "audio": "./audio/books/42-how-about-you/p02.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "Is"
+        ],
+        [
+          341,
+          577,
+          "that"
+        ],
+        [
+          591,
+          1021,
+          "goo"
+        ],
+        [
+          1986,
+          2555,
+          "Eeuw"
+        ],
+        [
+          3513,
+          3679,
+          "I"
+        ],
+        [
+          3694,
+          3957,
+          "want"
+        ],
+        [
+          3972,
+          4208,
+          "some"
+        ],
+        [
+          4222,
+          4722,
+          "too"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/42-how-about-you/p03.webp",
+      "imageAlt": "A block with the number 2 stands in the puddle. The number 632 is written in goo.",
+      "text": "We are two. How old are you? Six hundred and thirty two?",
+      "translationKo": "우린 두 살이야. 넌 몇 살이니? 육백서른두 살?",
+      "keyWords": [
+        "two",
+        "old",
+        "hundred",
+        "thirty"
+      ],
+      "audio": "./audio/books/42-how-about-you/p03.mp3",
+      "timings": [
+        [
+          105,
+          355,
+          "We"
+        ],
+        [
+          369,
+          521,
+          "are"
+        ],
+        [
+          536,
+          1049,
+          "two"
+        ],
+        [
+          2013,
+          2304,
+          "How"
+        ],
+        [
+          2319,
+          2527,
+          "old"
+        ],
+        [
+          2541,
+          2652,
+          "are"
+        ],
+        [
+          2666,
+          3013,
+          "you"
+        ],
+        [
+          3986,
+          4361,
+          "Six"
+        ],
+        [
+          4375,
+          4708,
+          "hundred"
+        ],
+        [
+          4722,
+          4833,
+          "and"
+        ],
+        [
+          4847,
+          5180,
+          "thirty"
+        ],
+        [
+          5194,
+          5624,
+          "two"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/42-how-about-you/p04.webp",
+      "imageAlt": "The girl wears blue. The boy wears red shoes.",
+      "text": "I like blue. Do you too? I choose two shoes. Which do you choose?",
+      "translationKo": "난 파란색이 좋아. 너도 그래? 난 신발 두 짝을 골랐어. 넌 어떤 걸 고를래?",
+      "keyWords": [
+        "like",
+        "blue",
+        "choose",
+        "shoes"
+      ],
+      "audio": "./audio/books/42-how-about-you/p04.mp3",
+      "timings": [
+        [
+          105,
+          257,
+          "I"
+        ],
+        [
+          272,
+          633,
+          "like"
+        ],
+        [
+          647,
+          1119,
+          "blue"
+        ],
+        [
+          2097,
+          2263,
+          "Do"
+        ],
+        [
+          2277,
+          2429,
+          "you"
+        ],
+        [
+          2444,
+          2888,
+          "too"
+        ],
+        [
+          3861,
+          4083,
+          "I"
+        ],
+        [
+          4097,
+          4458,
+          "choose"
+        ],
+        [
+          4472,
+          4694,
+          "two"
+        ],
+        [
+          4708,
+          5333,
+          "shoes"
+        ],
+        [
+          6291,
+          6638,
+          "Which"
+        ],
+        [
+          6652,
+          6735,
+          "do"
+        ],
+        [
+          6750,
+          6875,
+          "you"
+        ],
+        [
+          6888,
+          7540,
+          "choose"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/42-how-about-you/p05.webp",
+      "imageAlt": "The monster has horseshoes for eyes.",
+      "text": "Horseshoes!?",
+      "translationKo": "말발굽이라고?!",
+      "keyWords": [
+        "horseshoes"
+      ],
+      "audio": "./audio/books/42-how-about-you/p05.mp3",
+      "timings": [
+        [
+          105,
+          1035,
+          "Horseshoes"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/42-how-about-you/p06.webp",
+      "imageAlt": "A ball, a toy car and some marbles lie in a puddle.",
+      "text": "I make toys with boys.",
+      "translationKo": "난 남자아이들과 장난감을 만들어.",
+      "keyWords": [
+        "make",
+        "toys",
+        "boys"
+      ],
+      "audio": "./audio/books/42-how-about-you/p06.mp3",
+      "timings": [
+        [
+          105,
+          271,
+          "I"
+        ],
+        [
+          286,
+          591,
+          "make"
+        ],
+        [
+          605,
+          966,
+          "toys"
+        ],
+        [
+          980,
+          1160,
+          "with"
+        ],
+        [
+          1175,
+          1786,
+          "boys"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/42-how-about-you/p07.webp",
+      "imageAlt": "The boy and the monster shout.",
+      "text": "We make lots of noise. Whaaa! eurgghhh...aargh!",
+      "translationKo": "우린 시끄러운 소리를 잔뜩 내. 우아아! 으르렁... 아악!",
+      "keyWords": [
+        "make",
+        "lots",
+        "noise"
+      ],
+      "audio": "./audio/books/42-how-about-you/p07.mp3",
+      "timings": [
+        [
+          105,
+          299,
+          "We"
+        ],
+        [
+          313,
+          563,
+          "make"
+        ],
+        [
+          577,
+          910,
+          "lots"
+        ],
+        [
+          925,
+          1008,
+          "of"
+        ],
+        [
+          1022,
+          1619,
+          "noise"
+        ],
+        [
+          2583,
+          3110,
+          "Whaaa"
+        ],
+        [
+          4055,
+          4541,
+          "eurgghhh"
+        ],
+        [
+          4750,
+          5236,
+          "aargh"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/42-how-about-you/p08.webp",
+      "imageAlt": "The girl sleeps on a woman's back.",
+      "text": "I take a nap on Gogo’s back.",
+      "translationKo": "난 할머니(고고) 등에 업혀 낮잠을 자.",
+      "keyWords": [
+        "nap",
+        "back"
+      ],
+      "audio": "./audio/books/42-how-about-you/p08.mp3",
+      "timings": [
+        [
+          105,
+          257,
+          "I"
+        ],
+        [
+          272,
+          549,
+          "take"
+        ],
+        [
+          563,
+          618,
+          "a"
+        ],
+        [
+          633,
+          966,
+          "nap"
+        ],
+        [
+          980,
+          1160,
+          "on"
+        ],
+        [
+          1175,
+          1633,
+          "Gogo’s"
+        ],
+        [
+          1647,
+          2147,
+          "back"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/42-how-about-you/p09.webp",
+      "imageAlt": "The boy sits in the puddle, wide awake.",
+      "text": "I don’t nap!",
+      "translationKo": "난 낮잠 안 자!",
+      "keyWords": [
+        "nap"
+      ],
+      "audio": "./audio/books/42-how-about-you/p09.mp3",
+      "timings": [
+        [
+          105,
+          257,
+          "I"
+        ],
+        [
+          272,
+          522,
+          "don’t"
+        ],
+        [
+          536,
+          1049,
+          "nap"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/42-how-about-you/p10.webp",
+      "imageAlt": "The moon and the sun shine.",
+      "text": "I stay upright all through the night.",
+      "translationKo": "난 밤새도록 똑바로 깨어 있어.",
+      "keyWords": [
+        "stay",
+        "upright",
+        "through",
+        "night"
+      ],
+      "audio": "./audio/books/42-how-about-you/p10.mp3",
+      "timings": [
+        [
+          105,
+          271,
+          "I"
+        ],
+        [
+          286,
+          633,
+          "stay"
+        ],
+        [
+          647,
+          1133,
+          "upright"
+        ],
+        [
+          1147,
+          1355,
+          "all"
+        ],
+        [
+          1369,
+          1563,
+          "through"
+        ],
+        [
+          1577,
+          1674,
+          "the"
+        ],
+        [
+          1688,
+          2188,
+          "night"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/42-how-about-you/p11.webp",
+      "imageAlt": "Someone kicks a ball into the monster's goo.",
+      "text": "The ball goes THWOCK! Buddy, you ROCK!",
+      "translationKo": "공이 퍽! 하고 튀어 올라. 친구야, 넌 최고야!",
+      "keyWords": [
+        "ball",
+        "thwock",
+        "buddy",
+        "rock"
+      ],
+      "audio": "./audio/books/42-how-about-you/p11.mp3",
+      "timings": [
+        [
+          105,
+          299,
+          "The"
+        ],
+        [
+          313,
+          576,
+          "ball"
+        ],
+        [
+          591,
+          868,
+          "goes"
+        ],
+        [
+          883,
+          1466,
+          "THWOCK"
+        ],
+        [
+          2430,
+          2846,
+          "Buddy"
+        ],
+        [
+          3055,
+          3221,
+          "you"
+        ],
+        [
+          3236,
+          3763,
+          "ROCK"
+        ]
+      ]
+    },
+    {
+      "page": 12,
+      "image": "./assets/books/42-how-about-you/p12.webp",
+      "imageAlt": "The monster and the children hold hands.",
+      "text": "That’s what we do. How about you?",
+      "translationKo": "우리는 그렇게 놀아. 너는 어때?",
+      "keyWords": [
+        "what",
+        "how",
+        "about"
+      ],
+      "audio": "./audio/books/42-how-about-you/p12.mp3",
+      "timings": [
+        [
+          105,
+          466,
+          "That’s"
+        ],
+        [
+          480,
+          632,
+          "what"
+        ],
+        [
+          647,
+          799,
+          "we"
+        ],
+        [
+          813,
+          1285,
+          "do"
+        ],
+        [
+          2263,
+          2526,
+          "How"
+        ],
+        [
+          2541,
+          2818,
+          "about"
+        ],
+        [
+          2833,
+          3221,
+          "you"
+        ]
+      ]
+    }
+  ]
+}

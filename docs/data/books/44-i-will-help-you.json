@@ -1,0 +1,816 @@
+{
+  "id": "44-i-will-help-you",
+  "number": 4,
+  "titleEn": "I Will Help You",
+  "titleKo": "내가 도와줄게",
+  "author": "Fathima Kathrada",
+  "illustrator": "Olivia Villet & Andrea Abbott",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 동물 그림책",
+  "year": 2015,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "다친 엄마 왜가리를 도와준 룽길레! 다음 날 룽길레가 빵 값을 잃어버려 울고 있을 때, 엄마 왜가리가 은혜를 갚는 따뜻한 이야기예요.",
+  "talkPromptKo": "룽길레와 엄마 왜가리는 서로를 어떻게 도와주었나요? 누군가를 도와주고 기분이 좋았던 경험을 들려줘요!",
+  "accentColor": "#4F84B8",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2015) — Fathima Kathrada, Olivia Villet, Andrea Abbott",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/44-i-will-help-you/p01.webp",
+      "imageAlt": "Mama Heron is tangled in barbed wire in the river. Her chicks are far away in their nest.",
+      "text": "“Ouch!” Mama Heron hurts her wing and leg on barbed wire.",
+      "translationKo": "“아얏!” 엄마 왜가리가 가시철사에 날개와 다리를 다쳤어요.",
+      "keyWords": [
+        "ouch",
+        "heron",
+        "hurts",
+        "wing",
+        "wire"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p01.mp3",
+      "timings": [
+        [
+          105,
+          799,
+          "Ouch"
+        ],
+        [
+          1750,
+          2180,
+          "Mama"
+        ],
+        [
+          2194,
+          2596,
+          "Heron"
+        ],
+        [
+          2611,
+          2944,
+          "hurts"
+        ],
+        [
+          2958,
+          3110,
+          "her"
+        ],
+        [
+          3125,
+          3444,
+          "wing"
+        ],
+        [
+          3458,
+          3596,
+          "and"
+        ],
+        [
+          3611,
+          3944,
+          "leg"
+        ],
+        [
+          3958,
+          4110,
+          "on"
+        ],
+        [
+          4125,
+          4541,
+          "barbed"
+        ],
+        [
+          4555,
+          5055,
+          "wire"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/44-i-will-help-you/p02.webp",
+      "imageAlt": "A taxi drives past the river. It doesn't stop. Mama Heron calls out to a bus, which also doesn't stop. A boy cycles past but doesn't stop either.",
+      "text": "“I am hurt. I can’t get home to my children.” “Please help me.”",
+      "translationKo": "“다쳤어요. 아이들이 있는 집에 갈 수가 없어요. 제발 도와주세요.”",
+      "keyWords": [
+        "hurt",
+        "home",
+        "children",
+        "please",
+        "help"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p02.mp3",
+      "timings": [
+        [
+          105,
+          327,
+          "I"
+        ],
+        [
+          341,
+          466,
+          "am"
+        ],
+        [
+          480,
+          993,
+          "hurt"
+        ],
+        [
+          1958,
+          2124,
+          "I"
+        ],
+        [
+          2138,
+          2471,
+          "can’t"
+        ],
+        [
+          2486,
+          2638,
+          "get"
+        ],
+        [
+          2652,
+          2929,
+          "home"
+        ],
+        [
+          2944,
+          3041,
+          "to"
+        ],
+        [
+          3055,
+          3221,
+          "my"
+        ],
+        [
+          3236,
+          3861,
+          "children"
+        ],
+        [
+          4833,
+          5194,
+          "Please"
+        ],
+        [
+          5208,
+          5458,
+          "help"
+        ],
+        [
+          5472,
+          5791,
+          "me"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/44-i-will-help-you/p03.webp",
+      "imageAlt": "Lungile walks along the river bank with his push car. He asks Mama Heron why she is crying.",
+      "text": "“Why are you crying Mama Heron?” “I can’t get home to my children.”",
+      "translationKo": "“엄마 왜가리님, 왜 울고 계세요?” “아이들이 있는 집에 갈 수가 없어서란다.”",
+      "keyWords": [
+        "why",
+        "crying",
+        "children"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p03.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "Why"
+        ],
+        [
+          438,
+          535,
+          "are"
+        ],
+        [
+          550,
+          675,
+          "you"
+        ],
+        [
+          688,
+          1104,
+          "crying"
+        ],
+        [
+          1119,
+          1424,
+          "Mama"
+        ],
+        [
+          1438,
+          1951,
+          "Heron"
+        ],
+        [
+          2916,
+          3082,
+          "I"
+        ],
+        [
+          3097,
+          3430,
+          "can’t"
+        ],
+        [
+          3444,
+          3596,
+          "get"
+        ],
+        [
+          3611,
+          3888,
+          "home"
+        ],
+        [
+          3902,
+          3999,
+          "to"
+        ],
+        [
+          4013,
+          4179,
+          "my"
+        ],
+        [
+          4194,
+          4819,
+          "children"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/44-i-will-help-you/p04.webp",
+      "imageAlt": "Lungile pushes Mama Heron  in his push car.",
+      "text": "“I will help you,” says Lungile.",
+      "translationKo": "“제가 도와드릴게요.” 룽길레가 말했어요.",
+      "keyWords": [
+        "help"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p04.mp3",
+      "timings": [
+        [
+          105,
+          257,
+          "I"
+        ],
+        [
+          272,
+          452,
+          "will"
+        ],
+        [
+          466,
+          716,
+          "help"
+        ],
+        [
+          730,
+          952,
+          "you"
+        ],
+        [
+          1188,
+          1465,
+          "says"
+        ],
+        [
+          1480,
+          2188,
+          "Lungile"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/44-i-will-help-you/p05.webp",
+      "imageAlt": "Lungile kneels beside the car and talks to Mama Heron.",
+      "text": "“Thank you, Lungile!”",
+      "translationKo": "“고마워, 룽길레야!”",
+      "keyWords": [
+        "thank"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p05.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "Thank"
+        ],
+        [
+          438,
+          660,
+          "you"
+        ],
+        [
+          869,
+          1605,
+          "Lungile"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/44-i-will-help-you/p06.webp",
+      "imageAlt": "Gogo hands Lungile some coins. Afterwards he swims in the river with his friends.",
+      "text": "The next day, Gogo sends Lungile to the shop to buy bread. On the way, he stops to play with his friends in the river.",
+      "translationKo": "다음 날, 할머니(고고)는 빵을 사 오라고 룽길레를 가게에 보냈어요. 가는 길에 룽길레는 강에서 친구들과 잠깐 놀았지요.",
+      "keyWords": [
+        "shop",
+        "buy",
+        "bread",
+        "river"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p06.mp3",
+      "timings": [
+        [
+          105,
+          271,
+          "The"
+        ],
+        [
+          286,
+          619,
+          "next"
+        ],
+        [
+          633,
+          994,
+          "day"
+        ],
+        [
+          1230,
+          1632,
+          "Gogo"
+        ],
+        [
+          1647,
+          2063,
+          "sends"
+        ],
+        [
+          2077,
+          2660,
+          "Lungile"
+        ],
+        [
+          2675,
+          2772,
+          "to"
+        ],
+        [
+          2786,
+          2883,
+          "the"
+        ],
+        [
+          2897,
+          3285,
+          "shop"
+        ],
+        [
+          3300,
+          3411,
+          "to"
+        ],
+        [
+          3425,
+          3647,
+          "buy"
+        ],
+        [
+          3661,
+          4174,
+          "bread"
+        ],
+        [
+          5138,
+          5360,
+          "On"
+        ],
+        [
+          5375,
+          5472,
+          "the"
+        ],
+        [
+          5486,
+          5833,
+          "way"
+        ],
+        [
+          6097,
+          6208,
+          "he"
+        ],
+        [
+          6222,
+          6638,
+          "stops"
+        ],
+        [
+          6652,
+          6763,
+          "to"
+        ],
+        [
+          6777,
+          7054,
+          "play"
+        ],
+        [
+          7069,
+          7207,
+          "with"
+        ],
+        [
+          7222,
+          7402,
+          "his"
+        ],
+        [
+          7416,
+          7804,
+          "friends"
+        ],
+        [
+          7819,
+          7888,
+          "in"
+        ],
+        [
+          7902,
+          7999,
+          "the"
+        ],
+        [
+          8013,
+          8471,
+          "river"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/44-i-will-help-you/p07.webp",
+      "imageAlt": "Lungile stands with his friends and turns out his pockets. They are empty. He walks away. He is very sad.",
+      "text": "Eish! The money is gone.",
+      "translationKo": "아이고! 돈이 없어졌어요.",
+      "keyWords": [
+        "money",
+        "gone"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p07.mp3",
+      "timings": [
+        [
+          105,
+          757,
+          "Eish"
+        ],
+        [
+          1708,
+          1888,
+          "The"
+        ],
+        [
+          1902,
+          2221,
+          "money"
+        ],
+        [
+          2236,
+          2388,
+          "is"
+        ],
+        [
+          2402,
+          2902,
+          "gone"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/44-i-will-help-you/p08.webp",
+      "imageAlt": "Gogo is cross! She has her hand on her hip and she shouts at Lungile.",
+      "text": "“Don’t come home until you find that money!”",
+      "translationKo": "“그 돈을 찾을 때까지 집에 오지 마라!”",
+      "keyWords": [
+        "until",
+        "find",
+        "money"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p08.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "Don’t"
+        ],
+        [
+          438,
+          646,
+          "come"
+        ],
+        [
+          661,
+          952,
+          "home"
+        ],
+        [
+          966,
+          1243,
+          "until"
+        ],
+        [
+          1258,
+          1410,
+          "you"
+        ],
+        [
+          1425,
+          1730,
+          "find"
+        ],
+        [
+          1744,
+          1924,
+          "that"
+        ],
+        [
+          1938,
+          2382,
+          "money"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/44-i-will-help-you/p09.webp",
+      "imageAlt": "Lungile sits on the river bank and cries. Mama Heron flies towards him.",
+      "text": "“Why are you crying, Lungile?”",
+      "translationKo": "“룽길레야, 왜 울고 있니?”",
+      "keyWords": [
+        "why",
+        "crying"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p09.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Why"
+        ],
+        [
+          411,
+          494,
+          "are"
+        ],
+        [
+          508,
+          633,
+          "you"
+        ],
+        [
+          647,
+          1119,
+          "crying"
+        ],
+        [
+          1369,
+          2049,
+          "Lungile"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/44-i-will-help-you/p10.webp",
+      "imageAlt": "Still crying, Lungile tells Mama Heron what has happened.",
+      "text": "“I lost the money Gogo gave me to buy bread. We have no supper now.” “I will help you.”",
+      "translationKo": "“할머니가 빵 사 오라고 주신 돈을 잃어버렸어요. 이제 저녁밥이 없어요.” “내가 도와줄게.”",
+      "keyWords": [
+        "lost",
+        "money",
+        "bread",
+        "supper",
+        "help"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p10.mp3",
+      "timings": [
+        [
+          105,
+          243,
+          "I"
+        ],
+        [
+          258,
+          646,
+          "lost"
+        ],
+        [
+          661,
+          744,
+          "the"
+        ],
+        [
+          758,
+          1049,
+          "money"
+        ],
+        [
+          1063,
+          1493,
+          "Gogo"
+        ],
+        [
+          1508,
+          1758,
+          "gave"
+        ],
+        [
+          1772,
+          1897,
+          "me"
+        ],
+        [
+          1911,
+          2008,
+          "to"
+        ],
+        [
+          2022,
+          2244,
+          "buy"
+        ],
+        [
+          2258,
+          2771,
+          "bread"
+        ],
+        [
+          3736,
+          3916,
+          "We"
+        ],
+        [
+          3930,
+          4138,
+          "have"
+        ],
+        [
+          4152,
+          4374,
+          "no"
+        ],
+        [
+          4388,
+          4763,
+          "supper"
+        ],
+        [
+          4777,
+          5179,
+          "now"
+        ],
+        [
+          6152,
+          6318,
+          "I"
+        ],
+        [
+          6333,
+          6513,
+          "will"
+        ],
+        [
+          6527,
+          6804,
+          "help"
+        ],
+        [
+          6819,
+          7138,
+          "you"
+        ]
+      ]
+    },
+    {
+      "page": 11,
+      "image": "./assets/books/44-i-will-help-you/p11.webp",
+      "imageAlt": "Mama Heron looks into the water. Lungile is excited.",
+      "text": "Mama Heron’s sharp eyes see the coins shining in the water.",
+      "translationKo": "엄마 왜가리의 날카로운 눈이 물속에서 반짝이는 동전을 발견했어요.",
+      "keyWords": [
+        "sharp",
+        "eyes",
+        "coins",
+        "shining",
+        "water"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p11.mp3",
+      "timings": [
+        [
+          105,
+          521,
+          "Mama"
+        ],
+        [
+          536,
+          966,
+          "Heron’s"
+        ],
+        [
+          980,
+          1368,
+          "sharp"
+        ],
+        [
+          1383,
+          1702,
+          "eyes"
+        ],
+        [
+          1716,
+          1896,
+          "see"
+        ],
+        [
+          1911,
+          2022,
+          "the"
+        ],
+        [
+          2036,
+          2480,
+          "coins"
+        ],
+        [
+          2494,
+          2952,
+          "shining"
+        ],
+        [
+          2966,
+          3035,
+          "in"
+        ],
+        [
+          3050,
+          3133,
+          "the"
+        ],
+        [
+          3147,
+          3660,
+          "water"
+        ]
+      ]
+    },
+    {
+      "page": 12,
+      "image": "./assets/books/44-i-will-help-you/p12.webp",
+      "imageAlt": "Lungile hugs Mama Heron.",
+      "text": "“Thank you, Mama Heron.”",
+      "translationKo": "“고마워요, 엄마 왜가리님.”",
+      "keyWords": [
+        "thank"
+      ],
+      "audio": "./audio/books/44-i-will-help-you/p12.mp3",
+      "timings": [
+        [
+          105,
+          424,
+          "Thank"
+        ],
+        [
+          438,
+          688,
+          "you"
+        ],
+        [
+          925,
+          1244,
+          "Mama"
+        ],
+        [
+          1258,
+          1841,
+          "Heron"
+        ]
+      ]
+    }
+  ]
+}

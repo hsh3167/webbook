@@ -255,6 +255,10 @@ class WebBookApp {
         if (!hay.includes(q)) return false;
       }
       return true;
+    }).sort((a, b) => {
+      const mDiff = Number(Boolean(b.isModern)) - Number(Boolean(a.isModern));
+      if (mDiff !== 0) return mDiff;
+      return (a.number || 0) - (b.number || 0);
     });
 
     this.booksGrid.innerHTML = '';

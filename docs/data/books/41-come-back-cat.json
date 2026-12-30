@@ -1,0 +1,473 @@
+{
+  "id": "41-come-back-cat",
+  "number": 1,
+  "titleEn": "Come Back, Cat!",
+  "titleKo": "돌아와, 고양이야!",
+  "author": "Nicola Rijsdijk",
+  "illustrator": "Karen Lilje & Sam Scarborough",
+  "level": 1,
+  "levelLabel": "1단계 · 기초",
+  "category": "현대 동물 그림책",
+  "year": 2014,
+  "isModern": true,
+  "license": "CC BY 4.0",
+  "summaryKo": "놀아 달라고 불러도 자꾸만 여기저기 장난을 치며 밖으로 나가는 개구쟁이 고양이의 하루를 짧은 문장으로 재미있게 담았어요.",
+  "talkPromptKo": "고양이는 밖에 나가서 무엇을 만났나요? 집으로 돌아온 고양이는 마지막에 어디로 갔을까요?",
+  "accentColor": "#D97A4A",
+  "sourceCredit": "CC BY 4.0 · Book Dash (2014) — Nicola Rijsdijk, Karen Lilje, Sam Scarborough",
+  "pages": [
+    {
+      "page": 1,
+      "image": "./assets/books/41-come-back-cat/p01.webp",
+      "imageAlt": "Cat hides under the couch.",
+      "text": "Come back, cat! Play with me.",
+      "translationKo": "돌아와, 고양이야! 나랑 놀자.",
+      "keyWords": [
+        "come",
+        "back",
+        "cat",
+        "play"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p01.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          827,
+          "back"
+        ],
+        [
+          994,
+          1521,
+          "cat"
+        ],
+        [
+          2486,
+          2763,
+          "Play"
+        ],
+        [
+          2777,
+          2971,
+          "with"
+        ],
+        [
+          2986,
+          3361,
+          "me"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "image": "./assets/books/41-come-back-cat/p02.webp",
+      "imageAlt": "Cat leaps up and hangs off the curtains.",
+      "text": "Sit in your basket. Stay right here!",
+      "translationKo": "네 바구니 안에 앉아. 딱 여기 있어!",
+      "keyWords": [
+        "sit",
+        "basket",
+        "stay",
+        "here"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p02.mp3",
+      "timings": [
+        [
+          105,
+          452,
+          "Sit"
+        ],
+        [
+          466,
+          577,
+          "in"
+        ],
+        [
+          591,
+          702,
+          "your"
+        ],
+        [
+          716,
+          1438,
+          "basket"
+        ],
+        [
+          2416,
+          2832,
+          "Stay"
+        ],
+        [
+          2847,
+          3110,
+          "right"
+        ],
+        [
+          3125,
+          3611,
+          "here"
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "image": "./assets/books/41-come-back-cat/p03.webp",
+      "imageAlt": "Cat sits in her basket. She is grumpy.",
+      "text": "Come back, cat! That’s way too high.",
+      "translationKo": "돌아와, 고양이야! 거긴 너무 높아.",
+      "keyWords": [
+        "come",
+        "back",
+        "way",
+        "high"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p03.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          827,
+          "back"
+        ],
+        [
+          994,
+          1521,
+          "cat"
+        ],
+        [
+          2486,
+          2819,
+          "That’s"
+        ],
+        [
+          2833,
+          3027,
+          "way"
+        ],
+        [
+          3041,
+          3304,
+          "too"
+        ],
+        [
+          3319,
+          3832,
+          "high"
+        ]
+      ]
+    },
+    {
+      "page": 4,
+      "image": "./assets/books/41-come-back-cat/p04.webp",
+      "imageAlt": "Cat sneaks out the back door.",
+      "text": "Come back, cat! Don’t go outside.",
+      "translationKo": "돌아와, 고양이야! 밖에 나가지 마.",
+      "keyWords": [
+        "come",
+        "back",
+        "outside"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p04.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          827,
+          "back"
+        ],
+        [
+          994,
+          1521,
+          "cat"
+        ],
+        [
+          2486,
+          2791,
+          "Don’t"
+        ],
+        [
+          2805,
+          3013,
+          "go"
+        ],
+        [
+          3027,
+          3804,
+          "outside"
+        ]
+      ]
+    },
+    {
+      "page": 5,
+      "image": "./assets/books/41-come-back-cat/p05.webp",
+      "imageAlt": "Cat pulls a sock off the washline and unravels the thread.",
+      "text": "Come back, cat! That’s not yours.",
+      "translationKo": "돌아와, 고양이야! 그건 네 것이 아니야.",
+      "keyWords": [
+        "come",
+        "back",
+        "yours"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p05.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          827,
+          "back"
+        ],
+        [
+          994,
+          1521,
+          "cat"
+        ],
+        [
+          2486,
+          2819,
+          "That’s"
+        ],
+        [
+          2833,
+          3110,
+          "not"
+        ],
+        [
+          3125,
+          3763,
+          "yours"
+        ]
+      ]
+    },
+    {
+      "page": 6,
+      "image": "./assets/books/41-come-back-cat/p06.webp",
+      "imageAlt": "Cat finds a snail in the dirt. The sock thread is wound around her tail.",
+      "text": "Come back, cat! What have you got?",
+      "translationKo": "돌아와, 고양이야! 무엇을 잡았니?",
+      "keyWords": [
+        "come",
+        "back",
+        "what",
+        "got"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p06.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          827,
+          "back"
+        ],
+        [
+          994,
+          1521,
+          "cat"
+        ],
+        [
+          2486,
+          2708,
+          "What"
+        ],
+        [
+          2722,
+          2833,
+          "have"
+        ],
+        [
+          2847,
+          2972,
+          "you"
+        ],
+        [
+          2986,
+          3499,
+          "got"
+        ]
+      ]
+    },
+    {
+      "page": 7,
+      "image": "./assets/books/41-come-back-cat/p07.webp",
+      "imageAlt": "Cat encounters a chicken. Cat now has thread around her tail and the snail on her back.",
+      "text": "Come back, cat. That’s not your friend!",
+      "translationKo": "돌아와, 고양이야. 그건 네 친구가 아니야!",
+      "keyWords": [
+        "come",
+        "back",
+        "friend"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p07.mp3",
+      "timings": [
+        [
+          105,
+          396,
+          "Come"
+        ],
+        [
+          411,
+          813,
+          "back"
+        ],
+        [
+          980,
+          1507,
+          "cat"
+        ],
+        [
+          2472,
+          2847,
+          "That’s"
+        ],
+        [
+          2861,
+          3124,
+          "not"
+        ],
+        [
+          3138,
+          3290,
+          "your"
+        ],
+        [
+          3305,
+          3874,
+          "friend"
+        ]
+      ]
+    },
+    {
+      "page": 8,
+      "image": "./assets/books/41-come-back-cat/p08.webp",
+      "imageAlt": "Chicken feathers float around Cat's head. She still has the thread around her tail and the snail on her back.",
+      "text": "Hello, cat! Are you back?",
+      "translationKo": "안녕, 고양이야! 돌아왔니?",
+      "keyWords": [
+        "hello",
+        "cat",
+        "back"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p08.mp3",
+      "timings": [
+        [
+          105,
+          618,
+          "Hello"
+        ],
+        [
+          730,
+          1216,
+          "cat"
+        ],
+        [
+          2180,
+          2374,
+          "Are"
+        ],
+        [
+          2388,
+          2513,
+          "you"
+        ],
+        [
+          2527,
+          3040,
+          "back"
+        ]
+      ]
+    },
+    {
+      "page": 9,
+      "image": "./assets/books/41-come-back-cat/p09.webp",
+      "imageAlt": "Cat lies in her basket looking satisfied.",
+      "text": "Stay in your basket. It’s nap time now.",
+      "translationKo": "바구니 안에 있어. 이제 낮잠 잘 시간이야.",
+      "keyWords": [
+        "stay",
+        "basket",
+        "nap",
+        "time"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p09.mp3",
+      "timings": [
+        [
+          105,
+          493,
+          "Stay"
+        ],
+        [
+          508,
+          633,
+          "in"
+        ],
+        [
+          647,
+          758,
+          "your"
+        ],
+        [
+          772,
+          1480,
+          "basket"
+        ],
+        [
+          2458,
+          2708,
+          "It’s"
+        ],
+        [
+          2722,
+          3041,
+          "nap"
+        ],
+        [
+          3055,
+          3374,
+          "time"
+        ],
+        [
+          3388,
+          3776,
+          "now"
+        ]
+      ]
+    },
+    {
+      "page": 10,
+      "image": "./assets/books/41-come-back-cat/p10.webp",
+      "imageAlt": "Cat's basket is empty except for a few feathers.",
+      "text": "Cat?",
+      "translationKo": "고양이야?",
+      "keyWords": [
+        "cat"
+      ],
+      "audio": "./audio/books/41-come-back-cat/p10.mp3",
+      "timings": [
+        [
+          105,
+          688,
+          "Cat"
+        ]
+      ]
+    }
+  ]
+}

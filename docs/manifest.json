@@ -1,7 +1,7 @@
 {
   "name": "WebBook · 우리 아이 영어 그림책 도서관",
   "short_name": "WebBook",
-  "description": "초등학교 저학년을 위한 40권 영어 그림책 웹앱 (세계 명작 30권 · 최신 그림책 10권 · 여성 음성 읽어주기 · 단어 사전 · 갤럭시탭 & TV 최적화)",
+  "description": "초등학교 저학년을 위한 50권 영어 그림책 웹앱 (최신 그림책 20권 · 세계 명작 30권 · 여성 음성 읽어주기 · 단어 사전 · 갤럭시탭 & TV 최적화)",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
